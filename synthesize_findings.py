@@ -18,8 +18,13 @@ import argparse
 import datetime
 import json
 import os
+import re
+import sys
 
-import requests
+try:
+    import requests
+except ImportError:  # reported by main(); keeps the pure helpers importable for tests
+    requests = None
 
 # --- presentation order of the topic areas (kept in sync with build_data.py) ---
 CATEGORY_ORDER = [
@@ -145,15 +150,67 @@ def build_prompt(cname, papers, max_papers=80):
     return prompt, refmap
 
 
+_TEXT_KEYS = ("point", "text", "finding", "statement", "summary", "description", "content")
+_REF_KEYS = ("refs", "ref", "references", "reference", "papers", "sources", "citations", "cites")
+_INLINE_REFS = re.compile(r"\[\s*(\d+(?:\s*[,;]\s*\d+)*)\s*\]")
+
+
+def _ref_numbers(value):
+    """Every paper number in *value*: 3, "3", "[1, 4]", [1, "2"], {"id": 5} ..."""
+    if isinstance(value, bool) or value is None:
+        return []
+    if isinstance(value, (int, float)):
+        return [int(value)]
+    if isinstance(value, str):
+        return [int(n) for n in re.findall(r"\d+", value)]
+    if isinstance(value, dict):
+        value = list(value.values())
+    if isinstance(value, (list, tuple)):
+        return [n for item in value for n in _ref_numbers(item)]
+    return []
+
+
+def normalise_points(data):
+    """Turn whatever the model returned into [(text, [paper numbers])].
+
+    The prompt asks for {"points": [{"point": "...", "refs": [1, 3]}]}. Large
+    models follow that; small ones often return the points as plain strings
+    with the citation inline ("... [1, 3]"), as an object keyed "1", "2", ...,
+    or under another key name. All of those carry the same information, so they
+    are read rather than rejected.
+    """
+    raw = (
+        data.get("points") if isinstance(data, dict) else (data if isinstance(data, list) else None)
+    )
+    if raw is None and isinstance(data, dict):
+        raw = next((data[k] for k in ("findings", "digest", "items", "results") if k in data), None)
+    if isinstance(raw, dict):
+        raw = [raw] if any(k in raw for k in _TEXT_KEYS) else list(raw.values())
+    if isinstance(raw, str):
+        raw = [raw]
+    out = []
+    for item in raw if isinstance(raw, (list, tuple)) else []:
+        if isinstance(item, str):
+            text, refs = item, []
+        elif isinstance(item, dict):
+            text = next((item[k] for k in _TEXT_KEYS if isinstance(item.get(k), str)), "")
+            refs = [n for k in _REF_KEYS if k in item for n in _ref_numbers(item[k])]
+        else:
+            continue
+        text = text.strip()
+        if not refs:  # citation written into the sentence itself
+            refs = [n for group in _INLINE_REFS.findall(text) for n in _ref_numbers(group)]
+        if text:
+            out.append((text, list(dict.fromkeys(refs))))
+    return out
+
+
 def assemble(cid, cname, papers, data, refmap):
     pts = []
-    for pt in data.get("points", []):
-        text = (pt.get("point") or "").strip()
-        if not text:
-            continue
+    for text, refs in normalise_points(data):
         cited = []
-        for n in pt.get("refs", []):
-            p = refmap.get(int(n)) if str(n).isdigit() else None
+        for n in refs:
+            p = refmap.get(n)
             if p:
                 cited.append(
                     {
@@ -164,12 +221,15 @@ def assemble(cid, cname, papers, data, refmap):
                     }
                 )
         pts.append({"point": text, "papers": cited})
+    if not pts:
+        raise ValueError("the model's answer contained no usable points")
+    overview = data.get("overview") if isinstance(data, dict) else ""
     return {
         "id": cid,
         "name": cname,
         "nPapers": len(papers),
         "nFindings": sum(len(p["findings"]) for p in papers),
-        "overview": (data.get("overview") or "").strip(),
+        "overview": overview.strip() if isinstance(overview, str) else "",
         "points": pts,
         "status": "ok",
     }
@@ -209,7 +269,21 @@ def main():
     ap.add_argument("--host", default="http://localhost:11434")
     ap.add_argument("--min-papers", type=int, default=1, help="skip categories with fewer papers")
     ap.add_argument("--limit", type=int, default=0, help="only first N categories (testing)")
+    ap.add_argument(
+        "--timeout", type=int, default=1800, help="seconds to wait for one model call (CPU is slow)"
+    )
+    ap.add_argument(
+        "--retries", type=int, default=2, help="extra attempts when an answer is unusable or thin"
+    )
+    ap.add_argument(
+        "--min-points", type=int, default=3, help="fewer points than this counts as a thin digest"
+    )
+    ap.add_argument(
+        "--redo", default="", help="comma-separated area ids or names to rebuild even if finished"
+    )
     a = ap.parse_args()
+    if requests is None:
+        sys.exit("Missing dependency: requests. Run:  pip install requests")
 
     corpus, findings = load_inputs(a.corpus, a.excerpts)
     groups = group_by_category(corpus, findings, paper_meta(corpus))
@@ -221,12 +295,22 @@ def main():
         prev = json.load(open(a.out, encoding="utf-8"))
         done = {c["id"]: c for c in prev.get("categories", []) if c.get("status") == "ok"}
 
-    client = OllamaClient(a.model, a.host)
-    results = {}
+    client = OllamaClient(a.model, a.host, a.timeout)
+    redo = {x.strip().lower() for x in a.redo.split(",") if x.strip()}
+    results, thin = {}, []
     for cid, cname, papers in groups:
-        if cid in done:
-            results[cid] = done[cid]
-            print(f"skip {cname} (cached)")
+        n_findings = sum(len(p["findings"]) for p in papers)
+        cached = done.get(cid)
+        # Reuse a finished digest only while it still covers the same material;
+        # once more papers have summaries it is rebuilt, so it cannot go stale.
+        forced = cid.lower() in redo or cname.lower() in redo
+        same = cached and (cached.get("nPapers"), cached.get("nFindings")) == (
+            len(papers),
+            n_findings,
+        )
+        if same and not forced:
+            results[cid] = cached
+            print(f"keep {cname} (unchanged, {len(papers)} papers)")
             continue
         if len(papers) < a.min_papers:
             results[cid] = {
@@ -241,11 +325,33 @@ def main():
             print(f"skip {cname} ({len(papers)} papers)")
             continue
         prompt, refmap = build_prompt(cname, papers)
-        try:
-            data = client.complete(prompt)
-            results[cid] = assemble(cid, cname, papers, data, refmap)
-            print(f"ok   {cname}: {len(results[cid]['points'])} points from {len(papers)} papers")
-        except Exception as e:
+        # A good digest has a few points. Small models sometimes return one, or an
+        # answer that cannot be read; both are tried again and the fullest answer
+        # wins. A timeout or connection error is not retried.
+        need = min(a.min_points, n_findings)
+        best, problem = None, None
+        for attempt in range(a.retries + 1):
+            try:
+                candidate = assemble(cid, cname, papers, client.complete(prompt), refmap)
+            except ValueError as e:
+                problem, note = e, f"unusable answer ({e})"
+            except Exception as e:
+                problem = e
+                break
+            else:
+                if best is None or len(candidate["points"]) > len(best["points"]):
+                    best = candidate
+                if len(best["points"]) >= need:
+                    break
+                note = f"only {len(candidate['points'])} point(s)"
+            if attempt < a.retries:
+                print(f"     {cname}: {note}; trying again")
+        if best is not None:
+            results[cid] = best
+            print(f"ok   {cname}: {len(best['points'])} points from {len(papers)} papers")
+            if len(best["points"]) < need:
+                thin.append(cid)
+        else:
             results[cid] = {
                 "id": cid,
                 "name": cname,
@@ -255,11 +361,15 @@ def main():
                 "points": [],
                 "status": "llm_failed",
             }
-            print(f"FAIL {cname}: {e}")
+            print(f"FAIL {cname}: {problem}")
         write_outputs(a.out, a.js, a.model, results)
     write_outputs(a.out, a.js, a.model, results)
     ok = sum(1 for c in results.values() if c.get("status") == "ok")
     print(f"\n{ok}/{len(results)} categories have a digest -> {a.out}, {a.js}")
+    if thin:
+        print(
+            f"thin digests (fewer than {a.min_points} points): run again with --redo {','.join(thin)}"
+        )
 
 
 if __name__ == "__main__":
