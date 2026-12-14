@@ -1,13 +1,20 @@
 {
   "schema_version": "1.0",
   "taxonomy_version": "1.0",
-  "corpus_updated_at": "2026-12-14T13:24:01.434848+00:00",
+  "corpus_updated_at": "2026-12-14T15:53:13.038028+00:00",
   "runs": [
     {
       "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
       "finished_at": "2026-12-14T13:23:58.242236Z",
       "merged_at": "2026-12-14T13:24:01.434848+00:00",
       "papers_selected": 276,
+      "llm_model": "llama3.1:8b"
+    },
+    {
+      "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+      "finished_at": "2026-12-14T15:53:11.857020Z",
+      "merged_at": "2026-12-14T15:53:13.038028+00:00",
+      "papers_selected": 277,
       "llm_model": "llama3.1:8b"
     }
   ],
@@ -192,8 +199,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "This paper contributes to the principles of fault-tolerant quantum computation, a key aspect of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:20.092578Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:26.090494Z"
         }
       ]
     },
@@ -296,8 +303,8 @@
           "composite_score": 8.397,
           "llm_relevance": 9.0,
           "rationale": "The paper directly studies fault-tolerant quantum computation, a key principle of quantum computing, with a focus on a specific quantum processor architecture.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:20.092578Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:26.090494Z"
         }
       ]
     },
@@ -329,8 +336,8 @@
           "composite_score": 7.758,
           "llm_relevance": 9.0,
           "rationale": "The paper directly studies fault-tolerant quantum computation, a key principle of quantum computing.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:20.092578Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:26.090494Z"
         }
       ]
     },
@@ -400,8 +407,8 @@
           "composite_score": 7.468,
           "llm_relevance": 9.0,
           "rationale": "The paper presents a fault-tolerant quantum computation approach using cat qubits, directly addressing principles of quantum computing.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:20.092578Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:26.090494Z"
         }
       ]
     },
@@ -455,8 +462,8 @@
           "composite_score": 8.584,
           "llm_relevance": 9.0,
           "rationale": "The paper extensively explores quantum error correction, surface codes, and entanglement in a quantum computing context, with a focus on fault-tolerant architectures and physical qubit error rates.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:23.866624Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:30.296788Z"
         }
       ]
     },
@@ -587,8 +594,8 @@
           "composite_score": 8.251,
           "llm_relevance": 9.0,
           "rationale": "The paper experimentally demonstrates three time-dynamic implementations of the surface code, a key concept in quantum error correction and fault tolerance.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:23.866624Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:30.296788Z"
         }
       ]
     },
@@ -623,8 +630,8 @@
           "composite_score": 7.851,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the surface code, a quantum error correction method, and its robustness against measurement errors, which is a key aspect of qubit error rates and fault tolerance in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:23.866624Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:30.296788Z"
         }
       ]
     },
@@ -659,8 +666,8 @@
           "composite_score": 8.364,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the quantum error correction overhead and physical qubits per logical qubit in a post-quantum setting, specifically proposing a new surface code construction.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:23.866624Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:30.296788Z"
         }
       ]
     },
@@ -791,8 +798,8 @@
           "composite_score": 8.361,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the scaling of quantum error correction overhead, specifically the performance of a surface code logical qubit with increasing qubit number.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:45:23.866624Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:30.296788Z"
         }
       ]
     },
@@ -826,8 +833,8 @@
           "composite_score": 8.897,
           "llm_relevance": 10.0,
           "rationale": "Paper directly studies constant-depth quantum circuits, a key aspect of quantum gates and circuits in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:25.212786Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:27.868386Z"
         }
       ]
     },
@@ -860,8 +867,8 @@
           "composite_score": 7.91,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies quantum circuit optimization, specifically reducing T-count and T-depth for the quantum Fourier transform.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:25.212786Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:27.868386Z"
         }
       ]
     },
@@ -895,8 +902,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper improves quantum circuits for information set decoding, a specific quantum circuit application, with detailed Toffoli count and depth improvements.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:25.212786Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:27.868386Z"
         }
       ]
     },
@@ -929,8 +936,8 @@
           "composite_score": 7.86,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the optimisation of quantum circuits, specifically the T-count and T-depth in Clifford+T circuits, which are key metrics for post-quantum computations.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:25.212786Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:27.868386Z"
         }
       ]
     },
@@ -962,8 +969,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a library for representing and simulating quantum circuits, specifically for quantum cryptanalysis, which is directly relevant to the topic of quantum gates and quantum circuits.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:25.212786Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:27.868386Z"
         }
       ]
     },
@@ -995,8 +1002,8 @@
           "composite_score": 8.774,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies the hidden subgroup problem, a key quantum algorithm relevant to cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:28.080979Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:31.356226Z"
         }
       ]
     },
@@ -1029,8 +1036,8 @@
           "composite_score": 8.719,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies quantum period finding algorithms, a key quantum algorithm relevant to cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:28.080979Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:31.356226Z"
         }
       ]
     },
@@ -1064,8 +1071,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "The paper introduces a quantum algorithm for the hidden subgroup problem in a cyclotomic setting, which is a key concept in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:28.080979Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:31.356226Z"
         }
       ]
     },
@@ -1098,8 +1105,8 @@
           "composite_score": 8.1,
           "llm_relevance": 9.0,
           "rationale": "The paper presents quantum period finding attacks on symmetric primitives, specifically using Simon's algorithm, with estimated costs comparable to breaking RSA-2048.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:28.080979Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:31.356226Z"
         }
       ]
     },
@@ -1131,8 +1138,8 @@
           "composite_score": 8.113,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the hidden subgroup problem, a key quantum algorithm relevant to cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:46:28.080979Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:12:31.356226Z"
         }
       ]
     },
@@ -1173,8 +1180,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the resource estimates for factoring RSA-2048 using Shor's algorithm on cat qubits, a key aspect of the topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:21.713021Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:29.864814Z"
         }
       ]
     },
@@ -1206,8 +1213,8 @@
           "composite_score": 8.079,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the impact of noise on Shor's algorithm, a key aspect of its impact on RSA and ECC.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:21.713021Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:29.864814Z"
         }
       ]
     },
@@ -1243,8 +1250,8 @@
           "composite_score": 7.907,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the quantum resource estimates for factoring, specifically coherence in Shor's algorithm, which is a key aspect of its impact on RSA.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:21.713021Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:29.864814Z"
         }
       ]
     },
@@ -1284,8 +1291,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies Shor's algorithm and its application to factoring, a core contribution to the topic of Shor's algorithm and its impact on RSA and ECC.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:21.713021Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:29.864814Z"
         }
       ]
     },
@@ -1324,8 +1331,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the impact of Shor's algorithm on elliptic curve cryptography, specifically estimating the quantum resource requirements for breaking prime elliptic curve cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:21.713021Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:29.864814Z"
         }
       ]
     },
@@ -1359,8 +1366,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the impact of Grover's algorithm on a symmetric cipher, providing a comprehensive analysis of its quantum resilience.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:17.998952Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:25.765090Z"
         }
       ]
     },
@@ -1392,8 +1399,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a machine-checked account of the costs of Grover attacks on AES and SHA-2 under a depth cap, directly addressing the impact of Grover's algorithm on symmetric cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:17.998952Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:25.765090Z"
         }
       ]
     },
@@ -1428,8 +1435,8 @@
           "composite_score": 6.95,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies the impact of Grover's algorithm on symmetric cryptography, specifically AES and LowMC, with a focus on quantum key search attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:17.998952Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:25.765090Z"
         }
       ]
     },
@@ -1465,8 +1472,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper directly studies the impact of Grover's algorithm on a symmetric cipher, providing a quantum circuit implementation and resource estimate for Grover's search.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:17.998952Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:25.765090Z"
         }
       ]
     },
@@ -1498,8 +1505,8 @@
           "composite_score": 4.634,
           "llm_relevance": 4.0,
           "rationale": "The paper applies Grover's algorithm to hash functions, but its focus is on classical hash functions and the software implementation, rather than the impact on symmetric cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:47:17.998952Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:13:25.765090Z"
         }
       ]
     },
@@ -1530,11 +1537,11 @@
           "category_id": "quantum_fundamentals",
           "category_name": "Quantum Computing Fundamentals",
           "subcategory_name": "Quantum computing threat models and timelines",
-          "composite_score": 8.75,
+          "composite_score": 8.664,
           "llm_relevance": 10.0,
           "rationale": "The paper directly addresses the quantum threat to cryptography, including timelines and resource estimates, making it highly relevant to the topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:48:18.565988Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:29.182443Z"
         }
       ]
     },
@@ -1568,8 +1575,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the quantum threat to cryptography, specifically the HNDL threat model, and proposes a quantum-resilient session-key establishment scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:48:18.565988Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:29.182443Z"
         }
       ]
     },
@@ -1705,8 +1712,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a deterministic subexponential-time algorithm for the discrete logarithm problem, a key topic in number theory and modular arithmetic relevant to post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:48:22.961773Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:33.375301Z"
         }
       ]
     },
@@ -1740,8 +1747,8 @@
           "composite_score": 7.917,
           "llm_relevance": 9.0,
           "rationale": "The paper focuses on optimizing modular arithmetic for lattice-based cryptography, specifically using Montgomery reduction, which is a key aspect of number theory in PQC.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:48:22.961773Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:33.375301Z"
         }
       ]
     },
@@ -1775,8 +1782,8 @@
           "composite_score": 7.95,
           "llm_relevance": 9.0,
           "rationale": "The paper compares the security and performance of various post-quantum cryptographic primitives, including lattice-based cryptography, which relies heavily on number theory and modular arithmetic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:48:22.961773Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:33.375301Z"
         }
       ]
     },
@@ -1851,8 +1858,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper presents an improved quantum algorithm for integer factorization, which is a key problem in number theory and modular arithmetic relevant to post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:48:22.961773Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:33.375301Z"
         }
       ]
     },
@@ -1885,8 +1892,8 @@
           "composite_score": 8.623,
           "llm_relevance": 10.0,
           "rationale": "Paper directly studies a quantum worst-case to average-case reduction, a key concept in post-quantum computational complexity theory.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:21.871546Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:35.093086Z"
         }
       ]
     },
@@ -1918,8 +1925,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper provides a worst-case to average-case reduction for module lattices without the extended Riemann hypothesis, directly studying computational complexity theory in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:21.871546Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:35.093086Z"
         }
       ]
     },
@@ -1951,9 +1958,9 @@
           "subcategory_name": "Computational complexity theory",
           "composite_score": 7.85,
           "llm_relevance": 9.0,
-          "rationale": "This paper provides fine-grained hardness of lattice problems, specifically worst-case to average-case reductions for LWE and SIS, with a focus on the time-success probability tradeoff.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:21.871546Z"
+          "rationale": "This paper tightly characterizes the time-success probability tradeoff for SVP and BDD, providing fine-grained, quantitative foundations for the security of lattice-based cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:35.093086Z"
         },
         {
           "category_id": "cryptanalysis",
@@ -1962,8 +1969,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a fine-grained, quantitative analysis of the time-success probability tradeoff for lattice problems, with implications for the concrete security of LWE and SIS.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:44.171441Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:37.367750Z"
         }
       ]
     },
@@ -2031,8 +2038,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a worst-case to average-case reduction for lattice problems in special genera of fixed rank, which is a key concept in post-quantum hardness assumptions.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:21.871546Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:35.093086Z"
         }
       ]
     },
@@ -2064,8 +2071,8 @@
           "composite_score": 9.5,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies the hardness of ideal lattice problems, including SVP and CVP, in the context of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:26.411895Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:39.286954Z"
         }
       ]
     },
@@ -2098,8 +2105,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies lattice theory and geometry of numbers in the context of post-quantum cryptography, specifically ideal lattices and their hardness problems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:26.411895Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:39.286954Z"
         }
       ]
     },
@@ -2133,8 +2140,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the shortest vector problem in lattices, a core contribution to lattice theory and geometry of numbers in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:26.411895Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:39.286954Z"
         }
       ]
     },
@@ -2177,9 +2184,9 @@
           "subcategory_name": "Lattice reduction algorithms (LLL and BKZ)",
           "composite_score": 8.0,
           "llm_relevance": 10.0,
-          "rationale": "The paper presents novel lattice reduction algorithms over quaternion rings, including a quaternion BKZ, directly addressing the topic of lattice reduction algorithms in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:52.476002Z"
+          "rationale": "The paper presents quaternion BKZ and LLL algorithms, directly addressing lattice reduction in a post-quantum setting.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:21.173362Z"
         }
       ]
     },
@@ -2219,8 +2226,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a compact signature scheme built on module lattices, specifically using the MLWE public-key structure, and achieves significant reductions in signature size.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:49:26.411895Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:39.286954Z"
         }
       ]
     },
@@ -2254,8 +2261,8 @@
           "composite_score": 8.631,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a quantum algorithm for Discrete Gaussian Sampling, a key problem in lattice-based cryptography, directly addressing a topic in Probability theory and statistics for PQC.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:26.505183Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:46.701846Z"
         }
       ]
     },
@@ -2287,8 +2294,8 @@
           "composite_score": 8.082,
           "llm_relevance": 9.0,
           "rationale": "The paper improves the discrete Gaussian sampler's efficiency, a crucial component in lattice-based cryptography, which is a key area in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:26.505183Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:46.701846Z"
         }
       ]
     },
@@ -2324,8 +2331,8 @@
           "composite_score": 7.9,
           "llm_relevance": 8.0,
           "rationale": "The paper applies lattice cryptography and discrete Gaussian sampling to construct a post-quantum secure identity-based signature scheme for IoT networks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:26.505183Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:46.701846Z"
         }
       ]
     },
@@ -2359,8 +2366,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "The paper focuses on the discrete Gaussian sampler and its application to LWE error distribution, which is a key aspect of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:26.505183Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:46.701846Z"
         }
       ]
     },
@@ -2393,8 +2400,8 @@
           "composite_score": 7.981,
           "llm_relevance": 9.0,
           "rationale": "The paper uses discrete Gaussian sampling to solve the SIS problem, which is a key concept in the topic of probability theory and statistics in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:26.505183Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:46.701846Z"
         }
       ]
     },
@@ -2427,9 +2434,9 @@
           "subcategory_name": "Finite fields and polynomial rings",
           "composite_score": 8.305,
           "llm_relevance": 10.0,
-          "rationale": "The paper directly studies cyclotomic rings and their application to post-quantum cryptography, specifically lattice-based cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:32.469544Z"
+          "rationale": "The paper directly studies cyclotomic rings and their lattices in a post-quantum setting, with implications for cryptographic schemes.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:51.665060Z"
         }
       ]
     },
@@ -2466,8 +2473,8 @@
           "composite_score": 8.224,
           "llm_relevance": 9.0,
           "rationale": "This paper focuses on polynomial multiplication for lattice-based cryptography, a key aspect of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:32.469544Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:51.665060Z"
         }
       ]
     },
@@ -2501,8 +2508,8 @@
           "composite_score": 8.123,
           "llm_relevance": 9.0,
           "rationale": "The paper develops algebraic tools for cyclotomic rings and fields, including general composite cyclotomic indices, which is directly relevant to post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:32.469544Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:51.665060Z"
         }
       ]
     },
@@ -2540,9 +2547,9 @@
           "subcategory_name": "Finite fields and polynomial rings",
           "composite_score": 7.85,
           "llm_relevance": 9.0,
-          "rationale": "The paper presents an efficient amortized FHEW bootstrapping framework for general secrets over power-of-two cyclotomics, which is a key aspect of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:32.469544Z"
+          "rationale": "This paper presents an efficient amortized FHEW bootstrapping framework for general secrets over power-of-two cyclotomics, which is a key aspect of post-quantum cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:51.665060Z"
         }
       ]
     },
@@ -2583,8 +2590,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper develops a new lattice-based cryptography scheme using radical rings, which is a key concept in the topic of finite fields and polynomial rings for post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:50:32.469544Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:16:51.665060Z"
         }
       ]
     },
@@ -2619,8 +2626,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies quasi-cyclic codes, a specific type of error-correcting code, in the context of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:27.869083Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:49.774169Z"
         }
       ]
     },
@@ -2655,8 +2662,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a quasipolynomial-time distinguisher for Goppa-McEliece codes, a specific type of error-correcting code used in the McEliece cryptosystem, which is a post-quantum secure public-key encryption scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:27.869083Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:49.774169Z"
         }
       ]
     },
@@ -2692,8 +2699,8 @@
           "composite_score": 8.3,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies quasi-cyclic codes, a specific type of error-correcting code, in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:27.869083Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:49.774169Z"
         }
       ]
     },
@@ -2728,8 +2735,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies error-correcting codes in the context of post-quantum cryptography, specifically the QC-MDPC McEliece cryptosystem.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:27.869083Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:49.774169Z"
         }
       ]
     },
@@ -2763,8 +2770,8 @@
           "composite_score": 7.85,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the syndrome weight distribution of quasi-cyclic codes, a key aspect of post-quantum cryptography, specifically for the BIKE and HQC schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:27.869083Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:49.774169Z"
         }
       ]
     },
@@ -2797,8 +2804,8 @@
           "composite_score": 7.515,
           "llm_relevance": 8.0,
           "rationale": "Paper constructs succinct arguments for QMA using ideal hash functions in the quantum random oracle model, showing that unstructured hardness alone suffices for QMA, which is a key concept in hash functions and algebraic structures for post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:34.093877Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:55.967618Z"
         }
       ]
     },
@@ -2830,8 +2837,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a latency-aware FPGA architecture for SHAKE256, a hash function relevant to post-quantum cryptography, and presents a novel construction that improves its performance.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:34.093877Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:55.967618Z"
         }
       ]
     },
@@ -2863,8 +2870,8 @@
           "composite_score": 5.4,
           "llm_relevance": 6.0,
           "rationale": "The paper presents a multi-target second-preimage attack on SHA-2 message digests in HSS/LMS and XMSS, exploiting the chaining state of SHA-256, which is relevant to the topic of hash functions and algebraic structures in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:34.093877Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:55.967618Z"
         }
       ]
     },
@@ -2898,8 +2905,8 @@
           "composite_score": 5.4,
           "llm_relevance": 6.0,
           "rationale": "The paper studies collision attacks on SHA-3 and SHAKE256, which are relevant to the topic of hash functions and algebraic structures in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:34.093877Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:55.967618Z"
         }
       ]
     },
@@ -2931,8 +2938,8 @@
           "composite_score": 5.4,
           "llm_relevance": 6.0,
           "rationale": "The paper discusses hash-based signatures and their security proofs in the quantum random oracle model, but does not explicitly address quantum collision resistance or algebraic structures.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:51:34.093877Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:17:55.967618Z"
         }
       ]
     },
@@ -2966,8 +2973,8 @@
           "composite_score": 8.544,
           "llm_relevance": 10.0,
           "rationale": "The paper presents three novel post-quantum SAPs based on lattice-based cryptography, specifically LWE, Ring-LWE, and Module-LWE.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:27.268206Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:54.578098Z"
         }
       ]
     },
@@ -3008,8 +3015,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a practical Ring-LWE public-key encryption scheme with public re-randomization, a key feature of lattice-based cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:27.268206Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:54.578098Z"
         }
       ]
     },
@@ -3046,8 +3053,8 @@
           "composite_score": 8.234,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies lattice-based cryptography, specifically Ring-LWE and NTRU, in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:27.268206Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:54.578098Z"
         }
       ]
     },
@@ -3081,9 +3088,9 @@
           "subcategory_name": "Lattice-based cryptography",
           "composite_score": 8.032,
           "llm_relevance": 10.0,
-          "rationale": "This paper introduces a novel variant of LWE over cyclic algebras, which is a form of Ring LWE with non-commutative multiplication operations.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:27.268206Z"
+          "rationale": "This paper introduces a novel variant of LWE over cyclic algebras, which is a form of Ring LWE, and provides a reduction from structured lattice problems to the hardness of the decision variant of the CLWE problem.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:54.578098Z"
         }
       ]
     },
@@ -3117,8 +3124,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "The paper introduces a new lattice assumption, NTC, which is a generalisation of NTRU, and develops its structure theory and a key encapsulation mechanism based on it.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:27.268206Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:54.578098Z"
         }
       ]
     },
@@ -3152,8 +3159,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "The paper presents a novel Sieving-style Information-set Decoding algorithm, specifically addressing the syndrome decoding problem in code-based cryptography, including the McEliece cryptosystem.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:33.187406Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:59.067560Z"
         }
       ]
     },
@@ -3186,8 +3193,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper is a comprehensive survey of the McEliece cryptosystem, a key code-based cryptography scheme, covering its development, security, and future directions.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:33.187406Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:59.067560Z"
         }
       ]
     },
@@ -3222,8 +3229,8 @@
           "composite_score": 8.462,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies code-based cryptography, specifically the McEliece and Niederreiter cryptosystems, in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:52:33.187406Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:18:59.067560Z"
         }
       ]
     },
@@ -3257,8 +3264,8 @@
           "composite_score": 9.2,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies hash-based signatures, specifically XMSS and LMS, and presents an agile hardware implementation for both schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:53:21.794815Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:20:00.188502Z"
         }
       ]
     },
@@ -3293,8 +3300,8 @@
           "composite_score": 9.12,
           "llm_relevance": 10.0,
           "rationale": "This paper proposes a new post-quantum hash-based signature scheme, Syrga2, which directly addresses the topic of hash-based cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:53:21.794815Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:20:00.188502Z"
         }
       ]
     },
@@ -3331,8 +3338,8 @@
           "composite_score": 8.473,
           "llm_relevance": 10.0,
           "rationale": "This paper provides formally verified implementations of XMSS and XMSSMT, which are specific hash-based signature schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:53:21.794815Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:20:00.188502Z"
         }
       ]
     },
@@ -3367,8 +3374,8 @@
           "composite_score": 9.5,
           "llm_relevance": 10.0,
           "rationale": "The paper proposes a new multivariate signature scheme, SNOVA, which is a variant of UOV, a well-known multivariate quadratic signature scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:53:28.480663Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:20:10.671448Z"
         }
       ]
     },
@@ -3404,8 +3411,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "This paper focuses on optimizing the Extended Rectangular MinRank attack against UOV and its variants, which are specific multivariate cryptographic schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:53:28.480663Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:20:10.671448Z"
         }
       ]
     },
@@ -3437,8 +3444,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a post-quantum accountable sanitizable signature scheme based on Unbalanced Oil and Vinegar (UOV) multivariate cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:53:28.480663Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:20:10.671448Z"
         }
       ]
     },
@@ -3484,8 +3491,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "The paper presents compact quaternion algorithms and a fixed-precision implementation of the post-quantum digital signature scheme SQIsign, reducing key and signature sizes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:28.263453Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:33.501773Z"
         }
       ]
     },
@@ -3553,8 +3560,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "The paper focuses on supersingular isogeny path-finding, a key aspect of isogeny-based cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:54:19.188932Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:21:06.496740Z"
         }
       ]
     },
@@ -3590,8 +3597,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the quantum security of block ciphers, specifically through quantum adaptations of differential cryptanalysis.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:54:26.700683Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:21:22.366249Z"
         }
       ]
     },
@@ -3632,8 +3639,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper proposes a quantum-secure symmetric primitive called Lynx, specifically designed for VOLE-in-the-Head signatures, and demonstrates its efficiency and security in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:54:26.700683Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:21:22.366249Z"
         }
       ]
     },
@@ -3667,8 +3674,8 @@
           "composite_score": 8.099,
           "llm_relevance": 9.0,
           "rationale": "The paper studies quantum superposition attacks on permutation-based pseudorandom schemes, directly addressing the quantum security of symmetric primitives.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:54:26.700683Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:21:22.366249Z"
         }
       ]
     },
@@ -3702,8 +3709,8 @@
           "composite_score": 9.338,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the performance of ML-KEM (Kyber) in a post-quantum setting for 5G key exchange and subscriber identity encryption.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:18.094622Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:17.882884Z"
         }
       ]
     },
@@ -3738,8 +3745,8 @@
           "composite_score": 9.2,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the ML-KEM (FIPS 203) cryptographic standard, proposing a hardware accelerator architecture for it.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:18.094622Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:17.882884Z"
         }
       ]
     },
@@ -3773,8 +3780,8 @@
           "composite_score": 8.966,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the hardware implementation of ML-KEM, a post-quantum key-encapsulation mechanism, with a focus on side-channel protection.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:18.094622Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:17.882884Z"
         }
       ]
     },
@@ -3806,8 +3813,8 @@
           "composite_score": 8.883,
           "llm_relevance": 10.0,
           "rationale": "This paper directly compares the performance and storage cost of ML-KEM-768 (CRYSTALS-Kyber, FIPS 203) with other post-quantum and classical cryptographic schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:18.094622Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:17.882884Z"
         }
       ]
     },
@@ -3840,8 +3847,8 @@
           "composite_score": 8.546,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the implementation of the ML-KEM (CRYSTALS-Kyber) scheme on FPGA with side-channel attack protection.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:18.094622Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:17.882884Z"
         }
       ]
     },
@@ -3875,8 +3882,8 @@
           "composite_score": 9.2,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the hardware architecture for the ML-DSA standard, a post-quantum digital signature scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:28.261741Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:28.067598Z"
         }
       ]
     },
@@ -3908,8 +3915,8 @@
           "composite_score": 8.778,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies the ML-DSA (FIPS 204) scheme in a post-quantum setting, proposing a threshold scheme with nonce share privacy.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:28.261741Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:28.067598Z"
         }
       ]
     },
@@ -3940,9 +3947,9 @@
           "subcategory_name": "ML-DSA (FIPS 204)",
           "composite_score": 8.5,
           "llm_relevance": 10.0,
-          "rationale": "This paper directly studies the security of ML-DSA (FIPS 204) against fault attacks and proposes countermeasures, making it a core contribution to the topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:28.261741Z"
+          "rationale": "This paper directly studies the security of the third rejection test in the ML-DSA (FIPS 204) signature scheme, providing a thorough evaluation of fault attacks and countermeasures.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:28.067598Z"
         }
       ]
     },
@@ -3980,8 +3987,8 @@
           "composite_score": 8.753,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the security of the ML-DSA cryptosystem, a module-lattice-based digital signature standard under FIPS 204.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:28.261741Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:28.067598Z"
         }
       ]
     },
@@ -4015,9 +4022,9 @@
           "subcategory_name": "ML-DSA (FIPS 204)",
           "composite_score": 9.045,
           "llm_relevance": 10.0,
-          "rationale": "This paper directly studies the implementation and optimization of the ML-DSA digital signature scheme, a post-quantum cryptography standard.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:55:28.261741Z"
+          "rationale": "This paper directly studies the implementation and optimization of the ML-DSA signing procedure, a key component of FIPS 204, in a post-quantum setting.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:22:28.067598Z"
         }
       ]
     },
@@ -4053,8 +4060,8 @@
           "composite_score": 8.921,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a hardware implementation of the SLH-DSA algorithm, formerly known as SPHINCS+, a post-quantum digital signature scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:23.803304Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:27.786217Z"
         }
       ]
     },
@@ -4086,8 +4093,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "The paper extensively discusses SLH-DSA as a standardized PQ primitive, alongside ML-KEM, and provides a framework for migration and verification.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:23.803304Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:27.786217Z"
         },
         {
           "category_id": "migration_agility",
@@ -4096,8 +4103,8 @@
           "composite_score": 9.5,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies post-quantum migration and verification frameworks for critical infrastructure, aligning with CNSA 2.0 and NIST IR 8547 standards.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:20:01.381814Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:49:10.899012Z"
         }
       ]
     },
@@ -4131,8 +4138,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies SLH-DSA (FIPS 205) in a post-quantum setting, presenting an efficient two-party signing protocol compatible with an unmodified FIPS 205 verifier.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:23.803304Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:27.786217Z"
         }
       ]
     },
@@ -4168,8 +4175,8 @@
           "composite_score": 8.735,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the efficiency of SLH-DSA, a post-quantum standard, using hardware/software co-design on a customized RISC-V processor.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:23.803304Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:27.786217Z"
         }
       ]
     },
@@ -4203,8 +4210,8 @@
           "composite_score": 8.336,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies SLH-DSA in a post-quantum setting, combining it with other PQC primitives in a hybrid framework.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:23.803304Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:27.786217Z"
         }
       ]
     },
@@ -4245,8 +4252,8 @@
           "composite_score": 9.2,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the hardware acceleration of the Falcon signature scheme, a key aspect of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:35.889731Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:42.368819Z"
         }
       ]
     },
@@ -4281,8 +4288,8 @@
           "composite_score": 8.631,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies Falcon signature hardware, a key aspect of the FALCON PQC topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:35.889731Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:42.368819Z"
         }
       ]
     },
@@ -4314,9 +4321,9 @@
           "subcategory_name": "FN-DSA (FALCON)",
           "composite_score": 8.5,
           "llm_relevance": 10.0,
-          "rationale": "This paper directly studies the optimization of the Gaussian sampler in the FN-DSA post-quantum signature scheme, specifically focusing on the Falcon signature.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:56:35.889731Z"
+          "rationale": "This paper directly studies the optimization of the Gaussian sampler in the FN-DSA post-quantum signature scheme, specifically for the Falcon signature.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:23:42.368819Z"
         }
       ]
     },
@@ -4354,8 +4361,8 @@
           "composite_score": 8.971,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a high-performance implementation of Classic McEliece on NVIDIA GPUs, directly addressing the topic's core contribution in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:57:24.897765Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:24:34.365216Z"
         }
       ]
     },
@@ -4387,8 +4394,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a key-recovery attack on the McEliece cryptosystem, specifically targeting Classic McEliece, with a detailed description of the attack's methodology and experimental results.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:57:24.897765Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:24:34.365216Z"
         }
       ]
     },
@@ -4423,8 +4430,8 @@
           "composite_score": 8.779,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the Classic McEliece key encapsulation mechanism, proposing an efficient ASIC architecture for low latency decoding.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:57:24.897765Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:24:34.365216Z"
         }
       ]
     },
@@ -4458,8 +4465,8 @@
           "composite_score": 8.867,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies HQC in a post-quantum setting, presenting efficient and unified RTL accelerator designs for HQC-128, HQC-192, and HQC-256.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:57:42.271505Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:25:00.068542Z"
         }
       ]
     },
@@ -4494,8 +4501,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a high-performance GPU implementation of Hamming Quasi-Cyclic (HQC), a code-based key encapsulation mechanism (KEM), with significant optimizations for binary polynomial multiplication over Galois Field GF(2).",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:57:42.271505Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:25:00.068542Z"
         }
       ]
     },
@@ -4511,10 +4518,10 @@
       "year": 2025,
       "publication_date": "2025-09-05",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 11,
+      "citation_count": 9,
       "doi": "10.46586/tches.v2025.i4.254-289",
       "arxiv_id": null,
-      "semantic_scholar_id": null,
+      "semantic_scholar_id": "4df0060ba46fe7b49c3311c5894ac384d454063d",
       "url": "https://doi.org/10.46586/tches.v2025.i4.254-289",
       "pdf_url": "https://tches.iacr.org/index.php/TCHES/article/download/12410/12139",
       "oa_pdf_url": "https://tches.iacr.org/index.php/TCHES/article/download/12410/12139",
@@ -4525,11 +4532,11 @@
           "category_id": "standardized_algorithms",
           "category_name": "Standardized Post-Quantum Algorithms",
           "subcategory_name": "HQC",
-          "composite_score": 8.708,
+          "composite_score": 9.145,
           "llm_relevance": 10.0,
           "rationale": "This paper presents the first multi-value plaintext-checking and full-decryption oracle attacks targeting the HQC key encapsulation mechanism, a post-quantum cryptography scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:57:42.271505Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:25:00.068542Z"
         }
       ]
     },
@@ -4546,10 +4553,10 @@
       "year": 2022,
       "publication_date": "2022-09-28",
       "venue": "Radiotekhnika",
-      "citation_count": 79,
+      "citation_count": 765,
       "doi": "10.30837/rt.2022.3.210.05",
       "arxiv_id": null,
-      "semantic_scholar_id": null,
+      "semantic_scholar_id": "5fdbbb3b96937cc0a5e10acf8714990098be70d4",
       "url": "https://doi.org/10.30837/rt.2022.3.210.05",
       "pdf_url": "https://rt.nure.ua/article/download/268572/264143",
       "oa_pdf_url": "https://rt.nure.ua/article/download/268572/264143",
@@ -4560,11 +4567,11 @@
           "category_id": "standardized_algorithms",
           "category_name": "Standardized Post-Quantum Algorithms",
           "subcategory_name": "NIST PQC standardization process",
-          "composite_score": 8.29,
+          "composite_score": 8.9,
           "llm_relevance": 10.0,
           "rationale": "The paper is a status report on the third round of the NIST post-quantum cryptography standardization process, directly studying the topic of NIST PQC standardization process.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:58:29.701387Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:25:50.487328Z"
         }
       ]
     },
@@ -4596,11 +4603,11 @@
           "category_id": "standardized_algorithms",
           "category_name": "Standardized Post-Quantum Algorithms",
           "subcategory_name": "NIST PQC standardization process",
-          "composite_score": 7.226,
+          "composite_score": 7.207,
           "llm_relevance": 8.0,
-          "rationale": "The paper discusses the security of NIST post-quantum standardization candidates, specifically RYDE, MIRA, and MiRitH, against partial key exposure attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:58:29.701387Z"
+          "rationale": "The paper targets NIST post-quantum cryptography standardization process candidates, specifically RYDE, MIRA, and MiRitH digital signatures schemes, and analyzes their security in the context of partial key exposure attacks.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:25:50.487328Z"
         }
       ]
     },
@@ -4632,11 +4639,11 @@
           "category_id": "standardized_algorithms",
           "category_name": "Standardized Post-Quantum Algorithms",
           "subcategory_name": "NIST PQC standardization process",
-          "composite_score": 7.486,
+          "composite_score": 7.465,
           "llm_relevance": 9.0,
           "rationale": "The paper provides a mathematically oriented overview of NIST's post-quantum cryptography standardization process, specifically focusing on the round-three finalists.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:58:29.701387Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:25:50.487328Z"
         }
       ]
     },
@@ -4671,8 +4678,8 @@
           "composite_score": 8.6,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies quantum cryptanalysis of binary elliptic curves, a specific post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:58:50.268312Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:26:16.163330Z"
         }
       ]
     },
@@ -4704,8 +4711,8 @@
           "composite_score": 8.458,
           "llm_relevance": 9.0,
           "rationale": "The paper discusses a new quantum attack on the shortest-path lattice problem, which is a key component of lattice-based cryptography, and its implications for post-quantum schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:58:50.268312Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:26:16.163330Z"
         }
       ]
     },
@@ -4737,8 +4744,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a polynomial-time quantum algorithm for the Dihedral Coset Problem, which is a key component in the quantum cryptanalysis of lattice-based post-quantum schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:58:50.268312Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:26:16.163330Z"
         }
       ]
     },
@@ -4807,8 +4814,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a key recovery attack on UOV, a post-quantum multivariate scheme, using $p^\nell$-truncated polynomial rings.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:33.078145Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:07.562250Z"
         }
       ]
     },
@@ -4841,8 +4848,8 @@
           "composite_score": 8.228,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies a key recovery attack on a post-quantum scheme, specifically multi-layer UOV signatures, with a focus on the MinRank attack and quantum algorithms.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:33.078145Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:07.562250Z"
         }
       ]
     },
@@ -4878,8 +4885,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the MinRank attack, a key aspect of classical cryptanalysis in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:33.078145Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:07.562250Z"
         }
       ]
     },
@@ -4913,8 +4920,8 @@
           "composite_score": 8.25,
           "llm_relevance": 9.0,
           "rationale": "The paper focuses on the security analysis of multivariate public-key cryptography, specifically the Rainbow scheme, which is a post-quantum candidate.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:33.078145Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:07.562250Z"
         }
       ]
     },
@@ -4946,9 +4953,9 @@
           "subcategory_name": "Lattice reduction algorithms (LLL and BKZ)",
           "composite_score": 9.039,
           "llm_relevance": 10.0,
-          "rationale": "The paper directly studies the LLL algorithm, a core contribution to lattice reduction algorithms in the PQC context.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:52.476002Z"
+          "rationale": "The paper directly studies the LLL algorithm, a core contribution to lattice reduction algorithms in post-quantum cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:21.173362Z"
         }
       ]
     },
@@ -4982,8 +4989,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper provides a provable correctness analysis of the FFT-based dual attack over the general dual lattice, directly addressing lattice reduction algorithms in the context of LWE.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:52.476002Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:21.173362Z"
         }
       ]
     },
@@ -5020,8 +5027,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the BKZ algorithm, a key lattice reduction algorithm in PQC, and proposes a framework for parameter separation in BKZ reduction.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T12:59:52.476002Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:27:21.173362Z"
         }
       ]
     },
@@ -5056,8 +5063,8 @@
           "composite_score": 8.789,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies side-channel attacks on Dilithium, a lattice-based signature scheme, in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:00:36.780583Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:18.687494Z"
         }
       ]
     },
@@ -5098,8 +5105,8 @@
           "composite_score": 8.621,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies side-channel attacks on Dilithium, a post-quantum digital signature scheme.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:00:36.780583Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:18.687494Z"
         }
       ]
     },
@@ -5136,8 +5143,8 @@
           "composite_score": 8.501,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a side-channel attack on Dilithium, a lattice-based digital signature scheme, making it directly relevant to the topic of side-channel attacks in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:00:36.780583Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:18.687494Z"
         }
       ]
     },
@@ -5173,8 +5180,8 @@
           "composite_score": 8.523,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies side-channel attacks on lattice-based encryption, specifically Kyber, in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:00:36.780583Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:18.687494Z"
         }
       ]
     },
@@ -5215,8 +5222,8 @@
           "composite_score": 9.35,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies timing vulnerabilities in Kyber, a post-quantum key encapsulation mechanism.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:01.571945Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:33.180569Z"
         }
       ]
     },
@@ -5251,8 +5258,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a platform for automated screening of constant-time risks in PQC C implementations, specifically targeting KyberSlash and other PQC algorithms.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:01.571945Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:33.180569Z"
         },
         {
           "category_id": "implementation_performance",
@@ -5261,8 +5268,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a constant-time analysis platform specifically for PQC C implementations, directly addressing the topic of constant-time implementations.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:29.068920Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:38.476638Z"
         }
       ]
     },
@@ -5294,9 +5301,9 @@
           "subcategory_name": "Timing and power analysis",
           "composite_score": 7.35,
           "llm_relevance": 9.0,
-          "rationale": "This paper directly studies the security of ML-DSA against correlation power analysis in a post-quantum setting, proposing a hardware/software co-design to prevent CPA attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:01.571945Z"
+          "rationale": "This paper directly addresses the topic of timing and power analysis in post-quantum cryptography, specifically focusing on correlation power analysis attacks against the ML-DSA algorithm.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:33.180569Z"
         }
       ]
     },
@@ -5329,8 +5336,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper improves correlation power analysis on masked Kyber with a lattice attack, directly addressing the topic of timing and power analysis in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:01.571945Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:28:33.180569Z"
         }
       ]
     },
@@ -5365,8 +5372,8 @@
           "composite_score": 9.18,
           "llm_relevance": 10.0,
           "rationale": "This paper presents two new key-recovery fault attacks on randomized/hedged Dilithium, specifically targeting the randomized signing mode and demonstrating successful key recovery with as little as 1024 and 512 faulty signatures.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:30.370523Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:29:20.466099Z"
         }
       ]
     },
@@ -5401,8 +5408,8 @@
           "composite_score": 8.578,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies fault injection attacks on Kyber, a post-quantum key encryption algorithm, and proposes a robust error detection mechanism to counter such attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:30.370523Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:29:20.466099Z"
         }
       ]
     },
@@ -5441,8 +5448,8 @@
           "composite_score": 8.636,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a differential fault attack on Dilithium, a post-quantum digital signature scheme, and proposes countermeasures against the attack.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:30.370523Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:29:20.466099Z"
         }
       ]
     },
@@ -5479,8 +5486,8 @@
           "composite_score": 8.482,
           "llm_relevance": 9.0,
           "rationale": "This paper proposes a new fault attack on LWE-based KEMs, specifically targeting Kyber, which is a post-quantum key encapsulation mechanism.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:01:30.370523Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:29:20.466099Z"
         }
       ]
     },
@@ -5512,8 +5519,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the tightness of Fujisaki-Okamoto proofs in the quantum random oracle model, a core contribution to the topic of security proofs and reductions in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:18.674088Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:03.064299Z"
         }
       ]
     },
@@ -5548,8 +5555,8 @@
           "composite_score": 7.681,
           "llm_relevance": 8.0,
           "rationale": "This paper provides formal security proofs for the use of CPA-secure KEMs in the TLS 1.3 handshake, including in the quantum random oracle model, and demonstrates significant performance improvements.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:18.674088Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:03.064299Z"
         }
       ]
     },
@@ -5583,8 +5590,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "The paper proves new security theorems in the quantum random oracle model, specifically the Extract-Amplify-Measure O2H theorems, and applies them to security reductions of Fujisaki-Okamoto variants.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:18.674088Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:03.064299Z"
         }
       ]
     },
@@ -5618,8 +5625,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper provides security proofs and reductions for the Fujisaki-Okamoto transform, a key concept in post-quantum cryptography, in the quantum random oracle model.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:18.674088Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:03.064299Z"
         }
       ]
     },
@@ -5654,8 +5661,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a concrete security analysis of LWE with small secret, directly addressing the topic of quantum security levels and security estimations.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:44.171441Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:37.367750Z"
         }
       ]
     },
@@ -5723,8 +5730,8 @@
           "composite_score": 8.146,
           "llm_relevance": 9.0,
           "rationale": "The paper estimates the quantum security of an LWE-based KEM using the Lattice Estimator, targeting 2^325 security against lattice attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:02:44.171441Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:37.367750Z"
         }
       ]
     },
@@ -5898,8 +5905,8 @@
           "composite_score": 9.084,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the post-quantum digital signature scheme Dilithium, a lattice-based signature, and presents a high-throughput GPU implementation.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:03:56.974214Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:54.265633Z"
         }
       ]
     },
@@ -5932,8 +5939,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies post-quantum digital signatures, specifically multivariate cryptography and its security analysis.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:03:56.974214Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:54.265633Z"
         }
       ]
     },
@@ -6004,8 +6011,8 @@
           "composite_score": 8.394,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a lightweight, post-quantum secure hash-based signature scheme for Industrial Internet of Things, providing formal security guarantees and practical system design.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:03:56.974214Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:54.265633Z"
         }
       ]
     },
@@ -6040,8 +6047,8 @@
           "composite_score": 8.573,
           "llm_relevance": 9.0,
           "rationale": "This paper surveys post-quantum PKI applications, benchmarking practices, and reference implementations, directly addressing post-quantum PKI systems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:37.375413Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:32:46.985425Z"
         }
       ]
     },
@@ -6074,8 +6081,8 @@
           "composite_score": 8.473,
           "llm_relevance": 10.0,
           "rationale": "The paper presents Merkle Tree Certificate-based PKI architectures for Kubernetes and 5G Core networks, which is a direct application of post-quantum PKI.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:37.375413Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:32:46.985425Z"
         }
       ]
     },
@@ -6107,8 +6114,8 @@
           "composite_score": 8.45,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies post-quantum PKI migration, including hybrid certificate chains and a migration framework for enterprise TLS.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:37.375413Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:32:46.985425Z"
         }
       ]
     },
@@ -6141,8 +6148,8 @@
           "composite_score": 8.449,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the impact of post-quantum certificate chain sizes on TLS deployments, specifically comparing Merkle Tree Certificates with CDN-based optimizations.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:37.375413Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:32:46.985425Z"
         }
       ]
     },
@@ -6176,8 +6183,8 @@
           "composite_score": 8.7,
           "llm_relevance": 9.0,
           "rationale": "Paper directly studies the performance evaluation of post-quantum TLS configurations, including hybrid and post-quantum primitives, and their impact on TLS performance.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:53.778141Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:11.864534Z"
         }
       ]
     },
@@ -6211,9 +6218,9 @@
           "subcategory_name": "TLS 1.3 and post-quantum TLS",
           "composite_score": 8.243,
           "llm_relevance": 9.0,
-          "rationale": "This paper provides a comprehensive survey on post-quantum TLS, classifying existing solutions and identifying the most reasonable candidates, making it a foundational reference for the topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:53.778141Z"
+          "rationale": "This paper provides a comprehensive survey on post-quantum TLS, classifying existing solutions, analyzing their contributions, and identifying the most reasonable candidates for post-quantum TLS.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:11.864534Z"
         },
         {
           "category_id": "implementation_performance",
@@ -6222,8 +6229,8 @@
           "composite_score": 7.9,
           "llm_relevance": 8.0,
           "rationale": "The paper surveys post-quantum TLS solutions, including performance experiments, which aligns with the topic of latency and throughput benchmarks in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:32.265825Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:42.667439Z"
         }
       ]
     },
@@ -6288,8 +6295,8 @@
           "composite_score": 7.591,
           "llm_relevance": 9.0,
           "rationale": "This paper conducts a cross-layer experimental study on post-quantum key exchange in TLS 1.3, specifically comparing ML-KEM, HQC, and hybrid schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:04:53.778141Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:11.864534Z"
         }
       ]
     },
@@ -6322,8 +6329,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies the post-quantum Signal protocol's initial handshake PQXDH, analyzing its deniability guarantees.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:06:48.276251Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:57.585462Z"
         }
       ]
     },
@@ -6359,8 +6366,8 @@
           "composite_score": 8.452,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a post-quantum end-to-end secure protocol for instant messaging applications, using lattice-based primitives and achieving injective mutual authentication and session-key secrecy.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:06:48.276251Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:57.585462Z"
         }
       ]
     },
@@ -6392,8 +6399,8 @@
           "composite_score": 8.066,
           "llm_relevance": 9.0,
           "rationale": "This paper focuses on post-quantum cryptography migration and risk assessment for secure messaging, specifically evaluating the impact of the Harvest Now, Decrypt Later attack model on long-lived sensitive data.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:06:48.276251Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:57.585462Z"
         }
       ]
     },
@@ -6427,8 +6434,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "The paper studies post-quantum secure messaging protocols, including Signal's Double Ratchet, Triple Ratchet, Apple's PQ3, and the Messaging Layer Security Standard, and identifies hiding spots and evaluates their bandwidths.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:06:48.276251Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:57.585462Z"
         }
       ]
     },
@@ -6462,8 +6469,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a comprehensive survey of widely deployed protocols, including IPsec, and their post-quantum cryptography migration status.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:05:27.093980Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:34:15.567674Z"
         }
       ]
     },
@@ -6497,8 +6504,8 @@
           "composite_score": 8.837,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies post-quantum IKEv2 and its implementation on embedded automotive platforms, addressing the quantum threat to IPsec.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:05:27.093980Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:34:15.567674Z"
         }
       ]
     },
@@ -6531,8 +6538,8 @@
           "composite_score": 8.729,
           "llm_relevance": 10.0,
           "rationale": "The paper directly addresses post-quantum cryptography for XML and SAML Single Sign-On protocols.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:05:27.093980Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:34:15.567674Z"
         }
       ]
     },
@@ -6563,9 +6570,9 @@
           "subcategory_name": "VPN and IPsec",
           "composite_score": 8.0,
           "llm_relevance": 10.0,
-          "rationale": "This paper directly studies post-quantum VPNs and presents a new protocol, PQ-MESH, for dynamically discovered peers.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:05:27.093980Z"
+          "rationale": "This paper directly studies post-quantum key establishment for dynamically discovered peers in VPNs, specifically addressing the trade-off between KEM selection, key distribution, and wire image.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:34:15.567674Z"
         }
       ]
     },
@@ -6601,8 +6608,8 @@
           "composite_score": 8.7,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a post-quantum KEM-based authentication protocol, Muckle#, which is a direct contribution to the topic of SSH and secure authentication in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:07:12.463643Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:10.789063Z"
         },
         {
           "category_id": "hybrid_cryptography",
@@ -6611,8 +6618,8 @@
           "composite_score": 9.35,
           "llm_relevance": 10.0,
           "rationale": "The paper proposes a hybrid key exchange protocol, Muckle#, which utilizes post-quantum KEMs for implicit authentication, directly addressing the topic of hybrid key exchange in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:40.770462Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:35.272250Z"
         }
       ]
     },
@@ -6650,8 +6657,8 @@
           "composite_score": 8.7,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a post-quantum authentication protocol for IoT systems, using lattice-based cryptography and providing mutual authentication and fine-grained revocation.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:07:12.463643Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:10.789063Z"
         }
       ]
     },
@@ -6684,8 +6691,8 @@
           "composite_score": 8.303,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a post-quantum authentication protocol specifically designed for 5G-V2X systems, addressing the challenges of implementing lattice-based schemes in time-critical links.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:07:12.463643Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:10.789063Z"
         }
       ]
     },
@@ -6718,8 +6725,8 @@
           "composite_score": 8.35,
           "llm_relevance": 10.0,
           "rationale": "The paper proposes two novel post-quantum secure PAKE protocols, addressing security and efficiency concerns in IoT applications.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:07:12.463643Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:10.789063Z"
         }
       ]
     },
@@ -6757,8 +6764,8 @@
           "composite_score": 9.128,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies post-quantum blockchain security, proposing a framework to protect decentralized ledgers from quantum threats.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:31.162285Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:23.472999Z"
         }
       ]
     },
@@ -6790,8 +6797,8 @@
           "composite_score": 9.093,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies post-quantum blockchain security, evaluating cryptographic models and regulatory compliance for financial data governance.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:31.162285Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:23.472999Z"
         }
       ]
     },
@@ -6831,8 +6838,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the security of blockchain and distributed ledger systems in the context of post-quantum cryptography, including resource estimates and mitigation strategies for quantum attacks on elliptic curve cryptocurrencies.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:31.162285Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:23.472999Z"
         }
       ]
     },
@@ -6867,9 +6874,9 @@
           "subcategory_name": "Blockchain and distributed ledger security",
           "composite_score": 8.0,
           "llm_relevance": 10.0,
-          "rationale": "This paper presents a post-quantum synchronized multi-signature scheme for blockchain protocols, improving upon the state-of-the-art in efficiency and scalability.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:31.162285Z"
+          "rationale": "This paper presents a post-quantum synchronized multi-signature scheme for blockchain protocols, improving efficiency and scalability.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:35:23.472999Z"
         },
         {
           "category_id": "hybrid_cryptography",
@@ -6878,8 +6885,8 @@
           "composite_score": 6.7,
           "llm_relevance": 8.0,
           "rationale": "This paper presents a post-quantum synchronized multi-signature scheme from lattices, which is a type of hybrid signature.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:28.615553Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:50.378361Z"
         },
         {
           "category_id": "research_directions",
@@ -6888,8 +6895,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a post-quantum synchronized multi-signature scheme from lattices, specifically designed for high-throughput blockchain protocols, making it a direct contribution to the topic of quantum-resistant blockchain protocols.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:07.968125Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:52:36.267619Z"
         }
       ]
     },
@@ -6922,8 +6929,8 @@
           "composite_score": 8.7,
           "llm_relevance": 9.0,
           "rationale": "This paper focuses on lightweight post-quantum cryptography for IoT applications, discussing challenges and optimization techniques for its implementation.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:18.494756Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:21.967193Z"
         }
       ]
     },
@@ -6959,8 +6966,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents optimized implementations of post-quantum cryptography algorithms on a 16-bit microcontroller, directly addressing the topic of IoT and embedded-device cryptography in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:18.494756Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:21.967193Z"
         }
       ]
     },
@@ -6992,8 +6999,8 @@
           "composite_score": 8.383,
           "llm_relevance": 10.0,
           "rationale": "The paper proposes a post-quantum cryptography framework for IoT devices in e-learning platforms, using NIST-standardized ML-KEM and ML-DSA primitives.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:18.494756Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:21.967193Z"
         },
         {
           "category_id": "migration_agility",
@@ -7002,8 +7009,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a post-quantum key management framework with adaptive trust scoring for secure cloud-IoT e-learning platforms, using NIST-standardized post-quantum primitives.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:19:25.963703Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:48:23.764065Z"
         }
       ]
     },
@@ -7038,8 +7045,8 @@
           "composite_score": 8.44,
           "llm_relevance": 10.0,
           "rationale": "The paper focuses on post-quantum cryptography for IoT networks, including resource-constrained devices, making it directly relevant to the topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:08:18.494756Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:21.967193Z"
         }
       ]
     },
@@ -7073,8 +7080,8 @@
           "composite_score": 8.7,
           "llm_relevance": 9.0,
           "rationale": "The paper explores hybrid post-quantum cryptography as a transitional security solution for 6G networks, evaluating NIST-standardized PQC algorithms and proposing a quantum-resistant 6G-AKA framework.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:23.675738Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:37.269049Z"
         }
       ]
     },
@@ -7109,9 +7116,9 @@
           "subcategory_name": "Classical and post-quantum cryptographic combinations",
           "composite_score": 7.593,
           "llm_relevance": 9.0,
-          "rationale": "This paper presents a commitment-based hybrid post-quantum model that combines classical and post-quantum primitives to improve authentication efficiency in multi-file cloud storage.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:23.675738Z"
+          "rationale": "The paper presents a commitment-based hybrid post-quantum model combining classical and post-quantum primitives for multi-file cloud storage, directly addressing the topic of classical and post-quantum cryptographic combinations.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:37.269049Z"
         }
       ]
     },
@@ -7148,8 +7155,8 @@
           "composite_score": 8.7,
           "llm_relevance": 9.0,
           "rationale": "The paper presents a novel solution for combining classical and post-quantum cryptography, as well as quantum key distribution, into existing network security protocols.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:23.675738Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:37.269049Z"
         }
       ]
     },
@@ -7179,8 +7186,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a comprehensive Hybrid Post-Quantum Cryptographic framework that integrates NIST-finalized post-quantum algorithms with classical cryptographic primitives.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:23.675738Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:36:37.269049Z"
         }
       ]
     },
@@ -7214,9 +7221,9 @@
           "subcategory_name": "Hybrid key exchange",
           "composite_score": 8.5,
           "llm_relevance": 10.0,
-          "rationale": "The paper presents a hybrid key exchange protocol secure against harvest-now-decrypt-later attacks by quantum adversaries, combining a classical PAKE with a post-quantum KEM.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:40.770462Z"
+          "rationale": "The paper presents a hybrid password-authenticated key exchange protocol secure against harvest-now-decrypt-later attacks by quantum adversaries, which is a direct study of hybrid key exchange in a post-quantum setting.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:35.272250Z"
         }
       ]
     },
@@ -7252,8 +7259,8 @@
           "composite_score": 8.379,
           "llm_relevance": 10.0,
           "rationale": "The paper formally analyzes a post-quantum hybrid key exchange SSH Transport Layer protocol, directly studying the topic in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:40.770462Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:35.272250Z"
         }
       ]
     },
@@ -7285,8 +7292,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies hybrid key exchange in a post-quantum setting, implementing hybrid key encapsulation mechanisms and providing a hybrid key exchange framework.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:09:40.770462Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:35.272250Z"
         }
       ]
     },
@@ -7320,8 +7327,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a compact hybrid signature construction method combining two randomized signatures, specifically for post-quantum cryptography, with a focus on reducing signature size and maintaining security.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:28.615553Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:50.378361Z"
         }
       ]
     },
@@ -7352,9 +7359,9 @@
           "subcategory_name": "Hybrid signatures",
           "composite_score": 8.5,
           "llm_relevance": 10.0,
-          "rationale": "This paper presents a machine-checked proof of EUF-CMA security for a hybrid Fiat-Shamir signature scheme, a direct contribution to the post-quantum cryptography topic of hybrid signatures.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:28.615553Z"
+          "rationale": "This paper presents a machine-checked proof of EUF-CMA security for a hybrid Fiat-Shamir signature scheme, a direct contribution to the post-quantum security of hybrid signatures.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:50.378361Z"
         }
       ]
     },
@@ -7386,8 +7393,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper introduces a hybrid signature scheme, SOLMAE, that combines the strengths of existing lattice-based signatures, achieving improved efficiency and security trade-offs.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:28.615553Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:37:50.378361Z"
         }
       ]
     },
@@ -7422,8 +7429,8 @@
           "composite_score": 8.05,
           "llm_relevance": 8.0,
           "rationale": "The paper proposes a hybrid cryptographic scheme that integrates post-quantum key exchange with classical ECDSA-based signature scheme, maintaining backward compatibility with existing infrastructure.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:32.096489Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:38:24.281363Z"
         }
       ]
     },
@@ -7455,8 +7462,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper systematizes knowledge on post-quantum TLS migration, including hybrid handshakes, PSKs, and key update strategies, which are all relevant to classical-PQC interoperability.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:32.096489Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:38:24.281363Z"
         },
         {
           "category_id": "migration_agility",
@@ -7465,8 +7472,18 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper systematizes post-quantum TLS migration, covering key establishment, authentication, and certificate strategies, with a focus on hybrid and composite approaches.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:19:25.963703Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:48:23.764065Z"
+        },
+        {
+          "category_id": "protocols_applications",
+          "category_name": "Cryptographic Protocols and Applications",
+          "subcategory_name": "TLS 1.3 and post-quantum TLS",
+          "composite_score": 7.85,
+          "llm_relevance": 9.0,
+          "rationale": "This paper systematizes post-quantum TLS migration, covering key establishment, authentication, and deployment strategies, with a focus on hybrid handshakes and transitional architectures.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:33:11.864534Z"
         }
       ]
     },
@@ -7498,8 +7515,8 @@
           "composite_score": 7.331,
           "llm_relevance": 8.0,
           "rationale": "The paper evaluates the performance of post-quantum algorithms in Verifiable Credential systems, providing practical guidelines for implementing quantum-resistant VC systems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:32.096489Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:38:24.281363Z"
         }
       ]
     },
@@ -7533,9 +7550,9 @@
           "subcategory_name": "Classical-PQC interoperability",
           "composite_score": 7.35,
           "llm_relevance": 9.0,
-          "rationale": "The paper proposes a quantum-resilient cross-chain interoperability protocol framework with backward compatibility, addressing the topic of classical-PQC interoperability.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:10:32.096489Z"
+          "rationale": "The paper proposes a quantum-resilient cross-chain interoperability protocol framework that incorporates post-quantum cryptographic techniques and ensures backward compatibility with current classical systems.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:38:24.281363Z"
         }
       ]
     },
@@ -7573,8 +7590,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "Paper introduces a hybrid key-encapsulation mechanism, X-Wing, which combines X25519 and ML-KEM-768, and provides a proof of security for both classical and post-quantum settings.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:19.669290Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:08.273643Z"
         }
       ]
     },
@@ -7607,8 +7624,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies robust hybrid KEM combiners, a key aspect of post-quantum key derivation and combination mechanisms.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:19.669290Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:08.273643Z"
         }
       ]
     },
@@ -7641,8 +7658,8 @@
           "composite_score": 7.692,
           "llm_relevance": 8.0,
           "rationale": "The paper constructs dual PRFs, which are assumed in the design of various protocols including MLS, and provides a generic validation of the dual PRF assumption.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:19.669290Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:08.273643Z"
         }
       ]
     },
@@ -7708,8 +7725,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies downgrade attack prevention in a post-quantum setting, providing a game-based definition and proof of a combiner that ensures downgrade resilience.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:22.763794Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:21.468026Z"
         }
       ]
     },
@@ -7742,8 +7759,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a hybrid ML framework for intrusion detection and downgrade attack prevention in post-quantum cryptography migration, with a focus on protecting against downgrade attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:22.763794Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:21.468026Z"
         }
       ]
     },
@@ -7775,8 +7792,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper directly studies downgrade attack prevention in a post-quantum setting, analyzing the ITU-T X.509 extensions for PQC migration and proposing mitigating policies to protect against downgrade attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:22.763794Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:21.468026Z"
         }
       ]
     },
@@ -7808,8 +7825,8 @@
           "composite_score": 6.7,
           "llm_relevance": 8.0,
           "rationale": "The paper discusses downgrade attacks during transition and presents hash-anchored responses to prevent them in a post-quantum setting.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:11:22.763794Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:21.468026Z"
         }
       ]
     },
@@ -7841,8 +7858,8 @@
           "composite_score": 7.85,
           "llm_relevance": 10.0,
           "rationale": "This paper directly addresses migration from RSA and ECC to post-quantum cryptography, proposing a framework for making informed migration decisions.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:23.567700Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:25.163547Z"
         }
       ]
     },
@@ -7876,8 +7893,8 @@
           "composite_score": 7.4,
           "llm_relevance": 7.0,
           "rationale": "The paper introduces a difficulty-graded suite of ECDLP challenges, which motivates proactive migration to post-quantum signatures, aligning with the topic of migration from RSA and ECC.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:23.567700Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:25.163547Z"
         }
       ]
     },
@@ -7912,8 +7929,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper focuses on migrating blockchain systems to post-quantum cryptography, specifically replacing classical primitives with Falcon-PKR, a post-quantum key recovery variant.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:23.567700Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:25.163547Z"
         }
       ]
     },
@@ -7949,8 +7966,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a hardware accelerator for lattice-based PQC, specifically designed for migration from RSA and ECC to post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:23.567700Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:25.163547Z"
         }
       ]
     },
@@ -7984,8 +8001,8 @@
           "composite_score": 8.446,
           "llm_relevance": 10.0,
           "rationale": "This paper presents an optimized implementation of Kyber and Dilithium on a 32-bit ARMv7-based Cortex-A device, using the NEON engine for computational efficiency.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:28.075966Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:31.389596Z"
         }
       ]
     },
@@ -8018,8 +8035,8 @@
           "composite_score": 8.23,
           "llm_relevance": 10.0,
           "rationale": "This paper presents optimized implementations of both Kyber and Dilithium on an embedded microcontroller, making it a direct contribution to the software implementation of PQC algorithms.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:28.075966Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:31.389596Z"
         }
       ]
     },
@@ -8054,8 +8071,8 @@
           "composite_score": 8.348,
           "llm_relevance": 10.0,
           "rationale": "This paper presents an optimized implementation of Dilithium, a post-quantum digital signature scheme, on an FPGA platform, which directly matches the topic of software implementation of PQC algorithms.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:28.075966Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:31.389596Z"
         }
       ]
     },
@@ -8091,8 +8108,8 @@
           "composite_score": 7.764,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a masked implementation of Kyber, a post-quantum secure key encapsulation mechanism algorithm, with performance results on various ARM architectures.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:12:28.075966Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:40:31.389596Z"
         }
       ]
     },
@@ -8128,8 +8145,8 @@
           "composite_score": 9.085,
           "llm_relevance": 10.0,
           "rationale": "This paper presents an optimized hardware-software co-design for Kyber and Dilithium on a RISC-V SoC FPGA, directly addressing the topic of hardware acceleration and FPGA implementations in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:26.500816Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:30.561099Z"
         }
       ]
     },
@@ -8164,8 +8181,8 @@
           "composite_score": 8.858,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a hardware accelerator for the ML-KEM algorithm, implemented in a 22nm ASIC technology, which is a direct example of hardware acceleration and FPGA implementations in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:26.500816Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:30.561099Z"
         }
       ]
     },
@@ -8198,8 +8215,8 @@
           "composite_score": 8.986,
           "llm_relevance": 10.0,
           "rationale": "The paper presents a novel NTT hardware architecture for CRYSTALS-Kyber, a post-quantum cryptography standard, and implements it on an FPGA platform.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:26.500816Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:30.561099Z"
         }
       ]
     },
@@ -8235,8 +8252,8 @@
           "composite_score": 9.05,
           "llm_relevance": 10.0,
           "rationale": "This paper proposes a high-performance hardware accelerator for Kyber, a lattice-based cryptography scheme, and achieves significant speedups and area-time product efficiencies on FPGAs.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:26.500816Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:30.561099Z"
         }
       ]
     },
@@ -8269,8 +8286,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a resource-efficient post-quantum cryptosystem, specifically designed for low-cost embedded devices, with a focus on hardware/software co-design and performance optimization.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:29.906337Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:34.683758Z"
         }
       ]
     },
@@ -8304,8 +8321,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "This paper focuses on designing a low-memory UOV architecture with runtime-flexible support for NIST security levels, addressing the challenges of compact UOV hardware acceleration.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:29.906337Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:34.683758Z"
         }
       ]
     },
@@ -8339,8 +8356,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper optimizes the memory and computational requirements of two post-quantum cryptographic schemes, HAETAE and SMAUG-T, on a resource-constrained IoT device, making it highly relevant to the topic of memory and computational requirements in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:29.906337Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:34.683758Z"
         }
       ]
     },
@@ -8374,8 +8391,8 @@
           "composite_score": 7.234,
           "llm_relevance": 8.0,
           "rationale": "The paper proposes a lightweight and quantum-resistant cryptographic scheme for secure IoV communication, with a focus on reducing polynomial multiplication complexity and minimizing coefficient leakage, which are relevant to the topic of memory and computational requirements in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:13:29.906337Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:41:34.683758Z"
         }
       ]
     },
@@ -8441,8 +8458,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "The paper introduces VERSO, a compact post-quantum signature scheme with 884-byte average signatures, addressing the topic of compact post-quantum signatures.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:28.263453Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:33.501773Z"
         }
       ]
     },
@@ -8477,9 +8494,9 @@
           "subcategory_name": "Key and signature sizes",
           "composite_score": 7.35,
           "llm_relevance": 9.0,
-          "rationale": "The paper proposes a novel design philosophy for post-quantum Authenticated Key Exchange that reduces the bandwidth footprint of lattice KEMs by safely trading minor decryption failures for size compression, directly addressing the topic of compact post-quantum key exchange.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:28.263453Z"
+          "rationale": "The paper proposes a novel design philosophy for post-quantum Authenticated Key Exchange (AKE) that reduces the bandwidth footprint of lattice KEMs by safely trading minor decryption failures for aggressive size compression, resulting in compact public keys and ciphertexts.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:33.501773Z"
         }
       ]
     },
@@ -8514,8 +8531,8 @@
           "composite_score": 8.435,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a thorough benchmarking of post-quantum digital signature schemes and key encapsulation mechanisms, including latency and throughput measurements, to support primitive selection and capacity planning for quantum-resistant deployments.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:32.265825Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:42.667439Z"
         }
       ]
     },
@@ -8549,8 +8566,8 @@
           "composite_score": 8.133,
           "llm_relevance": 9.0,
           "rationale": "This paper provides a thorough performance evaluation of post-quantum cryptography, including latency and throughput benchmarks for CRYSTALS-Kyber and CRYSTALS-Dilithium, and compares them to classical counterparts.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:32.265825Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:42.667439Z"
         }
       ]
     },
@@ -8588,8 +8605,8 @@
           "composite_score": 7.956,
           "llm_relevance": 8.0,
           "rationale": "This paper evaluates the performance of post-quantum cryptography in a real-world scenario, specifically the EDHOC protocol, and compares the execution time, energy consumption, memory usage, and network performance of various PQC schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:14:32.265825Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:42.667439Z"
         }
       ]
     },
@@ -8623,8 +8640,8 @@
           "composite_score": 8.15,
           "llm_relevance": 10.0,
           "rationale": "The paper focuses on constant-time sampling for HQC, a post-quantum cryptography candidate, and presents an efficient hardware implementation.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:29.068920Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:38.476638Z"
         }
       ]
     },
@@ -8658,8 +8675,8 @@
           "composite_score": 8.124,
           "llm_relevance": 9.0,
           "rationale": "Paper focuses on constant-time verification tools and their application to cryptographic implementations, with a binary-level analysis approach.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:29.068920Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:38.476638Z"
         }
       ]
     },
@@ -8694,9 +8711,9 @@
           "subcategory_name": "Constant-time implementations",
           "composite_score": 8.0,
           "llm_relevance": 10.0,
-          "rationale": "The paper presents a constant-time implementation of terSIDH, addressing a side-channel vulnerability and providing a secure C implementation.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:29.068920Z"
+          "rationale": "This paper presents a constant-time implementation of terSIDH, addressing a side-channel vulnerability and providing a secure C implementation.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:38.476638Z"
         }
       ]
     },
@@ -8732,8 +8749,8 @@
           "composite_score": 7.84,
           "llm_relevance": 8.0,
           "rationale": "The paper discusses a secure Gaussian sampler implementation for the post-quantum signature scheme Falcon, addressing limitations in its original floating-point arithmetic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:32.588821Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:58.672586Z"
         }
       ]
     },
@@ -8766,8 +8783,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a masked evaluation of the Knuth-Yao sampler, a building block for lattice-based cryptography, which is a key aspect of secure random number generation in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:32.588821Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:58.672586Z"
         }
       ]
     },
@@ -8804,8 +8821,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "This paper proposes an efficient masking design for discrete Gaussian sampling, a key method in post-quantum cryptographic key generation and signature schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:32.588821Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:58.672586Z"
         }
       ]
     },
@@ -8839,9 +8856,9 @@
           "subcategory_name": "Secure random number generation",
           "composite_score": 7.251,
           "llm_relevance": 8.0,
-          "rationale": "This paper focuses on improving the efficiency of a Gaussian sampler used in a lattice-based KEM, which is a key aspect of secure random number generation in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:15:32.588821Z"
+          "rationale": "This paper focuses on improving the efficiency of a Gaussian sampler used in a lattice-based KEM, which is a key component of post-quantum cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:43:58.672586Z"
         }
       ]
     },
@@ -8876,8 +8893,8 @@
           "composite_score": 8.55,
           "llm_relevance": 9.0,
           "rationale": "This paper focuses on the performance analysis of post-quantum cryptographic algorithms integrated with the liboqs library, which is a key aspect of cryptographic library integration.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:16:30.671351Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:44:51.564357Z"
         }
       ]
     },
@@ -8911,8 +8928,8 @@
           "composite_score": 7.85,
           "llm_relevance": 9.0,
           "rationale": "The paper presents an adaptive multi-algorithm key generation and exchange framework that dynamically selects among quantum key distribution, post-quantum cryptography, and classical Diffie-Hellman, and was implemented using liboqs.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:16:30.671351Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:44:51.564357Z"
         }
       ]
     },
@@ -8946,8 +8963,8 @@
           "composite_score": 8.225,
           "llm_relevance": 9.0,
           "rationale": "This paper evaluates the feasibility of integrating PQC algorithms, specifically BIKE, CRYSTALS-Kyber, and HQC, into a lightweight IoT platform using the Open Quantum Safe library.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:16:30.671351Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:44:51.564357Z"
         }
       ]
     },
@@ -9020,8 +9037,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "This paper directly addresses the topic of cryptographic inventory and dependency mapping, specifically operational dependencies in post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:16:35.496666Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:45:16.766516Z"
         }
       ]
     },
@@ -9053,8 +9070,8 @@
           "composite_score": 8.296,
           "llm_relevance": 9.0,
           "rationale": "The paper proposes a framework for cryptographic discovery and inventory mapping, specifically mentioning cryptographic bill of materials (CBOM) and source-code-independent analysis.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:16:35.496666Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:45:16.766516Z"
         }
       ]
     },
@@ -9086,8 +9103,8 @@
           "composite_score": 8.296,
           "llm_relevance": 9.0,
           "rationale": "The paper defines a cryptographic inventory doctrine and terms, emphasizing the importance of complete enumeration for cryptographic work.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:16:35.496666Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:45:16.766516Z"
         }
       ]
     },
@@ -9120,8 +9137,8 @@
           "composite_score": 8.759,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies quantum risk assessment in a post-quantum setting, proposing a unified risk scoring model and providing a prototype tool for practical applicability.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:17:17.788038Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:45:52.276344Z"
         }
       ]
     },
@@ -9163,8 +9180,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper proposes a framework for assessing post-quantum cryptography migration readiness in legacy systems, directly addressing cryptographic agility.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:18:18.367163Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:47:04.062506Z"
         },
         {
           "category_id": "migration_agility",
@@ -9173,8 +9190,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper proposes a migration framework and readiness score specifically for post-quantum cryptography, aligning with the topic of migration strategies for enterprise systems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:18:48.169384Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:47:45.667091Z"
         },
         {
           "category_id": "migration_agility",
@@ -9183,8 +9200,18 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper directly addresses post-quantum migration readiness and compliance with NIST PQC standards, proposing a framework and metrics for assessing and prioritizing migration efforts.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:20:01.381814Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:49:10.899012Z"
+        },
+        {
+          "category_id": "quantum_fundamentals",
+          "category_name": "Quantum Computing Fundamentals",
+          "subcategory_name": "Quantum computing threat models and timelines",
+          "composite_score": 7.85,
+          "llm_relevance": 9.0,
+          "rationale": "This paper directly addresses the quantum threat to cryptography, proposing a framework for legacy systems to migrate to NIST PQC standards, and includes a threat model and timeline for the quantum threat.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:29.182443Z"
         }
       ]
     },
@@ -9216,8 +9243,8 @@
           "composite_score": 8.2,
           "llm_relevance": 8.0,
           "rationale": "This paper assesses systemic post-quantum cyber risk through a mechanism-design perspective, providing a framework for incentive-compatible adoption of crypto-agile controls and equilibrium guarantees under uncertainty.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:17:17.788038Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:45:52.276344Z"
         }
       ]
     },
@@ -9252,8 +9279,8 @@
           "composite_score": 9.35,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the harvest-now-decrypt-later threat in the context of post-quantum cryptography, modeling and quantifying its impact on various sectors.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:17:39.278286Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:46:31.881248Z"
         }
       ]
     },
@@ -9286,8 +9313,8 @@
           "composite_score": 9.333,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies the 'harvest now decrypt later' threat in a post-quantum setting, specifically for distributed ledger networks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:17:39.278286Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:46:31.881248Z"
         }
       ]
     },
@@ -9320,8 +9347,8 @@
           "composite_score": 9.08,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies harvest-now-decrypt-later threats in a post-quantum setting, proposing a transition framework to mitigate them.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:17:39.278286Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:46:31.881248Z"
         }
       ]
     },
@@ -9353,8 +9380,8 @@
           "composite_score": 8.85,
           "llm_relevance": 9.0,
           "rationale": "The paper develops a framework for integrating post-quantum cryptography and cryptographic agility into global cybersecurity architectures.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:18:18.367163Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:47:04.062506Z"
         }
       ]
     },
@@ -9392,8 +9419,8 @@
           "composite_score": 8.479,
           "llm_relevance": 10.0,
           "rationale": "The paper introduces a crypto-agile hardware coprocessor for lattice- and code-based cryptosystems, specifically ML-KEM and HQC, with an effective agile sharing strategy.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:18:18.367163Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:47:04.062506Z"
         }
       ]
     },
@@ -9425,8 +9452,8 @@
           "composite_score": 8.591,
           "llm_relevance": 9.0,
           "rationale": "The paper provides a comprehensive review of post-quantum cryptography readiness, including migration strategies, barriers, and readiness measures for enterprise systems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:18:48.169384Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:47:45.667091Z"
         }
       ]
     },
@@ -9459,8 +9486,8 @@
           "composite_score": 8.419,
           "llm_relevance": 9.0,
           "rationale": "This paper develops a framework for hybrid classical-post-quantum migration in brownfield SCADA settings, which is a specific case of post-quantum migration strategies for enterprise systems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:18:48.169384Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:47:45.667091Z"
         }
       ]
     },
@@ -9492,8 +9519,8 @@
           "composite_score": 7.646,
           "llm_relevance": 8.0,
           "rationale": "The paper presents a post-quantum encryption architecture with self-hosted key management, which is a key aspect of post-quantum key management and certificate lifecycle.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:19:25.963703Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:48:23.764065Z"
         }
       ]
     },
@@ -9525,8 +9552,8 @@
           "composite_score": 7.987,
           "llm_relevance": 9.0,
           "rationale": "This paper thoroughly evaluates post-quantum cryptography schemes for IoT devices, aligning with NIST IR 8547 and CNSA 2.0, and provides a decision framework for migration.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:20:01.381814Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:49:10.899012Z"
         }
       ]
     },
@@ -9557,11 +9584,11 @@
           "category_id": "migration_agility",
           "category_name": "PQC Migration and Crypto-Agility",
           "subcategory_name": "Long-term data confidentiality",
-          "composite_score": 7.925,
+          "composite_score": 8.2,
           "llm_relevance": 8.0,
           "rationale": "The paper presents schemes for long-term secure deletion and everlasting security in a post-quantum setting, addressing the long-term data confidentiality topic.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:20:18.274846Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:49:25.964780Z"
         }
       ]
     },
@@ -9596,11 +9623,11 @@
           "category_id": "migration_agility",
           "category_name": "PQC Migration and Crypto-Agility",
           "subcategory_name": "Long-term data confidentiality",
-          "composite_score": 7.85,
+          "composite_score": 8.35,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies everlasting security in a post-quantum setting, matching the topic of long-term data confidentiality.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:20:18.274846Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:49:25.964780Z"
         }
       ]
     },
@@ -9638,9 +9665,9 @@
           "subcategory_name": "Long-term data confidentiality",
           "composite_score": 7.35,
           "llm_relevance": 9.0,
-          "rationale": "This paper proposes a risk scoring model for TLS connections against quantum threats, specifically addressing long-term confidentiality retention period.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:20:18.274846Z"
+          "rationale": "The paper proposes a risk scoring model for TLS connections against quantum threats, specifically addressing long-term confidentiality retention period.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:49:25.964780Z"
         }
       ]
     },
@@ -9673,8 +9700,8 @@
           "composite_score": 8.4,
           "llm_relevance": 8.0,
           "rationale": "This paper assesses the security of the HAWK signature scheme, a lattice-based candidate for NIST's post-quantum standardization campaign, against power analysis attacks.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:21:05.369219Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:50:23.769901Z"
         }
       ]
     },
@@ -9708,8 +9735,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "This paper proposes a secure linkable ring signature scheme based on the Lattice Isomorphism Problem, a key concept in improved lattice-based cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:21:05.369219Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:50:23.769901Z"
         }
       ]
     },
@@ -9741,8 +9768,8 @@
           "composite_score": 7.35,
           "llm_relevance": 9.0,
           "rationale": "The paper presents a new randomized algorithm for the lattice isomorphism problem, achieving a time complexity of $n^{n/2+o(n)}$, which is a significant improvement over previous bounds.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:21:05.369219Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:50:23.769901Z"
         }
       ]
     },
@@ -9774,9 +9801,9 @@
           "subcategory_name": "Quantum-resistant zero-knowledge proofs",
           "composite_score": 8.76,
           "llm_relevance": 10.0,
-          "rationale": "The paper directly studies ZK-STARK, a post-quantum zero-knowledge proof system, in a blockchain supply chain privacy application.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:21:23.582053Z"
+          "rationale": "The paper directly studies ZK-STARK, a post-quantum zero-knowledge proof system, in a blockchain application.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:50:36.381036Z"
         }
       ]
     },
@@ -9848,8 +9875,8 @@
           "composite_score": 8.25,
           "llm_relevance": 9.0,
           "rationale": "This paper extensively covers zk-SNARKs, a type of quantum-resistant zero-knowledge proof, with technical foundations, applications, and novel proposals.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:21:23.582053Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:50:36.381036Z"
         }
       ]
     },
@@ -9882,8 +9909,8 @@
           "composite_score": 8.05,
           "llm_relevance": 8.0,
           "rationale": "The paper surveys threshold signatures in post-quantum cryptography settings, including NIST standards and custom designs, with a focus on secure multi-party computation.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:22:09.176469Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:51:32.466118Z"
         }
       ]
     },
@@ -9915,8 +9942,8 @@
           "composite_score": 8.0,
           "llm_relevance": 10.0,
           "rationale": "The paper directly studies post-quantum secure multiparty computation, including a full architecture and security analysis.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:22:09.176469Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:51:32.466118Z"
         }
       ]
     },
@@ -9989,8 +10016,8 @@
           "composite_score": 8.927,
           "llm_relevance": 10.0,
           "rationale": "Paper directly studies post-quantum homomorphic encryption using RLWE, addressing quantum threats and computational limitations.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:22:29.875286Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:51:45.072593Z"
         }
       ]
     },
@@ -10026,8 +10053,8 @@
           "composite_score": 8.5,
           "llm_relevance": 10.0,
           "rationale": "This paper presents a CKKS-based homomorphic AES evaluation algorithm that achieves both low latency and high throughput, making it a direct contribution to post-quantum homomorphic encryption.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:22:29.875286Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:51:45.072593Z"
         }
       ]
     },
@@ -10060,8 +10087,8 @@
           "composite_score": 8.256,
           "llm_relevance": 9.0,
           "rationale": "This paper presents a novel homomorphic modular reduction algorithm for CKKS, a post-quantum homomorphic encryption scheme, with sublinear computational complexity.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:22:29.875286Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:51:45.072593Z"
         }
       ]
     },
@@ -10094,8 +10121,8 @@
           "composite_score": 9.1,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies quantum-resistant blockchain protocols, analyzing various post-quantum cryptographic methods for their feasibility in blockchain applications.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:07.968125Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:52:36.267619Z"
         }
       ]
     },
@@ -10133,8 +10160,8 @@
           "composite_score": 8.827,
           "llm_relevance": 10.0,
           "rationale": "This paper directly studies quantum-resistant blockchain protocols, proposing a novel framework and introducing a new signature scheme to protect against quantum threats.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:07.968125Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:52:36.267619Z"
         }
       ]
     },
@@ -10177,8 +10204,8 @@
           "composite_score": 9.05,
           "llm_relevance": 10.0,
           "rationale": "This paper presents the first formally verified implementations of Kyber, a post-quantum cryptosystem, with machine-checked proofs of correctness.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:34.682720Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:52:45.365448Z"
         }
       ]
     },
@@ -10216,8 +10243,8 @@
           "composite_score": 7.528,
           "llm_relevance": 8.0,
           "rationale": "The paper presents a system for automating cryptographic proofs in EasyCrypt, which is a post-quantum formal verification tool, and reports significant speedup in proof development for various protocols, including some NIST proposals.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:34.682720Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:52:45.365448Z"
         }
       ]
     },
@@ -10250,8 +10277,8 @@
           "composite_score": 7.114,
           "llm_relevance": 8.0,
           "rationale": "The paper formally verifies an ML-KEM implementation, which is a key aspect of post-quantum cryptography.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:34.682720Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:52:45.365448Z"
         }
       ]
     },
@@ -10285,9 +10312,9 @@
           "subcategory_name": "Quantum-safe identity and authentication systems",
           "composite_score": 8.5,
           "llm_relevance": 10.0,
-          "rationale": "This paper directly studies post-quantum anonymous credentials, specifically device binding protocols tailored to work with ML-DSA signature schemes.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:54.675459Z"
+          "rationale": "This paper directly studies post-quantum anonymous credentials, specifically device binding with ML-DSA, a standardized post-quantum signature scheme.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:53:11.163718Z"
         }
       ]
     },
@@ -10322,8 +10349,8 @@
           "composite_score": 8.352,
           "llm_relevance": 9.0,
           "rationale": "The paper presents a hybrid hashing strategy to enhance post-quantum resilience in zero-knowledge identification protocols, directly addressing the topic of quantum-safe identity and authentication systems.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:54.675459Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:53:11.163718Z"
         }
       ]
     },
@@ -10357,8 +10384,763 @@
           "composite_score": 7.959,
           "llm_relevance": 9.0,
           "rationale": "Paper presents a post-quantum identity-based encryption framework for secure authentication in 5G networks and cloud-native infrastructure.",
-          "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
-          "generated_at": "2026-12-14T13:23:54.675459Z"
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:53:11.163718Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.1103/physrevx.12.021049",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Hardware-Efficient, Fault-Tolerant Quantum Computation with Rydberg Atoms",
+      "authors": [
+        "Iris Cong",
+        "Harry Levine",
+        "Alexander Keesling",
+        "Dolev Bluvstein",
+        "Sheng-Tao Wang",
+        "Mikhail D. Lukin"
+      ],
+      "year": 2022,
+      "publication_date": "2022-06-01",
+      "venue": "Physical Review X",
+      "citation_count": 222,
+      "doi": "10.1103/physrevx.12.021049",
+      "arxiv_id": "2105.13501v3",
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.1103/physrevx.12.021049",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevX.12.021049",
+      "oa_pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevX.12.021049",
+      "source": "openalex",
+      "content_hash": "4a72fa653ffb0d75a987a107a01d745c50408a375e9be6f64581d154b48ce793",
+      "placements": [
+        {
+          "category_id": "quantum_fundamentals",
+          "category_name": "Quantum Computing Fundamentals",
+          "subcategory_name": "Principles of quantum computing",
+          "composite_score": 7.958,
+          "llm_relevance": 9.0,
+          "rationale": "The paper provides a detailed study on fault-tolerant quantum computation, a key principle of quantum computing, with a focus on neutral-atom arrays.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:11:26.090494Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.3390/sci8020047",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "A Comprehensive Review of Quantum-Resistant Architectures for Blockchain Security",
+      "authors": [
+        "Hamed Taherdoost"
+      ],
+      "year": 2026,
+      "publication_date": "2026-02-19",
+      "venue": "Sci",
+      "citation_count": 11,
+      "doi": "10.3390/sci8020047",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.3390/sci8020047",
+      "pdf_url": "https://www.mdpi.com/2413-4155/8/2/47/pdf",
+      "oa_pdf_url": "https://www.mdpi.com/2413-4155/8/2/47/pdf",
+      "source": "openalex",
+      "content_hash": "17d45427c0cee66651ffd285580ee128060d1f91c3f050b9ff5e601d1d9d2924",
+      "placements": [
+        {
+          "category_id": "quantum_fundamentals",
+          "category_name": "Quantum Computing Fundamentals",
+          "subcategory_name": "Quantum computing threat models and timelines",
+          "composite_score": 8.2,
+          "llm_relevance": 8.0,
+          "rationale": "The paper discusses the quantum threat scenario and its impact on blockchain security, including vulnerabilities in traditional cryptographic systems and the need for quantum-resistant architectures.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:29.182443Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.5281/zenodo.20344496",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Quantum Computing Threats to Cryptographic Infrastructure: A Quantitative Analysis of Post-Quantum Migration Readiness for National Security Systems",
+      "authors": [
+        "Laszlo Pokorny"
+      ],
+      "year": 2026,
+      "publication_date": "2026-05-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "citation_count": 0,
+      "doi": "10.5281/zenodo.20344496",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.5281/zenodo.20344496",
+      "pdf_url": "https://doi.org/10.5281/zenodo.20344496",
+      "oa_pdf_url": "",
+      "source": "openalex",
+      "content_hash": "008d41f010a62123fa67ea641edcc37556f6aaca08e8f3f5ce11af66625e1f95",
+      "placements": [
+        {
+          "category_id": "quantum_fundamentals",
+          "category_name": "Quantum Computing Fundamentals",
+          "subcategory_name": "Quantum computing threat models and timelines",
+          "composite_score": 8.0,
+          "llm_relevance": 10.0,
+          "rationale": "This paper directly studies the quantum threat timeline and its implications for post-quantum migration readiness, including resource estimates for breaking RSA and a quantitative analysis of the post-quantum migration challenge.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:29.182443Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.3390/sci8090229",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Barrett Modular Multiplication Optimization for Accelerating Number Theoretic Transform",
+      "authors": [
+        "Ahmed Alotaibi",
+        "Mohammed Benaissa"
+      ],
+      "year": 2026,
+      "publication_date": "2026-09-01",
+      "venue": "Sci",
+      "citation_count": 0,
+      "doi": "10.3390/sci8090229",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.3390/sci8090229",
+      "pdf_url": "https://doi.org/10.3390/sci8090229",
+      "oa_pdf_url": "https://doi.org/10.3390/sci8090229",
+      "source": "openalex",
+      "content_hash": "b96b02091890d9934bcff7b9ef017cfd21a6c1ee51927f1726fd5274465ab537",
+      "placements": [
+        {
+          "category_id": "mathematical_foundations",
+          "category_name": "Mathematical Foundations",
+          "subcategory_name": "Number theory and modular arithmetic",
+          "composite_score": 7.35,
+          "llm_relevance": 9.0,
+          "rationale": "This paper optimizes modular multiplication using Barrett reduction for lattice-based cryptography, a key application of number theory and modular arithmetic in post-quantum cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:14:33.375301Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/2113",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Post-Quantum PKE and More from a Noisy Unstructured Linear Algebraic Assumption: Beyond LWE and LPN",
+      "authors": [
+        "Riddhi Ghosal",
+        "Paul Lou",
+        "Amit Sahai"
+      ],
+      "year": 2026,
+      "publication_date": "2026-09-19",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/2113",
+      "pdf_url": "https://eprint.iacr.org/2026/2113.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "791fb98996cc111a809a973872ef2e082b5702969e22966c2d4876afe54033c9",
+      "placements": [
+        {
+          "category_id": "mathematical_foundations",
+          "category_name": "Mathematical Foundations",
+          "subcategory_name": "Computational complexity theory",
+          "composite_score": 6.7,
+          "llm_relevance": 8.0,
+          "rationale": "The paper introduces a new noisy linear algebraic assumption that is plausibly hard even given an oracle that breaks LWE or LPN, and provides constructions of various cryptographic primitives from this assumption.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:35.093086Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2024/1692",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "On the practicality of quantum sieving algorithms for the shortest vector problem",
+      "authors": [
+        "Joao F. Doriguello",
+        "George Giapitzakis",
+        "Alessandro Luongo",
+        "Aditya Morolia"
+      ],
+      "year": 2024,
+      "publication_date": "2024-10-17",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2024/1692",
+      "pdf_url": "https://eprint.iacr.org/2024/1692.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "34a028ebfe977e417ce725835e6053b22bbcf37a41c1f99f5f5ef4579cae6276",
+      "placements": [
+        {
+          "category_id": "mathematical_foundations",
+          "category_name": "Mathematical Foundations",
+          "subcategory_name": "Lattice theory and geometry of numbers",
+          "composite_score": 7.7,
+          "llm_relevance": 10.0,
+          "rationale": "This paper directly studies the shortest vector problem, a key lattice problem in post-quantum cryptography, and estimates the resources required to solve it using quantum sieving algorithms.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:15:39.286954Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/364",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "SPRINT: New Isogeny Proofs of Knowledge and Isogeny-Based Signatures",
+      "authors": [
+        "Thomas den Hollander",
+        "Shai Levin",
+        "Marzio Mula",
+        "Robi Pedersen",
+        "Daniel Slamanig",
+        "Sebastian A. Spindler"
+      ],
+      "year": 2026,
+      "publication_date": "2026-02-23",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/364",
+      "pdf_url": "https://eprint.iacr.org/2026/364.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "ea12af73dcb71ac084ce234670d8be5b14260be2d69a88c78300b08ac262ac49",
+      "placements": [
+        {
+          "category_id": "pqc_primitives",
+          "category_name": "Post-Quantum Cryptographic Primitives",
+          "subcategory_name": "Isogeny-based cryptography",
+          "composite_score": 8.5,
+          "llm_relevance": 10.0,
+          "rationale": "The paper focuses on isogeny-based cryptography, specifically constructing efficient polynomial IOP-based proof systems and introducing a new family of signature schemes relying on the $\nell$-isogeny path problem.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:21:06.496740Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/3238",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Space-Efficient Quantum Algorithm for the CSIDH Group Action",
+      "authors": [
+        "Xiuyu Qiu",
+        "Wei Yu",
+        "Kunpeng Wang",
+        "Jinkun Xu",
+        "Kaixian Tang"
+      ],
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/3238",
+      "pdf_url": "https://eprint.iacr.org/2026/3238.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "9b39ee58ef6e0e1a51c872c09e116e527be6ebcf42bf01a76a22c234eec0c028",
+      "placements": [
+        {
+          "category_id": "pqc_primitives",
+          "category_name": "Post-Quantum Cryptographic Primitives",
+          "subcategory_name": "Isogeny-based cryptography",
+          "composite_score": 8.0,
+          "llm_relevance": 10.0,
+          "rationale": "This paper directly studies the quantum circuit resources required for the CSIDH group action, a key component of isogeny-based cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:21:06.496740Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.1103/physreva.105.042604",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Progress toward practical quantum cryptanalysis by variational quantum cloning",
+      "authors": [
+        "Brian Coyle",
+        "Mina Doosti",
+        "Elham Kashefi",
+        "Niraj Kumar"
+      ],
+      "year": 2022,
+      "publication_date": "2022-04-11",
+      "venue": "Physical Review A",
+      "citation_count": 25,
+      "doi": "10.1103/physreva.105.042604",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.1103/physreva.105.042604",
+      "pdf_url": "https://www.research.ed.ac.uk/en/publications/d02425e9-a701-4938-b4d9-d721e8d9f7f9",
+      "oa_pdf_url": "https://www.research.ed.ac.uk/en/publications/d02425e9-a701-4938-b4d9-d721e8d9f7f9",
+      "source": "openalex",
+      "content_hash": "c431abba50f81774211576c8c5c896b33f98c9fbcb0f9f9cdadc8aae06e4835d",
+      "placements": [
+        {
+          "category_id": "cryptanalysis",
+          "category_name": "Cryptanalysis and Security Analysis",
+          "subcategory_name": "Quantum cryptanalysis",
+          "composite_score": 7.892,
+          "llm_relevance": 9.0,
+          "rationale": "The paper presents a quantum cryptanalysis algorithm, variational quantum cloning, which enables optimal approximate cloning strategies with short depth quantum circuits, directly addressing the topic of quantum cryptanalysis.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:26:16.163330Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/1048",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Unified Dual Attack Analyses: Covariance-Based Score Distribution Prediction for LWE",
+      "authors": [
+        "Yechen Li",
+        "Qunxiong Zheng"
+      ],
+      "year": 2026,
+      "publication_date": "2026-05-25",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/1048",
+      "pdf_url": "https://eprint.iacr.org/2026/1048.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "4a01867e5e951f9b954f483f6bf9eb40224ca8b33e894acb0ec98d47f978e543",
+      "placements": [
+        {
+          "category_id": "cryptanalysis",
+          "category_name": "Cryptanalysis and Security Analysis",
+          "subcategory_name": "Quantum security levels and security estimations",
+          "composite_score": 7.35,
+          "llm_relevance": 9.0,
+          "rationale": "This paper develops a unified estimation of the expectation and variance of the score in dual attacks on LWE, which is a key aspect of quantum security levels and security estimations in post-quantum cryptography.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:30:37.367750Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.46586/tches.v2025.i2.647-680",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Rudraksh: A compact and lightweight post-quantum key-encapsulation mechanism",
+      "authors": [
+        "Suparna Kundu",
+        "Archisman Ghosh",
+        "Angshuman Karmakar",
+        "Shreyas Sen",
+        "Ingrid M.R. Verbauwhede"
+      ],
+      "year": 2025,
+      "publication_date": "2025-03-04",
+      "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
+      "citation_count": 28,
+      "doi": "10.46586/tches.v2025.i2.647-680",
+      "arxiv_id": "2501.13799v1",
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.46586/tches.v2025.i2.647-680",
+      "pdf_url": "https://doi.org/10.46586/tches.v2025.i2.647-680",
+      "oa_pdf_url": "https://doi.org/10.46586/tches.v2025.i2.647-680",
+      "source": "openalex",
+      "content_hash": "263d6e3caf9ae45898cb5dee3063f6fbaff8006ccb28b24f7bea751ce714e644",
+      "placements": [
+        {
+          "category_id": "protocols_applications",
+          "category_name": "Cryptographic Protocols and Applications",
+          "subcategory_name": "Post-quantum key exchange",
+          "composite_score": 9.35,
+          "llm_relevance": 10.0,
+          "rationale": "This paper directly studies post-quantum key encapsulation, proposing a lightweight LWE-based KEM with clear security and performance analysis.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:32.067891Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.3390/electronics14040728",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Lightweight and Efficient Post Quantum Key Encapsulation Mechanism Based on Q-Problem",
+      "authors": [
+        "Mostefa Kara",
+        "Konstantinos Karampidis",
+        "Spyros Panagiotakis",
+        "Mohammad Ali A. Hammoudeh",
+        "Muhamad Felemban",
+        "Giorgos M. Papadourakis"
+      ],
+      "year": 2025,
+      "publication_date": "2025-02-13",
+      "venue": "Electronics",
+      "citation_count": 12,
+      "doi": "10.3390/electronics14040728",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.3390/electronics14040728",
+      "pdf_url": "https://www.mdpi.com/2079-9292/14/4/728/pdf?version=1739438912",
+      "oa_pdf_url": "https://www.mdpi.com/2079-9292/14/4/728/pdf?version=1739438912",
+      "source": "openalex",
+      "content_hash": "48e4dce3c98f94890f1827f0a41581f9c2e3874c5cf97fadc9f637f1c2eebb3a",
+      "placements": [
+        {
+          "category_id": "protocols_applications",
+          "category_name": "Cryptographic Protocols and Applications",
+          "subcategory_name": "Post-quantum key exchange",
+          "composite_score": 8.993,
+          "llm_relevance": 10.0,
+          "rationale": "The paper presents a post-quantum key encapsulation mechanism based on the Q-problem, which is a direct contribution to the topic of post-quantum key exchange.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:32.067891Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.62056/a63zl83y6",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "On The Multi-target Security of Post-Quantum Key Encapsulation Mechanisms",
+      "authors": [
+        "Lewis Glabush",
+        "Kathrin Hövelmanns",
+        "Douglas Stebila"
+      ],
+      "year": 2026,
+      "publication_date": "2026-05-04",
+      "venue": "IACR Communications in Cryptology",
+      "citation_count": 3,
+      "doi": "10.62056/a63zl83y6",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.62056/a63zl83y6",
+      "pdf_url": "https://cic.iacr.org/p/3/1/20/pdf",
+      "oa_pdf_url": "https://cic.iacr.org/p/3/1/20/pdf",
+      "source": "openalex",
+      "content_hash": "56544c29f79a919d6ba7112262225ffdd5b78d46838b6d014b7d0cbbb05103e2",
+      "placements": [
+        {
+          "category_id": "protocols_applications",
+          "category_name": "Cryptographic Protocols and Applications",
+          "subcategory_name": "Post-quantum key exchange",
+          "composite_score": 7.968,
+          "llm_relevance": 9.0,
+          "rationale": "This paper formally analyzes the multi-target security of post-quantum key encapsulation mechanisms, specifically the Fujisaki-Okamoto transform with a salted variant, which is directly relevant to post-quantum key exchange.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:32.067891Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.24143/2072-9502-2026-2-53-60",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Modification of the post-quantum key encapsulation mechanism “Zemlyanika”",
+      "authors": [
+        "Nadezhda Valerievna Daviduk",
+        "Feliks Zagidinovich Efendiev",
+        "Georgiy Aleksandrovich Popov"
+      ],
+      "year": 2026,
+      "publication_date": "2026-04-24",
+      "venue": "VESTNIK OF ASTRAKHAN STATE TECHNICAL UNIVERSITY SERIES MANAGEMENT COMPUTER SCIENCE AND INFORMATICS",
+      "citation_count": 0,
+      "doi": "10.24143/2072-9502-2026-2-53-60",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.24143/2072-9502-2026-2-53-60",
+      "pdf_url": "https://doi.org/10.24143/2072-9502-2026-2-53-60",
+      "oa_pdf_url": "https://doi.org/10.24143/2072-9502-2026-2-53-60",
+      "source": "openalex",
+      "content_hash": "f5720e5bb6db9d80618b0fc29bdb00651490496504ebca7db280ee0590f7d66d",
+      "placements": [
+        {
+          "category_id": "protocols_applications",
+          "category_name": "Cryptographic Protocols and Applications",
+          "subcategory_name": "Post-quantum key exchange",
+          "composite_score": 8.0,
+          "llm_relevance": 10.0,
+          "rationale": "The paper directly studies a post-quantum key encapsulation mechanism, specifically modifying the Zemlyanika scheme to improve efficiency and flexibility.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:32.067891Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.48550/arxiv.2602.09882",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Spinel: A Post-Quantum Signature Scheme Based on $\\mathrm{SL}_n(\\mathbb{F}_p)$ Hashing",
+      "authors": [
+        "Asmaa Cherkaoui",
+        "Faraz HERAVİ",
+        "Delaram Kahrobaei",
+        "Siamak Fayyaz Shahandashti"
+      ],
+      "year": 2026,
+      "publication_date": "2026-02-10",
+      "venue": "arXiv",
+      "citation_count": 1,
+      "doi": "10.48550/arxiv.2602.09882",
+      "arxiv_id": "2602.09882",
+      "semantic_scholar_id": null,
+      "url": "http://arxiv.org/abs/2602.09882",
+      "pdf_url": "https://arxiv.org/pdf/2602.09882",
+      "oa_pdf_url": "",
+      "source": "openalex",
+      "content_hash": "4c88204a0c70e3a95e35ce9333e38288395468763f12cc48b8401309d62a1566",
+      "placements": [
+        {
+          "category_id": "protocols_applications",
+          "category_name": "Cryptographic Protocols and Applications",
+          "subcategory_name": "Post-quantum digital signatures",
+          "composite_score": 8.302,
+          "llm_relevance": 10.0,
+          "rationale": "The paper introduces a post-quantum digital signature scheme, Spinel, based on a new family of algebraic hash functions derived from the hardness of navigating expander graphs over SL_n(F_p), which is a direct contribution to the topic of post-quantum digital signatures.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:31:54.265633Z"
+        }
+      ]
+    },
+    {
+      "key": "doi:10.62056/ah890lmol",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Split-key PRFs and Extended Hybrid Security for KEM Combiners",
+      "authors": [
+        "Lise Millerjord",
+        "Douglas Stebila",
+        "Camryn Steckel"
+      ],
+      "year": 2026,
+      "publication_date": "2026-01-08",
+      "venue": "IACR Communications in Cryptology",
+      "citation_count": 3,
+      "doi": "10.62056/ah890lmol",
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://doi.org/10.62056/ah890lmol",
+      "pdf_url": "https://cic.iacr.org/p/2/4/17/pdf",
+      "oa_pdf_url": "https://cic.iacr.org/p/2/4/17/pdf",
+      "source": "openalex",
+      "content_hash": "91e3bea8e7cdc59e18e72a8267ac6539fbc7070162d7daa9268a953e752b9c17",
+      "placements": [
+        {
+          "category_id": "hybrid_cryptography",
+          "category_name": "Hybrid Cryptography",
+          "subcategory_name": "Key derivation and combination mechanisms",
+          "composite_score": 7.996,
+          "llm_relevance": 9.0,
+          "rationale": "Paper directly studies key derivation and combination mechanisms for KEM combiners, including a new construction for a split-key PRF.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:39:08.273643Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/2054",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Lemur+: Compact Post-Quantum Synchronized Multi-Signatures and Multi-Hop Aggregation",
+      "authors": [
+        "Yini Lin",
+        "Hongxiao Wang",
+        "Muhammed F. Esgin",
+        "Amin Sakzad",
+        "Ron Steinfeld"
+      ],
+      "year": 2026,
+      "publication_date": "2026-09-16",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/2054",
+      "pdf_url": "https://eprint.iacr.org/2026/2054.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "767a4aa2353ac2da73c73d39592c95f32be68604fddc598a8eda50f1960897e4",
+      "placements": [
+        {
+          "category_id": "implementation_performance",
+          "category_name": "Implementation and Performance",
+          "subcategory_name": "Key and signature sizes",
+          "composite_score": 7.35,
+          "llm_relevance": 9.0,
+          "rationale": "The paper focuses on compact post-quantum signatures and their size, specifically introducing a new scheme called Lemur+ with a constant signature size of about 56 KB.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:42:33.501773Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2019/858",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Prototyping post-quantum and hybrid key exchange and authentication in TLS and SSH.",
+      "authors": [
+        "Eric Crockett",
+        "Christian Paquin",
+        "Douglas Stebila"
+      ],
+      "year": 2019,
+      "publication_date": "2019-07-23",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 203,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2019/858.pdf",
+      "pdf_url": "",
+      "oa_pdf_url": "",
+      "source": "openalex",
+      "content_hash": "16d06dc531d86c8fd75b94fae3e1e7be2ed30b0ae6753e74f23a6b9afb82aa24",
+      "placements": [
+        {
+          "category_id": "implementation_performance",
+          "category_name": "Implementation and Performance",
+          "subcategory_name": "Cryptographic library integration",
+          "composite_score": 7.621,
+          "llm_relevance": 9.0,
+          "rationale": "The paper explores integrating post-quantum cryptography into major communication protocols, including TLS and SSH, and reports on several implementations using liboqs library.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:44:51.564357Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/2318",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Beyond Mosca’s Heuristic: Supported Is Not Protected in Post-Quantum Migration",
+      "authors": [
+        "Abdoul Ahad FALL"
+      ],
+      "year": 2026,
+      "publication_date": "2026-10-03",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/2318",
+      "pdf_url": "https://eprint.iacr.org/2026/2318.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "a063d2373fbca5f831a28e3200e51f6e7ffb837a81b90e7e9153eff40d63712b",
+      "placements": [
+        {
+          "category_id": "migration_agility",
+          "category_name": "PQC Migration and Crypto-Agility",
+          "subcategory_name": "Quantum risk assessment",
+          "composite_score": 7.85,
+          "llm_relevance": 9.0,
+          "rationale": "This paper proposes a method for assessing the quantum readiness of data paths and characterizes what an external probe can establish, directly addressing quantum risk assessment in post-quantum migration.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:45:52.276344Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/1983",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Akita: A High-Performance Lattice-Based Polynomial Commitment Scheme",
+      "authors": [
+        "Quang Dao",
+        "Omid Bodaghi",
+        "Amirhossein Khajehpour",
+        "Giuseppe Vitto",
+        "Mohammadtaghi Badakhshan",
+        "Markos Georghiades",
+        "Fengrun Liu",
+        "Jiapeng Zhang",
+        "Justin Thaler"
+      ],
+      "year": 2026,
+      "publication_date": "2026-09-11",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/1983",
+      "pdf_url": "https://eprint.iacr.org/2026/1983.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "518d8a79e6d236f9ccb9062b508c43234a002183923befaf4ab991d8dde3b30c",
+      "placements": [
+        {
+          "category_id": "research_directions",
+          "category_name": "Research and Emerging Directions",
+          "subcategory_name": "Quantum-resistant zero-knowledge proofs",
+          "composite_score": 8.5,
+          "llm_relevance": 10.0,
+          "rationale": "The paper presents a lattice-based polynomial commitment scheme, a key component of post-quantum SNARKs, with improved performance and security.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:50:36.381036Z"
+        }
+      ]
+    },
+    {
+      "key": "eprint:2026/2288",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Kettle: Short Post-Quantum Threshold Signatures from the HAWK Signature Scheme",
+      "authors": [
+        "Calvin Abou Haidar",
+        "Daniel Escudero",
+        "Thomas Espitau",
+        "Clément Hoffmann",
+        "Kaoru Takemure",
+        "Mehdi Tibouchi",
+        "Hernán Darío Vanegas Madrigal"
+      ],
+      "year": 2026,
+      "publication_date": "2026-10-01",
+      "venue": "IACR Cryptology ePrint Archive",
+      "citation_count": 0,
+      "doi": null,
+      "arxiv_id": null,
+      "semantic_scholar_id": null,
+      "url": "https://eprint.iacr.org/2026/2288",
+      "pdf_url": "https://eprint.iacr.org/2026/2288.pdf",
+      "oa_pdf_url": "",
+      "source": "iacr_eprint",
+      "content_hash": "82c5c6a8fec6fa52968e03d2865ac92dc90c5f3475c211b7341918892f577106",
+      "placements": [
+        {
+          "category_id": "research_directions",
+          "category_name": "Research and Emerging Directions",
+          "subcategory_name": "Post-quantum multiparty computation",
+          "composite_score": 7.85,
+          "llm_relevance": 9.0,
+          "rationale": "The paper presents a post-quantum threshold signature protocol, Kettle, which is UC-secure and offers short signature sizes, low round complexity, and online communication cost.",
+          "run_id": "25baf599-e338-414e-8c21-693e1170660c",
+          "generated_at": "2026-12-14T15:51:32.466118Z"
         }
       ]
     }
