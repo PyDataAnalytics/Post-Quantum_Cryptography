@@ -1,0 +1,797 @@
+# Post-Quantum Cryptography (PQC) Research Taxonomy
+#
+# Ten topic areas (categories), each with its research topics (subcategories).
+# Each subcategory has:
+#   - name: canonical human-readable label. Shown on the site, given to the LLM
+#       judge, and used as the search seed unless `search_name` is set.
+#   - search_name: optional search seed that REPLACES `name` in source queries.
+#       Many PQC topic names are too generic to search on verbatim ("Secure
+#       messaging", "Key and signature sizes"); `search_name` gives the sources
+#       a domain-anchored phrase instead. The judge and the output keep `name`.
+#   - keywords: extra phrases OR-ed into the search query, and passed to the
+#       judge as description hints. Write phrases that actually occur in paper
+#       titles and abstracts (scheme names, attack names, standard numbers).
+#   - excludes: things the LLM judge should NOT count as matching this
+#       subcategory (optional). Useful where the literal term has another
+#       sense ("ML-KEM" vs machine learning, "HQC" the NMR experiment, "Falcon"
+#       rockets) or where a generic name would admit classical-only work.
+#       Threaded into the judge prompt as negative anchors. Max 10.
+#   - target_papers: how many top papers to keep (default 3).
+#
+# target_papers follows the learning-roadmap priorities this taxonomy was
+# drawn from: Essential topics keep 5 papers, High-priority topics keep 4,
+# Medium and Advanced topics keep the default 3.
+#
+# This file is the single source of truth shared with the webapp.
+
+version: "1.0"
+default_target_papers: 3
+
+categories:
+  # ── 1. Quantum Computing Fundamentals ─────────────────── priority: Essential
+  - id: quantum_fundamentals
+    name: "Quantum Computing Fundamentals"
+    subcategories:
+      - name: "Principles of quantum computing"
+        search_name: "quantum computing and cryptography"
+        keywords:
+          - "introduction to quantum computing"
+          - "quantum computation tutorial"
+          - "quantum computing survey cryptography"
+          - "fault-tolerant quantum computation"
+        excludes:
+          - "quantum key distribution or quantum communication networks"
+          - "quantum machine learning, chemistry or optimisation applications"
+        target_papers: 5
+      - name: "Qubits, superposition, and entanglement"
+        search_name: "logical qubits"
+        keywords:
+          - "quantum error correction overhead"
+          - "physical qubits per logical qubit"
+          - "surface code"
+          - "qubit error rates fault tolerance"
+        excludes:
+          - "entanglement experiments in fundamental physics with no computing relevance"
+          - "quantum teleportation or quantum key distribution"
+        target_papers: 5
+      - name: "Quantum gates and quantum circuits"
+        search_name: "quantum circuits for cryptanalysis"
+        keywords:
+          - "quantum circuit for modular exponentiation"
+          - "Toffoli count"
+          - "T-gate count"
+          - "quantum circuit depth"
+          - "reversible arithmetic circuits"
+          - "quantum circuit for AES"
+        excludes:
+          - "variational or NISQ circuits for chemistry, optimisation or machine learning"
+        target_papers: 5
+      - name: "Quantum algorithms relevant to cryptography"
+        search_name: "quantum algorithms for cryptanalysis"
+        keywords:
+          - "hidden subgroup problem"
+          - "quantum period finding"
+          - "Simon's algorithm"
+          - "quantum collision finding"
+          - "quantum claw finding"
+          - "Kuperberg's algorithm"
+        excludes:
+          - "quantum algorithms for simulation, optimisation or machine learning"
+        target_papers: 5
+      - name: "Shor's algorithm and its impact on RSA and ECC"
+        search_name: "Shor's algorithm"
+        keywords:
+          - "quantum factoring"
+          - "factoring RSA-2048"
+          - "quantum resource estimates for factoring"
+          - "elliptic curve discrete logarithm quantum"
+          - "quantum attack on RSA"
+        target_papers: 5
+      - name: "Grover's algorithm and its impact on symmetric cryptography"
+        search_name: "Grover's algorithm"
+        keywords:
+          - "Grover attack on AES"
+          - "quantum key search"
+          - "quantum exhaustive search"
+          - "Grover oracle"
+          - "quantum preimage attack"
+        excludes:
+          - "Grover search applied to databases or optimisation with no cryptographic target"
+        target_papers: 5
+      - name: "Quantum computing threat models and timelines"
+        search_name: "cryptographically relevant quantum computer"
+        keywords:
+          - "quantum threat timeline"
+          - "quantum threat to cryptography"
+          - "Y2Q"
+          - "Mosca's theorem"
+          - "resource estimates for breaking RSA"
+        target_papers: 5
+
+  # ── 2. Mathematical Foundations ────────────────────────── priority: Essential
+  - id: mathematical_foundations
+    name: "Mathematical Foundations"
+    subcategories:
+      - name: "Number theory and modular arithmetic"
+        search_name: "number theoretic transform"
+        keywords:
+          - "Montgomery reduction"
+          - "Barrett reduction"
+          - "modular arithmetic for lattice-based cryptography"
+          - "integer factorization"
+          - "discrete logarithm problem"
+        excludes:
+          - "pure number theory with no cryptographic application"
+        target_papers: 5
+      - name: "Computational complexity theory"
+        search_name: "complexity of lattice problems"
+        keywords:
+          - "worst-case to average-case reduction"
+          - "hardness of the shortest vector problem"
+          - "NP-hardness of decoding"
+          - "BQP"
+          - "fine-grained hardness of lattice problems"
+          - "post-quantum hardness assumptions"
+        excludes:
+          - "complexity theory with no link to cryptographic hardness assumptions"
+        target_papers: 5
+      - name: "Lattice theory and geometry of numbers"
+        search_name: "geometry of numbers"
+        keywords:
+          - "shortest vector problem"
+          - "closest vector problem"
+          - "ideal lattices"
+          - "module lattices"
+          - "smoothing parameter of a lattice"
+          - "discrete Gaussian over lattices"
+        excludes:
+          - "crystal lattices in physics, chemistry or materials science"
+          - "lattice field theory or lattice QCD"
+          - "order-theoretic lattices and formal concept analysis"
+        target_papers: 5
+      - name: "Probability theory and statistics"
+        search_name: "discrete Gaussian sampling"
+        keywords:
+          - "Rényi divergence in cryptography"
+          - "discrete Gaussian sampler"
+          - "LWE error distribution"
+          - "centered binomial distribution"
+          - "rejection sampling in lattice signatures"
+          - "decryption failure probability"
+        excludes:
+          - "general statistics or probability with no cryptographic application"
+        target_papers: 5
+      - name: "Finite fields and polynomial rings"
+        search_name: "polynomial ring arithmetic"
+        keywords:
+          - "cyclotomic rings"
+          - "polynomial multiplication for lattice-based cryptography"
+          - "finite field arithmetic for post-quantum cryptography"
+          - "power-of-two cyclotomic"
+          - "Toom-Cook polynomial multiplication"
+        excludes:
+          - "finite-field or polynomial algebra with no cryptographic application"
+        target_papers: 5
+      - name: "Error-correcting codes"
+        search_name: "binary Goppa codes"
+        keywords:
+          - "quasi-cyclic codes"
+          - "MDPC codes"
+          - "rank-metric codes"
+          - "decoding random linear codes"
+          - "Reed-Muller and Reed-Solomon concatenated codes"
+        excludes:
+          - "channel coding for communications or storage with no cryptographic use"
+          - "quantum error correction (see Qubits, superposition, and entanglement)"
+        target_papers: 5
+      - name: "Hash functions and algebraic structures"
+        search_name: "quantum random oracle model"
+        keywords:
+          - "extendable-output function"
+          - "SHAKE256"
+          - "quantum collision resistance"
+          - "cryptographic group actions"
+          - "modules over polynomial rings"
+        excludes:
+          - "hash tables, hashing for data structures, or perceptual hashing"
+          - "abstract algebra with no cryptographic application"
+        target_papers: 5
+
+  # ── 3. Post-Quantum Cryptographic Primitives ─────── lattices: Essential
+  - id: pqc_primitives
+    name: "Post-Quantum Cryptographic Primitives"
+    subcategories:
+      - name: "Lattice-based cryptography"
+        keywords:
+          - "learning with errors"
+          - "Ring-LWE"
+          - "Module-LWE"
+          - "short integer solution"
+          - "NTRU"
+        excludes:
+          - "lattice models in physics or materials science"
+        target_papers: 5
+      - name: "Code-based cryptography"
+        keywords:
+          - "syndrome decoding"
+          - "McEliece cryptosystem"
+          - "Niederreiter cryptosystem"
+          - "information set decoding"
+          - "QC-MDPC"
+      - name: "Hash-based cryptography"
+        keywords:
+          - "hash-based signatures"
+          - "Merkle tree signature"
+          - "XMSS"
+          - "SPHINCS+"
+          - "Winternitz one-time signature"
+          - "Leighton-Micali signature"
+      - name: "Multivariate cryptography"
+        keywords:
+          - "multivariate polynomial systems"
+          - "multivariate quadratic signature"
+          - "MQ problem"
+          - "Unbalanced Oil and Vinegar"
+          - "UOV"
+        excludes:
+          - "multivariate statistics or multivariate analysis"
+      - name: "Isogeny-based cryptography"
+        keywords:
+          - "elliptic curve isogenies"
+          - "supersingular isogeny"
+          - "CSIDH"
+          - "SQIsign"
+          - "SIDH"
+      - name: "Symmetric cryptography"
+        search_name: "post-quantum security of symmetric cryptography"
+        keywords:
+          - "quantum security of symmetric primitives"
+          - "AES-256 quantum"
+          - "SHA-3 quantum security"
+          - "SHA-2 quantum collision"
+          - "symmetric security margin"
+          - "quantum attacks on block ciphers"
+        excludes:
+          - "classical-only block cipher or hash design and cryptanalysis with no quantum consideration"
+
+  # ── 4. Standardized Post-Quantum Algorithms ─ ML-KEM/ML-DSA/SLH-DSA: Essential
+  - id: standardized_algorithms
+    name: "Standardized Post-Quantum Algorithms"
+    subcategories:
+      - name: "ML-KEM (FIPS 203)"
+        search_name: "ML-KEM"
+        keywords:
+          - "CRYSTALS-Kyber"
+          - "Kyber KEM"
+          - "FIPS 203"
+          - "module-lattice-based key-encapsulation mechanism"
+        excludes:
+          - "machine learning (ML) papers unrelated to the ML-KEM cryptographic standard"
+        target_papers: 5
+      - name: "ML-DSA (FIPS 204)"
+        search_name: "ML-DSA"
+        keywords:
+          - "CRYSTALS-Dilithium"
+          - "Dilithium signature"
+          - "FIPS 204"
+          - "module-lattice-based digital signature"
+        excludes:
+          - "machine learning (ML) papers unrelated to the ML-DSA cryptographic standard"
+          - "the classical Digital Signature Algorithm (DSA/ECDSA) alone"
+        target_papers: 5
+      - name: "SLH-DSA (FIPS 205)"
+        search_name: "SLH-DSA"
+        keywords:
+          - "SPHINCS+"
+          - "stateless hash-based signature"
+          - "FIPS 205"
+        target_papers: 5
+      - name: "FN-DSA (FALCON)"
+        search_name: "FN-DSA"
+        keywords:
+          - "Falcon signature"
+          - "fast Fourier lattice-based compact signatures over NTRU"
+          - "FIPS 206"
+          - "Falcon floating-point"
+          - "NTRU lattice signature"
+        excludes:
+          - "falcons (birds), Falcon rockets, or unrelated products and models named Falcon"
+      - name: "Classic McEliece"
+        keywords:
+          - "McEliece KEM"
+          - "McEliece key encapsulation"
+          - "Niederreiter binary Goppa"
+      - name: "HQC"
+        search_name: "Hamming Quasi-Cyclic"
+        keywords:
+          - "HQC KEM"
+          - "HQC post-quantum"
+          - "HQC-KEM"
+          - "quasi-cyclic code-based key encapsulation"
+        excludes:
+          - "other expansions of the acronym HQC (the heteronuclear NMR experiment, quality control)"
+      - name: "NIST PQC standardization process"
+        search_name: "NIST post-quantum cryptography standardization"
+        keywords:
+          - "NIST PQC competition"
+          - "NIST post-quantum standardization process"
+          - "additional digital signature schemes NIST"
+          - "status report NIST post-quantum"
+          - "NIST fourth round"
+
+  # ── 5. Cryptanalysis and Security Analysis ─────────────────── priority: High
+  - id: cryptanalysis
+    name: "Cryptanalysis and Security Analysis"
+    subcategories:
+      - name: "Quantum cryptanalysis"
+        keywords:
+          - "quantum lattice sieving"
+          - "quantum information set decoding"
+          - "quantum attacks on post-quantum schemes"
+          - "quantum speedup for cryptanalysis"
+          - "quantum algorithm for LWE"
+        target_papers: 4
+      - name: "Classical cryptanalysis"
+        search_name: "cryptanalysis of post-quantum schemes"
+        keywords:
+          - "key recovery attack on post-quantum"
+          - "attack on SIDH"
+          - "breaking Rainbow"
+          - "MinRank attack"
+          - "algebraic attack on multivariate"
+          - "cryptanalysis of NIST candidates"
+        excludes:
+          - "cryptanalysis of classical ciphers (AES, DES, RSA, ECC) with no post-quantum scheme involved"
+        target_papers: 4
+      - name: "Lattice reduction algorithms (LLL and BKZ)"
+        search_name: "lattice reduction"
+        keywords:
+          - "BKZ"
+          - "LLL algorithm"
+          - "lattice sieving"
+          - "lattice enumeration"
+          - "primal attack"
+          - "dual attack on LWE"
+        target_papers: 4
+      - name: "Side-channel attacks"
+        search_name: "side-channel attacks on post-quantum cryptography"
+        keywords:
+          - "side-channel analysis of Kyber"
+          - "side-channel attack on Dilithium"
+          - "masking lattice-based cryptography"
+          - "electromagnetic side-channel post-quantum"
+          - "side-channel lattice-based"
+        excludes:
+          - "side-channel attacks solely on classical ciphers (AES, RSA, ECC)"
+          - "microarchitectural attacks (Spectre, Meltdown) unrelated to PQC"
+        target_papers: 4
+      - name: "Timing and power analysis"
+        search_name: "power analysis of post-quantum cryptography"
+        keywords:
+          - "timing attack on Kyber"
+          - "KyberSlash"
+          - "correlation power analysis lattice"
+          - "simple power analysis NTT"
+          - "differential power analysis post-quantum"
+          - "timing side channel decapsulation"
+        excludes:
+          - "timing or power analysis solely of classical ciphers"
+          - "power-consumption or energy-efficiency studies that are not attacks"
+        target_papers: 4
+      - name: "Fault injection attacks"
+        search_name: "fault attacks on post-quantum cryptography"
+        keywords:
+          - "fault attack on Dilithium"
+          - "fault attack on Kyber"
+          - "differential fault analysis lattice"
+          - "Rowhammer post-quantum"
+          - "fault injection countermeasures post-quantum"
+        excludes:
+          - "fault tolerance or fault injection in non-cryptographic systems"
+        target_papers: 4
+      - name: "Security proofs and reductions"
+        search_name: "security proofs for post-quantum cryptography"
+        keywords:
+          - "Fujisaki-Okamoto transform"
+          - "quantum random oracle model"
+          - "IND-CCA security of KEM"
+          - "tight security reduction"
+          - "Fiat-Shamir with aborts"
+        target_papers: 4
+      - name: "Quantum security levels and security estimations"
+        search_name: "post-quantum security estimates"
+        keywords:
+          - "NIST security categories"
+          - "concrete security of LWE"
+          - "lattice estimator"
+          - "core-SVP hardness"
+          - "bit security estimation"
+          - "quantum gate cost of attacks"
+        target_papers: 4
+
+  # ── 6. Cryptographic Protocols and Applications ─────────────── priority: High
+  - id: protocols_applications
+    name: "Cryptographic Protocols and Applications"
+    subcategories:
+      - name: "Post-quantum key exchange"
+        keywords:
+          - "post-quantum key encapsulation"
+          - "post-quantum authenticated key exchange"
+          - "KEM-based key exchange"
+          - "lattice-based key exchange"
+        target_papers: 4
+      - name: "Post-quantum digital signatures"
+        keywords:
+          - "post-quantum signature schemes"
+          - "lattice-based signatures"
+          - "MPC-in-the-head signatures"
+          - "post-quantum signature comparison"
+        target_papers: 4
+      - name: "Public-key infrastructure (PKI)"
+        search_name: "post-quantum PKI"
+        keywords:
+          - "post-quantum X.509 certificates"
+          - "post-quantum certificates"
+          - "quantum-safe PKI"
+          - "composite certificates"
+          - "Merkle Tree Certificates"
+        excludes:
+          - "PKI design or operations with no post-quantum or quantum-safe element"
+        target_papers: 4
+      - name: "TLS 1.3 and post-quantum TLS"
+        search_name: "post-quantum TLS"
+        keywords:
+          - "TLS 1.3 post-quantum"
+          - "KEMTLS"
+          - "post-quantum handshake"
+          - "X25519MLKEM768"
+          - "X25519Kyber768"
+        excludes:
+          - "TLS studies with no post-quantum key exchange or authentication"
+        target_papers: 4
+      - name: "Secure messaging"
+        search_name: "post-quantum secure messaging"
+        keywords:
+          - "PQXDH"
+          - "post-quantum Signal protocol"
+          - "iMessage PQ3"
+          - "post-quantum double ratchet"
+          - "post-quantum Messaging Layer Security"
+          - "post-quantum end-to-end encryption"
+        excludes:
+          - "messaging security with no post-quantum component"
+        target_papers: 4
+      - name: "VPN and IPsec"
+        search_name: "post-quantum VPN"
+        keywords:
+          - "post-quantum IPsec"
+          - "post-quantum IKEv2"
+          - "post-quantum WireGuard"
+          - "quantum-safe VPN"
+        excludes:
+          - "VPN or IPsec studies with no post-quantum component"
+        target_papers: 4
+      - name: "SSH and secure authentication"
+        search_name: "post-quantum SSH"
+        keywords:
+          - "post-quantum authentication protocol"
+          - "sntrup761"
+          - "post-quantum FIDO2"
+          - "post-quantum password-authenticated key exchange"
+          - "KEM-based authentication"
+        excludes:
+          - "authentication protocols with no post-quantum component"
+        target_papers: 4
+      - name: "Blockchain and distributed ledger security"
+        search_name: "quantum threat to blockchain"
+        keywords:
+          - "quantum attacks on Bitcoin"
+          - "post-quantum blockchain"
+          - "ECDSA quantum vulnerability cryptocurrency"
+          - "quantum-safe distributed ledger"
+          - "post-quantum cryptocurrency migration"
+        excludes:
+          - "blockchain research with no quantum or post-quantum element"
+        target_papers: 4
+      - name: "IoT and embedded-device cryptography"
+        search_name: "post-quantum cryptography for IoT"
+        keywords:
+          - "post-quantum embedded devices"
+          - "lightweight post-quantum cryptography"
+          - "post-quantum microcontroller"
+          - "post-quantum constrained devices"
+          - "post-quantum smart card"
+        excludes:
+          - "IoT security or lightweight cryptography with no post-quantum component"
+        target_papers: 4
+
+  # ── 7. Hybrid Cryptography ──────────────────────────────────── priority: High
+  - id: hybrid_cryptography
+    name: "Hybrid Cryptography"
+    subcategories:
+      - name: "Classical and post-quantum cryptographic combinations"
+        search_name: "hybrid post-quantum cryptography"
+        keywords:
+          - "post-quantum traditional hybrid"
+          - "PQ/T hybrid"
+          - "combining classical and post-quantum cryptography"
+          - "hybrid quantum-safe schemes"
+        excludes:
+          - "hybrid encryption in the KEM-DEM sense with no post-quantum component"
+          - "hybrid quantum-classical computing"
+        target_papers: 4
+      - name: "Hybrid key exchange"
+        keywords:
+          - "hybrid key encapsulation"
+          - "hybrid KEM"
+          - "X-Wing KEM"
+          - "hybrid key exchange in TLS"
+          - "X25519MLKEM768"
+        target_papers: 4
+      - name: "Hybrid signatures"
+        keywords:
+          - "hybrid digital signatures"
+          - "composite signatures"
+          - "dual signatures post-quantum"
+          - "composite ML-DSA"
+          - "non-separability of hybrid signatures"
+        target_papers: 4
+      - name: "Classical-PQC interoperability"
+        search_name: "post-quantum interoperability"
+        keywords:
+          - "backward compatibility post-quantum"
+          - "post-quantum interoperability testing"
+          - "legacy systems post-quantum"
+          - "protocol ossification post-quantum"
+          - "post-quantum ClientHello size"
+        target_papers: 4
+      - name: "Key derivation and combination mechanisms"
+        search_name: "KEM combiners"
+        keywords:
+          - "KEM combiner"
+          - "robust combiners"
+          - "hybrid key combiner"
+          - "dual-PRF"
+          - "key derivation for hybrid key exchange"
+        target_papers: 4
+      - name: "Downgrade attack prevention"
+        search_name: "downgrade attacks on post-quantum"
+        keywords:
+          - "downgrade resilience"
+          - "downgrade attack"
+          - "algorithm negotiation downgrade"
+          - "post-quantum downgrade protection"
+        excludes:
+          - "downgrade attacks on protocol versions with no cryptographic-algorithm or post-quantum angle"
+        target_papers: 4
+      - name: "Migration from RSA and ECC"
+        search_name: "migration to post-quantum cryptography"
+        keywords:
+          - "replacing RSA and ECC"
+          - "transition from RSA to post-quantum"
+          - "post-quantum transition"
+          - "PQC migration"
+          - "deprecation of RSA and ECC"
+        target_papers: 4
+
+  # ── 8. Implementation and Performance ───────────────────────── priority: High
+  - id: implementation_performance
+    name: "Implementation and Performance"
+    subcategories:
+      - name: "Software implementation of PQC algorithms"
+        search_name: "software implementation of post-quantum cryptography"
+        keywords:
+          - "optimized implementation of Kyber"
+          - "AVX2 implementation lattice"
+          - "ARM NEON post-quantum"
+          - "pqm4"
+          - "PQClean"
+          - "efficient implementation of Dilithium"
+        target_papers: 4
+      - name: "Hardware acceleration and FPGA implementations"
+        search_name: "FPGA implementation of post-quantum cryptography"
+        keywords:
+          - "hardware accelerator for Kyber"
+          - "post-quantum ASIC"
+          - "FPGA lattice-based cryptography"
+          - "RISC-V post-quantum accelerator"
+          - "NTT hardware architecture"
+          - "post-quantum coprocessor"
+        target_papers: 4
+      - name: "Memory and computational requirements"
+        search_name: "memory footprint of post-quantum cryptography"
+        keywords:
+          - "memory-efficient Dilithium"
+          - "stack usage post-quantum"
+          - "low-memory implementation post-quantum"
+          - "resource-constrained post-quantum"
+          - "computational cost of post-quantum algorithms"
+        excludes:
+          - "memory or compute requirements of non-cryptographic workloads"
+        target_papers: 4
+      - name: "Key and signature sizes"
+        search_name: "post-quantum signature size"
+        keywords:
+          - "post-quantum public key size"
+          - "KEM ciphertext size"
+          - "compact post-quantum signatures"
+          - "post-quantum certificate size"
+          - "impact of large post-quantum keys"
+        target_papers: 4
+      - name: "Latency and throughput benchmarks"
+        search_name: "post-quantum cryptography performance benchmark"
+        keywords:
+          - "benchmarking post-quantum cryptography"
+          - "post-quantum handshake latency"
+          - "post-quantum TLS performance"
+          - "performance evaluation of post-quantum algorithms"
+          - "post-quantum throughput"
+        excludes:
+          - "network or system benchmarks with no cryptographic component"
+        target_papers: 4
+      - name: "Constant-time implementations"
+        search_name: "constant-time implementation of post-quantum cryptography"
+        keywords:
+          - "constant-time Kyber"
+          - "constant-time sampling"
+          - "timing leakage detection"
+          - "secret-dependent branches"
+          - "constant-time verification tools"
+        target_papers: 4
+      - name: "Secure random number generation"
+        search_name: "randomness in post-quantum implementations"
+        keywords:
+          - "Gaussian sampler implementation"
+          - "seed expansion SHAKE"
+          - "hedged signatures"
+          - "randomness failure in KEM"
+          - "deterministic random bit generator post-quantum"
+        excludes:
+          - "quantum random number generator hardware with no link to post-quantum algorithms"
+          - "pseudo-random number generation for simulation or Monte Carlo"
+        target_papers: 4
+      - name: "Cryptographic library integration"
+        search_name: "post-quantum cryptographic library"
+        keywords:
+          - "liboqs"
+          - "Open Quantum Safe"
+          - "OpenSSL post-quantum"
+          - "post-quantum library integration"
+          - "BoringSSL Kyber"
+        target_papers: 4
+
+  # ── 9. PQC Migration and Crypto-Agility ───────────────────── priority: Medium
+  - id: migration_agility
+    name: "PQC Migration and Crypto-Agility"
+    subcategories:
+      - name: "Cryptographic inventory and dependency mapping"
+        search_name: "cryptographic inventory"
+        keywords:
+          - "cryptographic bill of materials"
+          - "CBOM"
+          - "cryptographic discovery"
+          - "cryptographic asset inventory"
+          - "cryptography dependency mapping"
+      - name: "Quantum risk assessment"
+        keywords:
+          - "quantum threat risk assessment"
+          - "quantum readiness assessment"
+          - "Mosca inequality"
+          - "quantum cyber risk"
+        excludes:
+          - "risk analysis that uses quantum computing as a tool (quantum finance, quantum Monte Carlo)"
+      - name: "Harvest-now-decrypt-later threats"
+        search_name: "harvest now, decrypt later"
+        keywords:
+          - "harvest now decrypt later"
+          - "store now decrypt later"
+          - "retrospective decryption"
+          - "record now decrypt later"
+      - name: "Cryptographic agility"
+        keywords:
+          - "crypto-agility"
+          - "crypto agility"
+          - "algorithm agility"
+          - "cryptographic agility framework"
+      - name: "Migration strategies for enterprise systems"
+        search_name: "post-quantum migration strategy"
+        keywords:
+          - "enterprise post-quantum migration"
+          - "PQC migration roadmap"
+          - "quantum-safe transition planning"
+          - "post-quantum readiness of organizations"
+          - "post-quantum migration framework"
+        excludes:
+          - "enterprise IT or cloud migration with no cryptographic element"
+      - name: "Key management and certificate lifecycle"
+        search_name: "post-quantum key management"
+        keywords:
+          - "post-quantum certificate lifecycle"
+          - "quantum-safe key management"
+          - "post-quantum hardware security module"
+          - "stateful hash-based signature state management"
+          - "post-quantum certificate rotation"
+        excludes:
+          - "key or certificate management with no post-quantum element"
+      - name: "Regulatory compliance and standards"
+        search_name: "post-quantum cryptography regulation"
+        keywords:
+          - "CNSA 2.0"
+          - "NIST IR 8547"
+          - "post-quantum cryptography policy"
+          - "quantum-safe compliance"
+          - "ETSI quantum-safe cryptography"
+          - "post-quantum migration mandate"
+        excludes:
+          - "regulatory compliance in other domains (finance, healthcare, privacy) with no quantum-safe cryptography element"
+      - name: "Long-term data confidentiality"
+        search_name: "long-term confidentiality"
+        keywords:
+          - "long-term security of archived data"
+          - "long-lived data quantum threat"
+          - "data shelf life quantum"
+          - "everlasting security"
+          - "long-term secure storage"
+        excludes:
+          - "data retention or archiving with no cryptographic or quantum-threat element"
+
+  # ── 10. Research and Emerging Directions ──────────────────── priority: Advanced
+  - id: research_directions
+    name: "Research and Emerging Directions"
+    subcategories:
+      - name: "Improved lattice-based cryptography"
+        search_name: "new lattice-based constructions"
+        keywords:
+          - "lattice isomorphism problem"
+          - "Hawk signature"
+          - "smaller lattice-based signatures"
+          - "threshold lattice-based signatures"
+          - "module-NTRU"
+          - "new lattice assumptions"
+      - name: "Quantum-resistant zero-knowledge proofs"
+        search_name: "post-quantum zero-knowledge proofs"
+        keywords:
+          - "lattice-based zero-knowledge"
+          - "post-quantum SNARK"
+          - "zk-STARK"
+          - "lattice-based SNARK"
+          - "hash-based proof systems"
+      - name: "Post-quantum multiparty computation"
+        keywords:
+          - "post-quantum secure multiparty computation"
+          - "threshold post-quantum cryptography"
+          - "threshold ML-DSA"
+          - "post-quantum oblivious transfer"
+          - "quantum-safe MPC"
+      - name: "Post-quantum homomorphic encryption"
+        keywords:
+          - "fully homomorphic encryption from lattices"
+          - "RLWE homomorphic encryption"
+          - "TFHE"
+          - "CKKS"
+          - "quantum-safe homomorphic encryption"
+        excludes:
+          - "applications of homomorphic encryption that say nothing about the scheme or its security"
+      - name: "Quantum-resistant blockchain protocols"
+        keywords:
+          - "quantum-resistant blockchain"
+          - "post-quantum consensus"
+          - "post-quantum signature aggregation blockchain"
+          - "hash-based signatures for blockchain"
+          - "post-quantum ledger design"
+      - name: "Formal verification of PQC implementations"
+        search_name: "formal verification of post-quantum cryptography"
+        keywords:
+          - "formally verified Kyber"
+          - "verified ML-KEM implementation"
+          - "EasyCrypt post-quantum"
+          - "high-assurance post-quantum implementation"
+          - "machine-checked security proof post-quantum"
+      - name: "Quantum-safe identity and authentication systems"
+        search_name: "quantum-safe digital identity"
+        keywords:
+          - "post-quantum anonymous credentials"
+          - "post-quantum identity-based encryption"
+          - "post-quantum electronic identity"
+          - "quantum-safe authentication system"
+          - "post-quantum self-sovereign identity"

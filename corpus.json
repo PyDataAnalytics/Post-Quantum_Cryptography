@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "taxonomy_version": "1.0",
+  "corpus_updated_at": "2026-12-12T17:30:36.812837+00:00",
+  "runs": [],
+  "taxonomy": [
+    {
+      "category_id": "quantum_fundamentals",
+      "category_name": "Quantum Computing Fundamentals",
+      "subcategories": [
+        "Principles of quantum computing",
+        "Qubits, superposition, and entanglement",
+        "Quantum gates and quantum circuits",
+        "Quantum algorithms relevant to cryptography",
+        "Shor's algorithm and its impact on RSA and ECC",
+        "Grover's algorithm and its impact on symmetric cryptography",
+        "Quantum computing threat models and timelines"
+      ]
+    },
+    {
+      "category_id": "mathematical_foundations",
+      "category_name": "Mathematical Foundations",
+      "subcategories": [
+        "Number theory and modular arithmetic",
+        "Computational complexity theory",
+        "Lattice theory and geometry of numbers",
+        "Probability theory and statistics",
+        "Finite fields and polynomial rings",
+        "Error-correcting codes",
+        "Hash functions and algebraic structures"
+      ]
+    },
+    {
+      "category_id": "pqc_primitives",
+      "category_name": "Post-Quantum Cryptographic Primitives",
+      "subcategories": [
+        "Lattice-based cryptography",
+        "Code-based cryptography",
+        "Hash-based cryptography",
+        "Multivariate cryptography",
+        "Isogeny-based cryptography",
+        "Symmetric cryptography"
+      ]
+    },
+    {
+      "category_id": "standardized_algorithms",
+      "category_name": "Standardized Post-Quantum Algorithms",
+      "subcategories": [
+        "ML-KEM (FIPS 203)",
+        "ML-DSA (FIPS 204)",
+        "SLH-DSA (FIPS 205)",
+        "FN-DSA (FALCON)",
+        "Classic McEliece",
+        "HQC",
+        "NIST PQC standardization process"
+      ]
+    },
+    {
+      "category_id": "cryptanalysis",
+      "category_name": "Cryptanalysis and Security Analysis",
+      "subcategories": [
+        "Quantum cryptanalysis",
+        "Classical cryptanalysis",
+        "Lattice reduction algorithms (LLL and BKZ)",
+        "Side-channel attacks",
+        "Timing and power analysis",
+        "Fault injection attacks",
+        "Security proofs and reductions",
+        "Quantum security levels and security estimations"
+      ]
+    },
+    {
+      "category_id": "protocols_applications",
+      "category_name": "Cryptographic Protocols and Applications",
+      "subcategories": [
+        "Post-quantum key exchange",
+        "Post-quantum digital signatures",
+        "Public-key infrastructure (PKI)",
+        "TLS 1.3 and post-quantum TLS",
+        "Secure messaging",
+        "VPN and IPsec",
+        "SSH and secure authentication",
+        "Blockchain and distributed ledger security",
+        "IoT and embedded-device cryptography"
+      ]
+    },
+    {
+      "category_id": "hybrid_cryptography",
+      "category_name": "Hybrid Cryptography",
+      "subcategories": [
+        "Classical and post-quantum cryptographic combinations",
+        "Hybrid key exchange",
+        "Hybrid signatures",
+        "Classical-PQC interoperability",
+        "Key derivation and combination mechanisms",
+        "Downgrade attack prevention",
+        "Migration from RSA and ECC"
+      ]
+    },
+    {
+      "category_id": "implementation_performance",
+      "category_name": "Implementation and Performance",
+      "subcategories": [
+        "Software implementation of PQC algorithms",
+        "Hardware acceleration and FPGA implementations",
+        "Memory and computational requirements",
+        "Key and signature sizes",
+        "Latency and throughput benchmarks",
+        "Constant-time implementations",
+        "Secure random number generation",
+        "Cryptographic library integration"
+      ]
+    },
+    {
+      "category_id": "migration_agility",
+      "category_name": "PQC Migration and Crypto-Agility",
+      "subcategories": [
+        "Cryptographic inventory and dependency mapping",
+        "Quantum risk assessment",
+        "Harvest-now-decrypt-later threats",
+        "Cryptographic agility",
+        "Migration strategies for enterprise systems",
+        "Key management and certificate lifecycle",
+        "Regulatory compliance and standards",
+        "Long-term data confidentiality"
+      ]
+    },
+    {
+      "category_id": "research_directions",
+      "category_name": "Research and Emerging Directions",
+      "subcategories": [
+        "Improved lattice-based cryptography",
+        "Quantum-resistant zero-knowledge proofs",
+        "Post-quantum multiparty computation",
+        "Post-quantum homomorphic encryption",
+        "Quantum-resistant blockchain protocols",
+        "Formal verification of PQC implementations",
+        "Quantum-safe identity and authentication systems"
+      ]
+    }
+  ],
+  "papers": []
+}

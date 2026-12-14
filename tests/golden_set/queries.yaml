@@ -1,0 +1,196 @@
+# Golden-set queries for matcher behavioral evaluation.
+#
+# Each entry is a real-world-style query paired with the canonical subcategory
+# name(s) that should be in the matcher's top-K result. Entries are grouped by
+# difficulty so the harness can report recall per difficulty class.
+#
+# Schema:
+#   query:           the user-facing question or research request
+#   expected:        list of canonical subcategory names (exact match to
+#                    config/taxonomy.yaml). The matcher passes if ANY of these
+#                    appears in its top-K. List > 1 entry for queries that
+#                    legitimately span multiple subcategories.
+#   difficulty:      one of [easy, medium, hard]
+#                      - easy: query uses words from the subcategory name
+#                      - medium: query is phrased differently but unambiguous
+#                      - hard: query lands between two similar siblings; the
+#                              disambiguation must work
+#   notes:           optional rationale for why this is the expected answer
+#
+# This file is intentionally small at first. To be useful as a benchmark, it
+# should grow to ~200 entries covering: every category (≥10 each), every hard
+# similar-cluster (≥2 per cluster), and a mix of phrasing styles.
+
+version: "0.1"
+
+queries:
+  # ════════════════════════════════════════════════════════════════════
+  # EASY — query uses words from the subcategory name
+  # ════════════════════════════════════════════════════════════════════
+  - query: "What is known about side-channel attacks on post-quantum implementations?"
+    expected: ["Side-channel attacks"]
+    difficulty: easy
+  - query: "Hybrid key exchange combining X25519 with a KEM"
+    expected: ["Hybrid key exchange"]
+    difficulty: easy
+  - query: "Papers about lattice-based cryptography"
+    expected: ["Lattice-based cryptography"]
+    difficulty: easy
+  - query: "Fault injection attacks against signature schemes"
+    expected: ["Fault injection attacks"]
+    difficulty: easy
+  - query: "Constant-time implementations of sampling and decoding"
+    expected: ["Constant-time implementations"]
+    difficulty: easy
+  - query: "Cryptographic agility in large organisations"
+    expected: ["Cryptographic agility"]
+    difficulty: easy
+  - query: "Harvest-now-decrypt-later threats to encrypted traffic"
+    expected: ["Harvest-now-decrypt-later threats"]
+    difficulty: easy
+  - query: "Recent work in isogeny-based cryptography"
+    expected: ["Isogeny-based cryptography"]
+    difficulty: easy
+  - query: "Code-based cryptography and the McEliece cryptosystem"
+    expected: ["Code-based cryptography"]
+    difficulty: easy
+  - query: "Hash-based cryptography and Merkle tree signatures"
+    expected: ["Hash-based cryptography"]
+    difficulty: easy
+  - query: "Formal verification of PQC implementations"
+    expected: ["Formal verification of PQC implementations"]
+    difficulty: easy
+  - query: "Quantum risk assessment frameworks"
+    expected: ["Quantum risk assessment"]
+    difficulty: easy
+  - query: "Multivariate cryptography signatures"
+    expected: ["Multivariate cryptography"]
+    difficulty: easy
+  - query: "Secure random number generation for signing"
+    expected: ["Secure random number generation"]
+    difficulty: easy
+
+  # ════════════════════════════════════════════════════════════════════
+  # MEDIUM — phrased differently from the name, but unambiguous
+  # ════════════════════════════════════════════════════════════════════
+  - query: "How many qubits would it take to factor a 2048-bit RSA modulus?"
+    expected:
+      - "Shor's algorithm and its impact on RSA and ECC"
+      - "Qubits, superposition, and entanglement"
+      - "Quantum gates and quantum circuits"
+    difficulty: medium
+    notes: "Resource estimates for factoring sit with Shor; the qubit and circuit topics are legitimate neighbours."
+  - query: "Is AES-256 still safe once large quantum computers exist?"
+    expected:
+      - "Symmetric cryptography"
+      - "Grover's algorithm and its impact on symmetric cryptography"
+    difficulty: medium
+  - query: "Kyber decapsulation leaks through a secret-dependent division"
+    expected:
+      - "Timing and power analysis"
+      - "Constant-time implementations"
+      - "ML-KEM (FIPS 203)"
+    difficulty: medium
+    notes: "This is KyberSlash, described without naming it."
+  - query: "We need a list of every place our software calls RSA or ECDSA"
+    expected: ["Cryptographic inventory and dependency mapping"]
+    difficulty: medium
+  - query: "Adversaries recording VPN traffic today to read it in fifteen years"
+    expected: ["Harvest-now-decrypt-later threats"]
+    difficulty: medium
+  - query: "Merging an X25519 secret and an ML-KEM secret into one session key"
+    expected:
+      - "Key derivation and combination mechanisms"
+      - "Hybrid key exchange"
+    difficulty: medium
+  - query: "Why did the SIKE candidate collapse in 2022?"
+    expected:
+      - "Classical cryptanalysis"
+      - "Isogeny-based cryptography"
+    difficulty: medium
+  - query: "Post-quantum certificates make the TLS handshake too large"
+    expected:
+      - "Key and signature sizes"
+      - "Public-key infrastructure (PKI)"
+      - "TLS 1.3 and post-quantum TLS"
+    difficulty: medium
+  - query: "Running Dilithium signing in 8 kB of RAM"
+    expected:
+      - "Memory and computational requirements"
+      - "IoT and embedded-device cryptography"
+    difficulty: medium
+  - query: "What deadlines does CNSA 2.0 set for national security systems?"
+    expected: ["Regulatory compliance and standards"]
+    difficulty: medium
+  - query: "Threshold signing where no single server holds the Dilithium key"
+    expected: ["Post-quantum multiparty computation"]
+    difficulty: medium
+  - query: "Analysis of Signal's PQXDH handshake"
+    expected: ["Secure messaging"]
+    difficulty: medium
+  - query: "FPGA core for the number theoretic transform"
+    expected:
+      - "Hardware acceleration and FPGA implementations"
+      - "Number theory and modular arithmetic"
+    difficulty: medium
+
+  # ════════════════════════════════════════════════════════════════════
+  # HARD — lands between two similar siblings; disambiguation must work
+  # ════════════════════════════════════════════════════════════════════
+  - query: "An attacker removes the ML-KEM share so the client falls back to plain ECDH"
+    expected: ["Downgrade attack prevention"]
+    difficulty: hard
+    notes: "Active stripping of the post-quantum component, not a benign interoperability failure or hybrid design."
+  - query: "Middleboxes drop the larger ClientHello and connections fail"
+    expected: ["Classical-PQC interoperability"]
+    difficulty: hard
+    notes: "No adversary: breakage, not downgrade. Size is the cause but compatibility is the topic."
+  - query: "Estimating the bit security of an LWE parameter set with BKZ cost models"
+    expected: ["Quantum security levels and security estimations"]
+    difficulty: hard
+    notes: "Uses reduction costs, but the product is a security estimate - not a new reduction algorithm."
+  - query: "A faster sieving algorithm for the shortest vector problem"
+    expected: ["Lattice reduction algorithms (LLL and BKZ)"]
+    difficulty: hard
+    notes: "An algorithm for finding short vectors, not a structural result about lattices."
+  - query: "Machine-checked proof that an ML-KEM implementation matches the FIPS 203 specification"
+    expected: ["Formal verification of PQC implementations"]
+    difficulty: hard
+    notes: "About verified code, not a pen-and-paper reduction and not the ML-KEM design."
+  - query: "Tight QROM proof of the Fujisaki-Okamoto transform"
+    expected: ["Security proofs and reductions"]
+    difficulty: hard
+    notes: "A proof about a transform; the random oracle model alone would point at hash functions."
+  - query: "How should a bank sequence its post-quantum transition across business units?"
+    expected: ["Migration strategies for enterprise systems"]
+    difficulty: hard
+    notes: "Organisational planning, not algorithm substitution inside a protocol."
+  - query: "Replacing ECDH with a KEM inside an existing wire protocol"
+    expected:
+      - "Migration from RSA and ECC"
+      - "Post-quantum key exchange"
+    difficulty: hard
+  - query: "New hash-and-sign signature from the lattice isomorphism problem"
+    expected: ["Improved lattice-based cryptography"]
+    difficulty: hard
+    notes: "A next-generation design on a new assumption, not the established family and not FN-DSA."
+  - query: "Stealing bitcoin from addresses whose public key is already on chain"
+    expected: ["Blockchain and distributed ledger security"]
+    difficulty: hard
+    notes: "Exposure of an existing chain, not the design of a new quantum-resistant ledger."
+  - query: "A ledger designed from scratch around hash-based signatures and post-quantum aggregation"
+    expected: ["Quantum-resistant blockchain protocols"]
+    difficulty: hard
+  - query: "Glitching the signing device so a faulty signature reveals the key"
+    expected: ["Fault injection attacks"]
+    difficulty: hard
+    notes: "Active disturbance, not passive side-channel observation."
+  - query: "Composite certificate that carries both an ECDSA and an ML-DSA signature"
+    expected:
+      - "Hybrid signatures"
+      - "Public-key infrastructure (PKI)"
+    difficulty: hard
+  - query: "When will a cryptographically relevant quantum computer exist?"
+    expected: ["Quantum computing threat models and timelines"]
+    difficulty: hard
+    notes: "A general forecast, not one organisation's risk assessment."

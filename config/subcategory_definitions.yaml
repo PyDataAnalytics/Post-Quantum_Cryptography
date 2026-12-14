@@ -1,0 +1,3667 @@
+# PQC Research Taxonomy — Subcategory Definitions (v1.0)
+# =====================================================
+# One entry per subcategory of config/taxonomy.yaml, with: nature, confidence,
+# applies_when, does_not_apply_when, user_signals, adjacent_to (typed: similar /
+# related), disambiguation (per-sibling tie-break text), and elements (6 populations).
+#
+# adjacent_to.similar:  close topics the matcher might consider switching to
+# adjacent_to.related:  connected but distinct topics the matcher might mention
+# disambiguation:       per-sibling line: "pick THIS when X, pick SIBLING when Y"
+#                       keys must equal adjacent_to.similar exactly
+#
+# Names match taxonomy.yaml exactly — this is the interface contract.
+#
+# GENERATED. Content is authored in scripts/taxonomy_content/ (definitions) and
+# scripts/disambiguation_content.py (tie-break lines); regenerate with
+# `make pass-a && make pass-b`. Hand edits here are overwritten.
+#
+# Version: 1.0
+
+version: "1.0"
+
+subcategories:
+
+  # ════════════════════════════════════════════════════════════════════
+  # Quantum Computing Fundamentals
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Principles of quantum computing"
+    nature: foundational
+    confidence: high
+    one_line: "The computational model behind the quantum threat: how quantum computers represent and process information, and what they can and cannot do faster than classical machines."
+    applies_when:
+      - "Introductions, surveys and lecture notes on quantum computation written for a cryptographic or security audience"
+      - "Explanations of why quantum computers break some cryptographic problems but leave others standing"
+      - "Fault tolerance and scaling arguments, as far as they decide when cryptanalysis becomes practical"
+    does_not_apply_when:
+      - "The question is about one specific algorithm (Shor's algorithm, Grover's algorithm, or Quantum algorithms relevant to cryptography)"
+      - "The subject is quantum key distribution or quantum networking, which is quantum cryptography rather than post-quantum cryptography"
+    user_signals:
+      - "how do quantum computers work"
+      - "quantum computing basics"
+      - "quantum computation for cryptographers"
+      - "quantum advantage"
+      - "why quantum breaks crypto"
+      - "intro to quantum computing"
+    adjacent_to:
+      similar:
+        - "Qubits, superposition, and entanglement"
+      related:
+        - "Quantum gates and quantum circuits"
+        - "Quantum algorithms relevant to cryptography"
+        - "Quantum computing threat models and timelines"
+    disambiguation:
+      "Qubits, superposition, and entanglement": "Principles of quantum computing for the computational model and what it can do; Qubits, superposition, and entanglement for the carriers of quantum information and their error correction."
+    elements:
+      threat:
+        population: moderate
+        notes: "Frames the threat: large fault-tolerant machines solve factoring and discrete logarithms efficiently, while no comparable speedup is known for lattice, code or hash problems"
+      event:
+        population: moderate
+        notes: "Shor (1994) and Grover (1996) turned quantum computing into a cryptographic concern; error-correction demonstrations since 2023 keep the timeline debate live"
+      operational_artifacts:
+        population: moderate
+        notes: "Textbooks and lecture notes (Nielsen and Chuang; de Wolf), simulators and SDKs such as Qiskit and Cirq"
+      mitigations_controls:
+        population: light
+        notes: "Not itself a control; it tells you which primitives must be replaced and which only need larger parameters"
+      regulatory_standards:
+        population: light
+        notes: "NIST IR 8105 (2016) gave the first official framing of the quantum impact on deployed cryptography"
+      research:
+        population: heavy
+        notes: "Quantum complexity (BQP), fault-tolerant architectures and error correction are large, active fields"
+
+  - name: "Qubits, superposition, and entanglement"
+    nature: foundational
+    confidence: high
+    one_line: "The physical and logical carriers of quantum information: qubit quality, error correction, and how many physical qubits one reliable logical qubit costs."
+    applies_when:
+      - "Work on logical qubits, error rates and error-correction overhead that feeds cryptanalytic resource estimates"
+      - "Explanations of superposition and entanglement as the resources quantum algorithms rely on"
+      - "Hardware progress reports read for what they imply about running cryptographically relevant computations"
+    does_not_apply_when:
+      - "The focus is gate-level circuit construction or gate counts (Quantum gates and quantum circuits)"
+      - "Entanglement is used for key distribution or teleportation rather than computation"
+    user_signals:
+      - "logical qubits"
+      - "physical vs logical qubits"
+      - "quantum error correction"
+      - "surface code overhead"
+      - "qubit error rate"
+      - "how many qubits to break RSA"
+    adjacent_to:
+      similar:
+        - "Principles of quantum computing"
+        - "Quantum gates and quantum circuits"
+      related:
+        - "Quantum computing threat models and timelines"
+        - "Shor's algorithm and its impact on RSA and ECC"
+    disambiguation:
+      "Principles of quantum computing": "Qubits, superposition, and entanglement for the carriers of quantum information and their error correction; Principles of quantum computing for the computational model and what it can do."
+      "Quantum gates and quantum circuits": "Qubits, superposition, and entanglement for qubit quality, logical qubits and error-correction overhead; Quantum gates and quantum circuits for gate-level constructions and their width, depth and gate counts."
+    elements:
+      threat:
+        population: moderate
+        notes: "Qubit count and quality set how far today's machines are from cryptographic relevance"
+      event:
+        population: moderate
+        notes: "Below-threshold surface-code experiments (2023-2024) showed logical error rates falling as code distance grows"
+      operational_artifacts:
+        population: light
+        notes: "Vendor roadmaps and device specifications; error-correction decoders and simulators such as Stim"
+      mitigations_controls:
+        population: empty
+        notes: "None directly - hardware capability is outside a defender's control"
+      regulatory_standards:
+        population: empty
+        notes: "No cryptographic standards address qubit technology"
+      research:
+        population: heavy
+        notes: "Surface and LDPC codes, magic-state distillation and architecture co-design dominate the literature"
+
+  - name: "Quantum gates and quantum circuits"
+    nature: foundational
+    confidence: high
+    one_line: "Building quantum algorithms out of gates: circuit width, depth and T or Toffoli counts for the arithmetic that attacks on cryptography need."
+    applies_when:
+      - "Concrete circuits for modular exponentiation, elliptic-curve point addition, or AES and SHA oracles"
+      - "Gate-count, depth and width optimisation that changes the cost of a cryptanalytic computation"
+      - "Reversible arithmetic building blocks used inside Shor-style or Grover-style attacks"
+    does_not_apply_when:
+      - "The contribution is the algorithmic idea rather than its circuit (Quantum algorithms relevant to cryptography)"
+      - "The paper is about qubit hardware or error correction rather than circuits (Qubits, superposition, and entanglement)"
+    user_signals:
+      - "quantum circuit for modular exponentiation"
+      - "Toffoli count"
+      - "T-count"
+      - "circuit depth"
+      - "quantum circuit for AES"
+      - "reversible arithmetic"
+    adjacent_to:
+      similar:
+        - "Qubits, superposition, and entanglement"
+      related:
+        - "Shor's algorithm and its impact on RSA and ECC"
+        - "Grover's algorithm and its impact on symmetric cryptography"
+        - "Quantum security levels and security estimations"
+    disambiguation:
+      "Qubits, superposition, and entanglement": "Quantum gates and quantum circuits for gate-level constructions and their width, depth and gate counts; Qubits, superposition, and entanglement for qubit quality, logical qubits and error-correction overhead."
+    elements:
+      threat:
+        population: moderate
+        notes: "Each circuit improvement lowers the resources an attacker needs, moving the practical threat closer"
+      event:
+        population: moderate
+        notes: "Successive resource estimates for RSA-2048 fell from about a billion qubits (2012) to about 20 million (2019) and under one million (2025)"
+      operational_artifacts:
+        population: moderate
+        notes: "Open circuit implementations and resource estimators such as Q# resource estimation and Qualtran"
+      mitigations_controls:
+        population: empty
+        notes: "None directly; results inform parameter and timeline choices"
+      regulatory_standards:
+        population: light
+        notes: "NIST security categories are defined by reference to the gate cost of attacking AES and SHA"
+      research:
+        population: heavy
+        notes: "Windowed arithmetic, lattice surgery layouts and depth-width trade-offs are active lines of work"
+
+  - name: "Quantum algorithms relevant to cryptography"
+    nature: foundational
+    confidence: high
+    one_line: "The family of quantum algorithms with cryptographic consequences beyond the two famous ones: hidden-subgroup, period-finding, collision and quantum-walk methods."
+    applies_when:
+      - "Algorithms such as Simon's, Kuperberg's, collision finding (BHT) and quantum walks, and what they do to cryptographic problems"
+      - "Surveys comparing which hardness assumptions fall to which quantum technique"
+      - "New quantum algorithmic ideas whose target is a problem used in cryptography"
+    does_not_apply_when:
+      - "The paper is specifically about factoring or discrete logarithms (Shor's algorithm and its impact on RSA and ECC)"
+      - "The paper is specifically about unstructured key search (Grover's algorithm and its impact on symmetric cryptography)"
+    user_signals:
+      - "hidden subgroup problem"
+      - "Simon's algorithm"
+      - "Kuperberg"
+      - "quantum collision finding"
+      - "quantum walk attack"
+      - "which quantum algorithms threaten crypto"
+    adjacent_to:
+      similar:
+        - "Shor's algorithm and its impact on RSA and ECC"
+        - "Grover's algorithm and its impact on symmetric cryptography"
+        - "Quantum cryptanalysis"
+      related:
+        - "Principles of quantum computing"
+        - "Computational complexity theory"
+    disambiguation:
+      "Shor's algorithm and its impact on RSA and ECC": "Quantum algorithms relevant to cryptography for the wider family such as Simon, Kuperberg and collision finding; Shor's algorithm for factoring and discrete logarithms and the break of RSA and ECC."
+      "Grover's algorithm and its impact on symmetric cryptography": "Quantum algorithms relevant to cryptography for structured-problem algorithms and surveys across techniques; Grover's algorithm for unstructured search against keys and hash preimages."
+      "Quantum cryptanalysis": "Quantum algorithms relevant to cryptography for the algorithmic toolbox and its classic targets; Quantum cryptanalysis for costed quantum attacks on post-quantum schemes themselves."
+    elements:
+      threat:
+        population: heavy
+        notes: "Abelian hidden-subgroup methods break RSA, DH and ECC; dihedral variants give subexponential attacks on some isogeny schemes; Simon-type attacks hit certain symmetric modes under superposition queries"
+      event:
+        population: moderate
+        notes: "Simon (1994), Shor (1994), Grover (1996), Brassard-Hoyer-Tapp (1998) and Kuperberg (2005) are the landmarks"
+      operational_artifacts:
+        population: light
+        notes: "Mostly theoretical; small-scale demonstrations on simulators"
+      mitigations_controls:
+        population: moderate
+        notes: "Scheme design avoids structures with efficient hidden-subgroup solutions; parameters absorb known speedups"
+      regulatory_standards:
+        population: light
+        notes: "Standards cite these algorithms as motivation rather than specifying anything about them"
+      research:
+        population: heavy
+        notes: "Whether quantum algorithms can exploit lattice or code structure remains the central open question"
+
+  - name: "Shor's algorithm and its impact on RSA and ECC"
+    nature: foundational
+    confidence: high
+    one_line: "Shor's polynomial-time quantum algorithm for factoring and discrete logarithms, and the resources needed to break deployed RSA, Diffie-Hellman and elliptic-curve keys with it."
+    applies_when:
+      - "Analyses, variants and optimisations of Shor's algorithm for factoring or discrete logarithms"
+      - "Resource estimates for breaking RSA-2048, P-256 or other deployed public-key parameters"
+      - "Assessments of what the algorithm means for RSA, DH, ECDH, ECDSA and EdDSA in practice"
+    does_not_apply_when:
+      - "The focus is when such a machine will exist or how to plan around it (Quantum computing threat models and timelines)"
+      - "The quantum attack targets a post-quantum scheme rather than RSA or ECC (Quantum cryptanalysis)"
+    user_signals:
+      - "Shor's algorithm"
+      - "break RSA with a quantum computer"
+      - "quantum factoring"
+      - "ECC discrete log quantum"
+      - "RSA-2048 qubits"
+      - "is ECC quantum safe"
+    adjacent_to:
+      similar:
+        - "Quantum algorithms relevant to cryptography"
+        - "Quantum computing threat models and timelines"
+      related:
+        - "Quantum gates and quantum circuits"
+        - "Number theory and modular arithmetic"
+        - "Migration from RSA and ECC"
+    disambiguation:
+      "Quantum algorithms relevant to cryptography": "Shor's algorithm for factoring and discrete logarithms and the break of RSA and ECC; Quantum algorithms relevant to cryptography for the wider family such as Simon, Kuperberg and collision finding."
+      "Quantum computing threat models and timelines": "Shor's algorithm for the algorithm and the resources it needs to break RSA and ECC; Quantum computing threat models and timelines for when such a machine may exist and who will have it."
+    elements:
+      threat:
+        population: heavy
+        notes: "Complete break of all widely deployed public-key cryptography once a large fault-tolerant quantum computer exists"
+      event:
+        population: heavy
+        notes: "Shor (1994); Gidney and Ekera (2019) estimated about 20 million noisy qubits for RSA-2048, and Gidney (2025) lowered that to under one million"
+      operational_artifacts:
+        population: moderate
+        notes: "Published circuits and estimators; demonstrations so far factor only toy numbers"
+      mitigations_controls:
+        population: heavy
+        notes: "No parameter increase helps - the only mitigation is migrating to post-quantum or hybrid schemes"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST IR 8547 schedules the deprecation of RSA, DH and ECC after 2030 and their disallowance after 2035"
+      research:
+        population: heavy
+        notes: "Regev's 2023 variant, Ekera-Hastad discrete-log methods and continued circuit optimisation"
+
+  - name: "Grover's algorithm and its impact on symmetric cryptography"
+    nature: foundational
+    confidence: high
+    one_line: "Grover's quadratic speedup for unstructured search, and what it really costs to apply it to AES keys, hash preimages and other symmetric targets."
+    applies_when:
+      - "Grover key-search or preimage attacks on AES, SHA-2, SHA-3 and lightweight ciphers, including oracle circuits"
+      - "Analyses of how depth limits and poor parallelisation blunt the quadratic speedup in practice"
+      - "Arguments about whether symmetric key and digest lengths need to double"
+    does_not_apply_when:
+      - "The paper evaluates symmetric primitives against the whole range of quantum attacks, not just search (Symmetric cryptography)"
+      - "Grover search is applied to a non-cryptographic problem"
+    user_signals:
+      - "Grover's algorithm"
+      - "Grover attack on AES"
+      - "quantum key search"
+      - "is AES-128 quantum safe"
+      - "halve the key length"
+      - "quantum preimage attack"
+    adjacent_to:
+      similar:
+        - "Quantum algorithms relevant to cryptography"
+        - "Symmetric cryptography"
+      related:
+        - "Quantum gates and quantum circuits"
+        - "Quantum security levels and security estimations"
+    disambiguation:
+      "Quantum algorithms relevant to cryptography": "Grover's algorithm for unstructured search against keys and hash preimages; Quantum algorithms relevant to cryptography for structured-problem algorithms and surveys across techniques."
+      "Symmetric cryptography": "Grover's algorithm for the cost of quantum search specifically; Symmetric cryptography for the overall post-quantum standing of ciphers, hashes and modes against every known quantum attack."
+    elements:
+      threat:
+        population: moderate
+        notes: "At most a square-root speedup that parallelises badly; AES-256 and SHA-384 keep a comfortable margin"
+      event:
+        population: moderate
+        notes: "Grover (1996); Grassl et al. (2016) and Jaques et al. (2020) gave concrete AES oracle costs"
+      operational_artifacts:
+        population: moderate
+        notes: "Open-source Grover oracle implementations for AES and LowMC"
+      mitigations_controls:
+        population: heavy
+        notes: "Use 256-bit keys and adequately long digests; no change of primitive is required"
+      regulatory_standards:
+        population: moderate
+        notes: "NIST security categories 1, 3 and 5 are anchored to key search on AES-128, AES-192 and AES-256"
+      research:
+        population: moderate
+        notes: "Depth-limited cost models, parallel Grover and oracle optimisation for new ciphers"
+
+  - name: "Quantum computing threat models and timelines"
+    nature: foundational
+    confidence: medium
+    one_line: "When a cryptographically relevant quantum computer might exist, who would have it, and how to reason about that uncertainty."
+    applies_when:
+      - "Forecasts, expert surveys and roadmap analyses about the arrival of cryptographically relevant quantum computers"
+      - "Adversary models: which actors gain the capability first and what they can do with it"
+      - "Translating hardware progress and algorithmic resource estimates into dates and probabilities"
+    does_not_apply_when:
+      - "The work assesses an organisation's own exposure and priorities (Quantum risk assessment)"
+      - "The work is about the algorithm and its resource needs rather than the calendar (Shor's algorithm and its impact on RSA and ECC)"
+    user_signals:
+      - "when will quantum computers break encryption"
+      - "Q-Day"
+      - "CRQC"
+      - "quantum threat timeline"
+      - "Mosca's theorem"
+      - "how urgent is PQC"
+    adjacent_to:
+      similar:
+        - "Shor's algorithm and its impact on RSA and ECC"
+        - "Quantum risk assessment"
+      related:
+        - "Harvest-now-decrypt-later threats"
+        - "Qubits, superposition, and entanglement"
+        - "Regulatory compliance and standards"
+    disambiguation:
+      "Shor's algorithm and its impact on RSA and ECC": "Quantum computing threat models and timelines for when such a machine may exist and who will have it; Shor's algorithm for the algorithm and the resources it needs to break RSA and ECC."
+      "Quantum risk assessment": "Quantum computing threat models and timelines for forecasts that apply to everyone; Quantum risk assessment for judging one organisation's or system's own exposure and priorities."
+    elements:
+      threat:
+        population: heavy
+        notes: "A well-resourced state actor is the expected first holder; recorded traffic makes the threat retroactive"
+      event:
+        population: moderate
+        notes: "Annual expert surveys (Global Risk Institute) and each new resource estimate shift the consensus window"
+      operational_artifacts:
+        population: light
+        notes: "Survey reports, vendor roadmaps and open resource-estimation tools"
+      mitigations_controls:
+        population: moderate
+        notes: "Mosca's inequality: migrate when data lifetime plus migration time exceeds the time to a capable machine"
+      regulatory_standards:
+        population: moderate
+        notes: "Government transition deadlines (NIST IR 8547, CNSA 2.0) encode an official view of the timeline"
+      research:
+        population: moderate
+        notes: "Forecasting methodology, hardware scaling models and algorithmic progress tracking"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Mathematical Foundations
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Number theory and modular arithmetic"
+    nature: foundational
+    confidence: high
+    one_line: "The integer arithmetic underneath both the schemes being retired and their replacements: modular reduction, the number-theoretic transform, factoring and discrete logarithms."
+    applies_when:
+      - "Modular reduction techniques (Montgomery, Barrett) and the number-theoretic transform as used in lattice schemes"
+      - "The number-theoretic problems behind RSA and ECC, treated as mathematics rather than as a quantum target"
+      - "Choices of moduli and their arithmetic consequences for scheme design"
+    does_not_apply_when:
+      - "The object of study is arithmetic in polynomial rings or extension fields (Finite fields and polynomial rings)"
+      - "The work is pure number theory with no cryptographic use"
+    user_signals:
+      - "number theoretic transform"
+      - "NTT"
+      - "Montgomery reduction"
+      - "Barrett reduction"
+      - "modular arithmetic"
+      - "choice of modulus q"
+    adjacent_to:
+      similar:
+        - "Finite fields and polynomial rings"
+      related:
+        - "Shor's algorithm and its impact on RSA and ECC"
+        - "Software implementation of PQC algorithms"
+        - "Isogeny-based cryptography"
+    disambiguation:
+      "Finite fields and polynomial rings": "Number theory and modular arithmetic for integer reduction, moduli, factoring and discrete logarithms; Finite fields and polynomial rings for ring and field structure and polynomial multiplication."
+    elements:
+      threat:
+        population: light
+        notes: "Arithmetic shortcuts are a classic source of timing leaks and correctness bugs"
+      event:
+        population: light
+        notes: "KyberSlash (2023) traced a timing leak to a secret-dependent division in modular reduction code"
+      operational_artifacts:
+        population: heavy
+        notes: "Reference and optimised NTT and reduction routines in every lattice implementation"
+      mitigations_controls:
+        population: moderate
+        notes: "Constant-time reduction, lazy-reduction bounds checked by tools or proofs"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 203 and FIPS 204 fix the moduli (3329 and 8380417) and specify the NTT exactly"
+      research:
+        population: moderate
+        notes: "Faster NTTs, incomplete NTTs and reduction strategies for new moduli"
+
+  - name: "Computational complexity theory"
+    nature: foundational
+    confidence: high
+    one_line: "The hardness landscape post-quantum security rests on: which problems are believed hard for quantum computers, and how worst-case hardness connects to the average case."
+    applies_when:
+      - "Hardness results and reductions for lattice, decoding, multivariate and isogeny problems"
+      - "Worst-case to average-case reductions and their quantitative meaning"
+      - "Quantum complexity classes and what they imply about candidate hard problems"
+    does_not_apply_when:
+      - "The reduction proves the security of a specific scheme or transform (Security proofs and reductions)"
+      - "The work estimates concrete attack cost rather than asymptotic hardness (Quantum security levels and security estimations)"
+    user_signals:
+      - "worst-case to average-case"
+      - "NP-hard"
+      - "hardness assumption"
+      - "BQP"
+      - "is LWE hard"
+      - "complexity of SVP"
+    adjacent_to:
+      similar:
+        - "Security proofs and reductions"
+        - "Lattice theory and geometry of numbers"
+      related:
+        - "Quantum algorithms relevant to cryptography"
+        - "Lattice-based cryptography"
+        - "Code-based cryptography"
+    disambiguation:
+      "Security proofs and reductions": "Computational complexity theory for how hard the underlying problems are; Security proofs and reductions for showing that breaking a particular scheme or transform would solve one of them."
+      "Lattice theory and geometry of numbers": "Computational complexity theory for hardness results and reductions between problems, lattice or otherwise; Lattice theory and geometry of numbers for properties of lattices themselves."
+    elements:
+      threat:
+        population: moderate
+        notes: "A new algorithm for an assumed-hard problem would undermine every scheme built on it"
+      event:
+        population: moderate
+        notes: "Ajtai (1996) and Regev (2005) connected average-case lattice problems to worst-case hardness"
+      operational_artifacts:
+        population: empty
+        notes: "Theoretical; no operational artifacts"
+      mitigations_controls:
+        population: light
+        notes: "Diversity of assumptions across standardized schemes hedges against a single failure"
+      regulatory_standards:
+        population: light
+        notes: "NIST chose HQC as a second KEM specifically for its different hardness assumption"
+      research:
+        population: heavy
+        notes: "Fine-grained hardness, the gap between structured and unstructured lattices, quantum reductions"
+
+  - name: "Lattice theory and geometry of numbers"
+    nature: foundational
+    confidence: high
+    one_line: "The mathematics of point lattices: short and close vectors, ideal and module lattices, Gaussian measures and the geometric invariants that scheme security is stated in."
+    applies_when:
+      - "Structural results about lattices, ideal lattices and module lattices used in cryptography"
+      - "The shortest and closest vector problems and their variants as mathematical objects"
+      - "Gaussian measures, smoothing parameters and transference results"
+    does_not_apply_when:
+      - "The paper builds an encryption or signature scheme (Lattice-based cryptography)"
+      - "The paper presents an algorithm for finding short vectors (Lattice reduction algorithms (LLL and BKZ))"
+    user_signals:
+      - "shortest vector problem"
+      - "closest vector problem"
+      - "ideal lattices"
+      - "module lattices"
+      - "smoothing parameter"
+      - "geometry of numbers"
+    adjacent_to:
+      similar:
+        - "Lattice-based cryptography"
+        - "Lattice reduction algorithms (LLL and BKZ)"
+        - "Computational complexity theory"
+      related:
+        - "Probability theory and statistics"
+        - "Finite fields and polynomial rings"
+    disambiguation:
+      "Lattice-based cryptography": "Lattice theory and geometry of numbers for lattices as mathematical objects; Lattice-based cryptography for the encryption, KEM and signature schemes built on them."
+      "Lattice reduction algorithms (LLL and BKZ)": "Lattice theory and geometry of numbers for structural and geometric results; Lattice reduction algorithms for the procedures that actually find short vectors and their running time."
+      "Computational complexity theory": "Lattice theory and geometry of numbers for properties of lattices themselves; Computational complexity theory for hardness results and reductions between problems, lattice or otherwise."
+    elements:
+      threat:
+        population: moderate
+        notes: "Extra algebraic structure in ideal and module lattices is the main place a surprise attack could come from"
+      event:
+        population: moderate
+        notes: "Quantum algorithms for short vectors in ideal lattices (2016 onward) prompted scrutiny of structured assumptions"
+      operational_artifacts:
+        population: light
+        notes: "Computer-algebra tooling such as fplll and SageMath"
+      mitigations_controls:
+        population: light
+        notes: "Conservative choices: module rank above one, unstructured fallbacks such as FrodoKEM"
+      regulatory_standards:
+        population: empty
+        notes: "No standards at this level of abstraction"
+      research:
+        population: heavy
+        notes: "Micciancio-Regev Gaussian techniques, ideal-SVP algorithms and module-lattice structure"
+
+  - name: "Probability theory and statistics"
+    nature: foundational
+    confidence: medium
+    one_line: "The probabilistic toolkit of post-quantum design and analysis: error distributions, discrete Gaussians, rejection sampling, divergence measures and failure probabilities."
+    applies_when:
+      - "Analysis of error and secret distributions in LWE-type schemes"
+      - "Statistical distance and Renyi divergence arguments in security proofs"
+      - "Decryption-failure and rejection-rate calculations that set parameters"
+    does_not_apply_when:
+      - "The concern is how random bits are generated and protected in an implementation (Secure random number generation)"
+      - "The statistics serve an unrelated application"
+    user_signals:
+      - "discrete Gaussian"
+      - "Renyi divergence"
+      - "centered binomial distribution"
+      - "rejection sampling"
+      - "decryption failure probability"
+      - "error distribution"
+    adjacent_to:
+      similar:
+        - "Secure random number generation"
+      related:
+        - "Lattice-based cryptography"
+        - "Security proofs and reductions"
+        - "Lattice theory and geometry of numbers"
+    disambiguation:
+      "Secure random number generation": "Probability theory and statistics for the mathematics of distributions, divergences and failure probabilities; Secure random number generation for how implementations produce, expand and protect random bits."
+    elements:
+      threat:
+        population: moderate
+        notes: "Distribution mismatches leak secrets: decryption-failure attacks and biased-nonce or biased-sample attacks"
+      event:
+        population: light
+        notes: "Failure-boosting attacks on early lattice KEM parameters led to much lower target failure rates"
+      operational_artifacts:
+        population: moderate
+        notes: "Sampler implementations and statistical test suites for their output"
+      mitigations_controls:
+        population: moderate
+        notes: "Negligible failure probabilities, simpler distributions such as centered binomial in place of Gaussians"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 203 and FIPS 204 specify the exact sampling procedures and rejection bounds"
+      research:
+        population: moderate
+        notes: "Renyi-based proofs, tighter failure analysis and sampler precision requirements"
+
+  - name: "Finite fields and polynomial rings"
+    nature: foundational
+    confidence: high
+    one_line: "The algebra that gives structured schemes their efficiency: cyclotomic and other polynomial rings, extension fields, and fast multiplication in them."
+    applies_when:
+      - "Ring choices such as power-of-two cyclotomics and their algebraic properties"
+      - "Polynomial multiplication algorithms (NTT-based, Toom-Cook, Karatsuba) for cryptographic rings"
+      - "Finite-field arithmetic for code-based, multivariate and isogeny schemes"
+    does_not_apply_when:
+      - "The focus is integer modular reduction rather than ring structure (Number theory and modular arithmetic)"
+      - "The paper reports an optimised implementation on a specific platform (Software implementation of PQC algorithms)"
+    user_signals:
+      - "cyclotomic ring"
+      - "polynomial ring Rq"
+      - "polynomial multiplication"
+      - "Toom-Cook"
+      - "finite field arithmetic"
+      - "GF(2^m)"
+    adjacent_to:
+      similar:
+        - "Number theory and modular arithmetic"
+      related:
+        - "Lattice-based cryptography"
+        - "Software implementation of PQC algorithms"
+        - "Lattice theory and geometry of numbers"
+    disambiguation:
+      "Number theory and modular arithmetic": "Finite fields and polynomial rings for ring and field structure and polynomial multiplication; Number theory and modular arithmetic for integer reduction, moduli, factoring and discrete logarithms."
+    elements:
+      threat:
+        population: light
+        notes: "Ring structure is what attacks on structured lattices try to exploit"
+      event:
+        population: light
+        notes: "NTRU Prime argued for rings without the subfields and automorphisms of cyclotomics"
+      operational_artifacts:
+        population: moderate
+        notes: "Multiplication kernels shared across libraries; computer-algebra packages"
+      mitigations_controls:
+        population: light
+        notes: "Ring selection as a design-time hedge: module rank, non-cyclotomic options"
+      regulatory_standards:
+        population: moderate
+        notes: "The ring Z_q[X]/(X^256+1) is fixed by FIPS 203 and FIPS 204"
+      research:
+        population: moderate
+        notes: "Multiplication for NTT-unfriendly rings, algebraic attacks exploiting ring structure"
+
+  - name: "Error-correcting codes"
+    nature: foundational
+    confidence: high
+    one_line: "The coding theory that code-based schemes are built from: Goppa, quasi-cyclic, MDPC and rank-metric codes, and the hardness of decoding a random linear code."
+    applies_when:
+      - "Properties of code families used in cryptography and how distinguishable they are from random codes"
+      - "Decoding algorithms and decoding-failure behaviour relevant to cryptographic use"
+      - "Hardness of generic decoding in the Hamming and rank metrics"
+    does_not_apply_when:
+      - "The paper builds or attacks a cryptosystem rather than studying the codes (Code-based cryptography)"
+      - "The codes are studied for communication or storage, or for quantum error correction"
+    user_signals:
+      - "Goppa codes"
+      - "quasi-cyclic codes"
+      - "MDPC"
+      - "rank metric"
+      - "syndrome decoding hardness"
+      - "decoding failure rate"
+    adjacent_to:
+      similar:
+        - "Code-based cryptography"
+      related:
+        - "Classic McEliece"
+        - "HQC"
+        - "Computational complexity theory"
+    disambiguation:
+      "Code-based cryptography": "Error-correcting codes for code families, decoders and decoding hardness; Code-based cryptography for the public-key schemes constructed from them."
+    elements:
+      threat:
+        population: moderate
+        notes: "Structure in a code family can allow key recovery; decoding failures can leak the secret key"
+      event:
+        population: moderate
+        notes: "Many structured code proposals were broken; binary Goppa codes have withstood attack since 1978"
+      operational_artifacts:
+        population: light
+        notes: "Decoder implementations and code-construction tooling"
+      mitigations_controls:
+        population: moderate
+        notes: "Conservative code families, and decoders with provably negligible failure rates"
+      regulatory_standards:
+        population: light
+        notes: "Standardized schemes fix the code family: binary Goppa (Classic McEliece), concatenated Reed-Muller and Reed-Solomon (HQC)"
+      research:
+        population: heavy
+        notes: "Decoding-failure analysis for QC-MDPC, rank-metric cryptography, distinguishers for structured codes"
+
+  - name: "Hash functions and algebraic structures"
+    nature: foundational
+    confidence: medium
+    one_line: "Two kinds of building block every scheme leans on: hash functions modelled as random oracles, and the groups, rings, modules and group actions that constructions are defined over."
+    applies_when:
+      - "Security properties of hash functions against quantum adversaries, and the quantum random oracle model"
+      - "Extendable-output functions as used for seed expansion and sampling inside schemes"
+      - "Abstract algebraic frameworks such as cryptographic group actions"
+    does_not_apply_when:
+      - "The paper builds signatures out of hash functions (Hash-based cryptography)"
+      - "The paper assesses symmetric primitives' overall post-quantum security margin (Symmetric cryptography)"
+    user_signals:
+      - "quantum random oracle model"
+      - "QROM"
+      - "SHAKE"
+      - "collision resistance against quantum"
+      - "group action"
+      - "extendable output function"
+    adjacent_to:
+      similar:
+        - "Hash-based cryptography"
+        - "Symmetric cryptography"
+      related:
+        - "Security proofs and reductions"
+        - "Isogeny-based cryptography"
+        - "Finite fields and polynomial rings"
+    disambiguation:
+      "Hash-based cryptography": "Hash functions and algebraic structures for hash security properties and the random oracle model; Hash-based cryptography for signature schemes built from hash functions and Merkle trees."
+      "Symmetric cryptography": "Hash functions and algebraic structures for hashes as building blocks inside public-key schemes; Symmetric cryptography for how much post-quantum security margin ciphers and hashes retain."
+    elements:
+      threat:
+        population: light
+        notes: "Quantum collision search gives at most a cube-root speedup; structural weaknesses matter more than generic ones"
+      event:
+        population: light
+        notes: "The quantum random oracle model (2011) changed how hash-based transforms have to be proven"
+      operational_artifacts:
+        population: heavy
+        notes: "SHA-3 and SHAKE implementations, which dominate the runtime of several schemes"
+      mitigations_controls:
+        population: moderate
+        notes: "Domain separation and adequately long outputs"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 202 (SHA-3, SHAKE) and FIPS 180-4 (SHA-2) are normative dependencies of the PQC standards"
+      research:
+        population: moderate
+        notes: "QROM proof techniques, group-action cryptography, algebraic hash constructions"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Post-Quantum Cryptographic Primitives
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Lattice-based cryptography"
+    nature: construction
+    confidence: high
+    one_line: "Encryption, key encapsulation and signatures whose security reduces to lattice problems such as LWE, Ring-LWE, Module-LWE, SIS and NTRU."
+    applies_when:
+      - "Constructions and design principles for lattice-based encryption, KEMs and signatures"
+      - "The LWE, Ring-LWE, Module-LWE, SIS and NTRU assumptions as the basis of schemes"
+      - "Surveys and comparisons of the lattice family as a whole"
+    does_not_apply_when:
+      - "The paper is about one standardized instance (ML-KEM (FIPS 203), ML-DSA (FIPS 204) or FN-DSA (FALCON))"
+      - "The paper studies lattices as mathematical objects without building a scheme (Lattice theory and geometry of numbers)"
+    user_signals:
+      - "learning with errors"
+      - "LWE"
+      - "Ring-LWE"
+      - "Module-LWE"
+      - "SIS"
+      - "NTRU"
+      - "lattice-based encryption"
+    adjacent_to:
+      similar:
+        - "Lattice theory and geometry of numbers"
+        - "Improved lattice-based cryptography"
+        - "ML-KEM (FIPS 203)"
+        - "ML-DSA (FIPS 204)"
+      related:
+        - "FN-DSA (FALCON)"
+        - "Lattice reduction algorithms (LLL and BKZ)"
+        - "Post-quantum homomorphic encryption"
+    disambiguation:
+      "Lattice theory and geometry of numbers": "Lattice-based cryptography for the encryption, KEM and signature schemes built on them; Lattice theory and geometry of numbers for lattices as mathematical objects."
+      "Improved lattice-based cryptography": "Lattice-based cryptography for the established family and its standard assumptions; Improved lattice-based cryptography for new assumptions and next-generation designs beyond the current standards."
+      "ML-KEM (FIPS 203)": "Lattice-based cryptography for the family and its design principles in general; ML-KEM for the standardized Kyber-derived KEM, its parameters and analysis specific to it."
+      "ML-DSA (FIPS 204)": "Lattice-based cryptography for constructions and assumptions shared across lattice schemes; ML-DSA for the standardized Dilithium-derived signature scheme and work that targets it specifically."
+    elements:
+      threat:
+        population: moderate
+        notes: "Lattice reduction (primal and dual attacks) sets parameters; algebraic structure and decryption failures are the watched risks"
+      event:
+        population: heavy
+        notes: "Regev's LWE (2005), Ring-LWE (2010), NewHope and Kyber deployments, and three of NIST's first selections being lattice schemes"
+      operational_artifacts:
+        population: heavy
+        notes: "Mature open implementations in liboqs, PQClean and mainstream TLS libraries"
+      mitigations_controls:
+        population: moderate
+        notes: "Conservative parameter sets, module structure, masking and constant-time code"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 203 and FIPS 204 are lattice-based; FIPS 206 (FN-DSA) is in development"
+      research:
+        population: heavy
+        notes: "The most active PQC family: new assumptions, compact signatures, advanced functionality"
+
+  - name: "Code-based cryptography"
+    nature: construction
+    confidence: high
+    one_line: "Public-key schemes whose security rests on the hardness of decoding random linear codes, from McEliece's 1978 system to modern quasi-cyclic KEMs."
+    applies_when:
+      - "McEliece and Niederreiter style encryption and their modern KEM descendants"
+      - "Quasi-cyclic schemes such as BIKE and HQC considered as a design family"
+      - "Code-based signatures and the syndrome-decoding assumption"
+    does_not_apply_when:
+      - "The paper studies code families or decoders without a cryptosystem (Error-correcting codes)"
+      - "The paper is specifically about the Classic McEliece or HQC submissions"
+    user_signals:
+      - "McEliece cryptosystem"
+      - "Niederreiter"
+      - "syndrome decoding"
+      - "information set decoding"
+      - "QC-MDPC"
+      - "code-based KEM"
+    adjacent_to:
+      similar:
+        - "Error-correcting codes"
+        - "Classic McEliece"
+        - "HQC"
+      related:
+        - "Classical cryptanalysis"
+        - "Post-quantum digital signatures"
+    disambiguation:
+      "Error-correcting codes": "Code-based cryptography for the public-key schemes constructed from them; Error-correcting codes for code families, decoders and decoding hardness."
+      "Classic McEliece": "Code-based cryptography for the family of decoding-based schemes; Classic McEliece for the specific binary-Goppa KEM, its very large keys and its standardization outside NIST."
+      "HQC": "Code-based cryptography for the family of decoding-based schemes as a whole; HQC for the quasi-cyclic KEM that NIST selected in 2025 and work specific to it."
+    elements:
+      threat:
+        population: moderate
+        notes: "Information-set decoding sets parameters; structural and decoding-failure attacks target specific code families"
+      event:
+        population: moderate
+        notes: "McEliece (1978); NIST selected HQC in March 2025 as a code-based complement to ML-KEM"
+      operational_artifacts:
+        population: moderate
+        notes: "Implementations in liboqs and the submission packages"
+      mitigations_controls:
+        population: moderate
+        notes: "Large conservative keys (McEliece) or provably low failure rates (HQC)"
+      regulatory_standards:
+        population: moderate
+        notes: "HQC is being standardized by NIST; Classic McEliece is pursued through ISO"
+      research:
+        population: heavy
+        notes: "Faster information-set decoding, rank-metric schemes, signatures from MPC-in-the-head"
+
+  - name: "Hash-based cryptography"
+    nature: construction
+    confidence: high
+    one_line: "Signatures whose only assumption is the security of a hash function: one-time signatures combined through Merkle trees, in stateful and stateless forms."
+    applies_when:
+      - "One-time and few-time signatures (Lamport, Winternitz, FORS) and Merkle-tree constructions"
+      - "Stateful schemes XMSS and LMS, including the problem of managing state"
+      - "Design trade-offs among signature size, signing time and number of signatures"
+    does_not_apply_when:
+      - "The paper is specifically about the standardized stateless scheme (SLH-DSA (FIPS 205))"
+      - "The paper studies hash functions themselves or the random oracle model (Hash functions and algebraic structures)"
+    user_signals:
+      - "hash-based signatures"
+      - "Merkle tree signature"
+      - "XMSS"
+      - "LMS"
+      - "Winternitz"
+      - "stateful signatures"
+    adjacent_to:
+      similar:
+        - "Hash functions and algebraic structures"
+        - "SLH-DSA (FIPS 205)"
+      related:
+        - "Post-quantum digital signatures"
+        - "Key management and certificate lifecycle"
+        - "Quantum-resistant blockchain protocols"
+    disambiguation:
+      "Hash functions and algebraic structures": "Hash-based cryptography for signature schemes built from hash functions and Merkle trees; Hash functions and algebraic structures for hash security properties and the random oracle model."
+      "SLH-DSA (FIPS 205)": "Hash-based cryptography for one-time signatures, Merkle trees and stateful schemes such as XMSS and LMS; SLH-DSA for the standardized stateless scheme derived from SPHINCS+."
+    elements:
+      threat:
+        population: light
+        notes: "Security reduces to hash properties; the practical danger is reusing one-time state"
+      event:
+        population: moderate
+        notes: "Merkle (1979); XMSS and LMS published as RFCs in 2018-2019 and approved by NIST in 2020"
+      operational_artifacts:
+        population: moderate
+        notes: "Reference code, HSM support for stateful schemes, firmware-signing deployments"
+      mitigations_controls:
+        population: heavy
+        notes: "Hardware-enforced state management, or stateless designs that remove the problem"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 8391 (XMSS), RFC 8554 (LMS), NIST SP 800-208, and FIPS 205 for the stateless variant"
+      research:
+        population: moderate
+        notes: "Smaller and faster stateless signatures, tight multi-target proofs, verified implementations"
+
+  - name: "Multivariate cryptography"
+    nature: construction
+    confidence: high
+    one_line: "Schemes, mostly signatures, built on the difficulty of solving systems of multivariate quadratic equations over finite fields."
+    applies_when:
+      - "Oil-and-vinegar signatures and their variants (UOV, MAYO, SNOVA, QR-UOV)"
+      - "The MQ and MinRank problems as cryptographic assumptions"
+      - "Design and parameter selection for multivariate schemes"
+    does_not_apply_when:
+      - "The paper's contribution is an attack rather than a design (Classical cryptanalysis)"
+      - "Multivariate is used in the statistical sense"
+    user_signals:
+      - "multivariate quadratic"
+      - "MQ problem"
+      - "UOV"
+      - "oil and vinegar"
+      - "MAYO signature"
+      - "Rainbow signature"
+    adjacent_to:
+      similar: []
+      related:
+        - "Post-quantum digital signatures"
+        - "Classical cryptanalysis"
+        - "NIST PQC standardization process"
+    disambiguation: {}
+    elements:
+      threat:
+        population: heavy
+        notes: "Algebraic attacks (Groebner bases, MinRank, intersection attacks) have broken many proposals"
+      event:
+        population: heavy
+        notes: "Rainbow, a third-round NIST finalist, was broken in 2022; GeMSS fell shortly before"
+      operational_artifacts:
+        population: light
+        notes: "Submission packages and liboqs integrations for current candidates"
+      mitigations_controls:
+        population: moderate
+        notes: "Return to plain UOV with conservative parameters; key-compression variants under scrutiny"
+      regulatory_standards:
+        population: light
+        notes: "No multivariate standard yet; several candidates are in NIST's additional-signatures process"
+      research:
+        population: heavy
+        notes: "Compact UOV variants, improved algebraic attacks and their complexity analysis"
+
+  - name: "Isogeny-based cryptography"
+    nature: construction
+    confidence: high
+    one_line: "Schemes built on the difficulty of finding isogenies between elliptic curves, prized for very small keys and signatures."
+    applies_when:
+      - "Key exchange and signatures from supersingular isogenies (CSIDH, SQIsign and successors)"
+      - "The isogeny path-finding and endomorphism-ring problems as assumptions"
+      - "Efficiency and parameter questions specific to isogeny schemes"
+    does_not_apply_when:
+      - "The paper is about classical elliptic-curve cryptography (ECDH, ECDSA)"
+      - "The contribution is an attack on an isogeny scheme (Classical cryptanalysis or Quantum cryptanalysis)"
+    user_signals:
+      - "isogeny"
+      - "supersingular isogeny"
+      - "SIDH"
+      - "SIKE"
+      - "CSIDH"
+      - "SQIsign"
+    adjacent_to:
+      similar: []
+      related:
+        - "Classical cryptanalysis"
+        - "Quantum cryptanalysis"
+        - "Post-quantum digital signatures"
+        - "Number theory and modular arithmetic"
+    disambiguation: {}
+    elements:
+      threat:
+        population: heavy
+        notes: "Torsion-point attacks broke SIDH outright; CSIDH faces subexponential quantum attacks"
+      event:
+        population: heavy
+        notes: "SIDH and SIKE were broken in 2022 by Castryck and Decru, then Maino-Martindale and Robert"
+      operational_artifacts:
+        population: light
+        notes: "Research libraries and the SQIsign submission code"
+      mitigations_controls:
+        population: moderate
+        notes: "Schemes that reveal no torsion-point images; higher-dimensional techniques now used constructively"
+      regulatory_standards:
+        population: light
+        notes: "No standard; SQIsign is a candidate in NIST's additional-signatures process"
+      research:
+        population: heavy
+        notes: "Higher-dimensional isogenies, faster SQIsign variants, CSIDH quantum security"
+
+  - name: "Symmetric cryptography"
+    nature: construction
+    confidence: medium
+    one_line: "How AES, SHA-2, SHA-3 and other symmetric primitives hold up against quantum attackers, and how much security margin they keep."
+    applies_when:
+      - "Post-quantum security assessments of block ciphers, hash functions, MACs and modes"
+      - "Quantum attacks on symmetric constructions beyond plain key search, including superposition-query attacks"
+      - "Recommendations on symmetric key and output lengths for the post-quantum era"
+    does_not_apply_when:
+      - "The paper is specifically about the cost of Grover search (Grover's algorithm and its impact on symmetric cryptography)"
+      - "The paper is classical-only symmetric design or cryptanalysis with no quantum consideration"
+    user_signals:
+      - "is AES quantum safe"
+      - "AES-256 post-quantum"
+      - "SHA-3 quantum security"
+      - "symmetric key length quantum"
+      - "security margin"
+      - "quantum attack on block cipher modes"
+    adjacent_to:
+      similar:
+        - "Grover's algorithm and its impact on symmetric cryptography"
+        - "Hash functions and algebraic structures"
+      related:
+        - "Hash-based cryptography"
+        - "Quantum security levels and security estimations"
+    disambiguation:
+      "Grover's algorithm and its impact on symmetric cryptography": "Symmetric cryptography for the overall post-quantum standing of ciphers, hashes and modes against every known quantum attack; Grover's algorithm for the cost of quantum search specifically."
+      "Hash functions and algebraic structures": "Symmetric cryptography for how much post-quantum security margin ciphers and hashes retain; Hash functions and algebraic structures for hashes as building blocks inside public-key schemes."
+    elements:
+      threat:
+        population: light
+        notes: "Generic quantum attacks cost at most a square root; Simon-based breaks need superposition access an attacker rarely has"
+      event:
+        population: light
+        notes: "Kaplan et al. (2016) broke several modes in the superposition-query model"
+      operational_artifacts:
+        population: heavy
+        notes: "Existing symmetric libraries need no replacement"
+      mitigations_controls:
+        population: heavy
+        notes: "Prefer AES-256 and SHA-384 or longer; avoid constructions weak under superposition queries where that model applies"
+      regulatory_standards:
+        population: moderate
+        notes: "NIST IR 8547 keeps approved symmetric algorithms; CNSA 2.0 mandates AES-256 and SHA-384 or SHA-512"
+      research:
+        population: moderate
+        notes: "Quantum cryptanalysis of ciphers and modes, quantum-secure MACs and PRFs"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Standardized Post-Quantum Algorithms
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "ML-KEM (FIPS 203)"
+    nature: construction
+    confidence: high
+    one_line: "NIST's primary key-encapsulation standard, derived from CRYSTALS-Kyber and based on Module-LWE, used to establish shared secrets."
+    applies_when:
+      - "The ML-KEM or Kyber specification, its parameter sets and its design rationale"
+      - "Security analysis, attacks and proofs that target ML-KEM or Kyber specifically"
+      - "Differences between Kyber as submitted and ML-KEM as standardized"
+    does_not_apply_when:
+      - "The paper is about KEM-based key establishment in general or inside a protocol (Post-quantum key exchange)"
+      - "ML stands for machine learning"
+    user_signals:
+      - "ML-KEM"
+      - "Kyber"
+      - "CRYSTALS-Kyber"
+      - "FIPS 203"
+      - "ML-KEM-768"
+      - "Kyber768"
+    adjacent_to:
+      similar:
+        - "Lattice-based cryptography"
+        - "Post-quantum key exchange"
+      related:
+        - "HQC"
+        - "Hybrid key exchange"
+        - "Software implementation of PQC algorithms"
+        - "Side-channel attacks"
+    disambiguation:
+      "Lattice-based cryptography": "ML-KEM for the standardized Kyber-derived KEM, its parameters and analysis specific to it; Lattice-based cryptography for the family and its design principles in general."
+      "Post-quantum key exchange": "ML-KEM for the algorithm itself, its specification and its security; Post-quantum key exchange for building key establishment and authenticated key exchange from KEMs in general."
+    elements:
+      threat:
+        population: moderate
+        notes: "Lattice attacks on Module-LWE, plus implementation attacks on decapsulation"
+      event:
+        population: heavy
+        notes: "Selected in 2022, published as FIPS 203 in August 2024; KyberSlash timing leaks found in implementations in 2023"
+      operational_artifacts:
+        population: heavy
+        notes: "Implementations in OpenSSL, BoringSSL, AWS-LC, liboqs, mlkem-native and many more"
+      mitigations_controls:
+        population: heavy
+        notes: "Constant-time and masked decapsulation; input validation checks required by the standard"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 203; RFC 9935 for X.509; RFC 10024 for hybrid TLS groups; NIST SP 800-227 on KEM use"
+      research:
+        population: heavy
+        notes: "Side-channel and fault analysis, formal verification, binding properties, deployment studies"
+
+  - name: "ML-DSA (FIPS 204)"
+    nature: construction
+    confidence: high
+    one_line: "NIST's primary digital-signature standard, derived from CRYSTALS-Dilithium and built with the Fiat-Shamir-with-aborts technique over module lattices."
+    applies_when:
+      - "The ML-DSA or Dilithium specification, parameter sets and design rationale"
+      - "Security analysis, attacks and proofs targeting ML-DSA or Dilithium specifically"
+      - "Hedged versus deterministic signing, pre-hash variants and other standard-level details"
+    does_not_apply_when:
+      - "The paper surveys or compares post-quantum signatures generally (Post-quantum digital signatures)"
+      - "The paper is about the Falcon-derived standard (FN-DSA (FALCON))"
+    user_signals:
+      - "ML-DSA"
+      - "Dilithium"
+      - "CRYSTALS-Dilithium"
+      - "FIPS 204"
+      - "ML-DSA-65"
+      - "Fiat-Shamir with aborts"
+    adjacent_to:
+      similar:
+        - "Lattice-based cryptography"
+        - "FN-DSA (FALCON)"
+        - "Post-quantum digital signatures"
+      related:
+        - "Hybrid signatures"
+        - "Public-key infrastructure (PKI)"
+        - "Fault injection attacks"
+    disambiguation:
+      "Lattice-based cryptography": "ML-DSA for the standardized Dilithium-derived signature scheme and work that targets it specifically; Lattice-based cryptography for constructions and assumptions shared across lattice schemes."
+      "FN-DSA (FALCON)": "ML-DSA for the Fiat-Shamir-with-aborts signature derived from Dilithium; FN-DSA for the hash-and-sign NTRU-lattice signature derived from Falcon, with its compact signatures and delicate sampling."
+      "Post-quantum digital signatures": "ML-DSA for work on that one standard; Post-quantum digital signatures for comparisons across families and for choosing among signature schemes."
+    elements:
+      threat:
+        population: moderate
+        notes: "Lattice attacks on Module-LWE and Module-SIS; fault and side-channel attacks on signing"
+      event:
+        population: heavy
+        notes: "Selected in 2022 and published as FIPS 204 in August 2024"
+      operational_artifacts:
+        population: heavy
+        notes: "Implementations across OpenSSL, BoringSSL, liboqs, HSM firmware and embedded libraries"
+      mitigations_controls:
+        population: heavy
+        notes: "Hedged signing by default, masking of the signing path, fault countermeasures"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 204; RFC 9881 for X.509 certificates; RFC 10073 for composite ML-DSA"
+      research:
+        population: heavy
+        notes: "Masking, threshold variants, signature-size reductions and verified implementations"
+
+  - name: "SLH-DSA (FIPS 205)"
+    nature: construction
+    confidence: high
+    one_line: "NIST's stateless hash-based signature standard, derived from SPHINCS+, offering the most conservative assumptions at the price of large, slow signatures."
+    applies_when:
+      - "The SLH-DSA or SPHINCS+ specification, its parameter sets and trade-offs"
+      - "Security analysis and proofs specific to SPHINCS+ and SLH-DSA"
+      - "Optimised or reduced-size variants proposed for the standard"
+    does_not_apply_when:
+      - "The paper covers hash-based signatures in general or stateful schemes (Hash-based cryptography)"
+      - "The paper compares signature schemes across families (Post-quantum digital signatures)"
+    user_signals:
+      - "SLH-DSA"
+      - "SPHINCS+"
+      - "FIPS 205"
+      - "stateless hash-based signature"
+      - "SPHINCS"
+      - "hypertree"
+    adjacent_to:
+      similar:
+        - "Hash-based cryptography"
+      related:
+        - "Post-quantum digital signatures"
+        - "Key and signature sizes"
+        - "Fault injection attacks"
+    disambiguation:
+      "Hash-based cryptography": "SLH-DSA for the standardized stateless scheme derived from SPHINCS+; Hash-based cryptography for one-time signatures, Merkle trees and stateful schemes such as XMSS and LMS."
+    elements:
+      threat:
+        population: light
+        notes: "Security rests only on hash-function properties; fault attacks on signing are the main practical concern"
+      event:
+        population: moderate
+        notes: "Selected in 2022 and published as FIPS 205 in August 2024; an early SHA-256 parameter issue was fixed before standardization"
+      operational_artifacts:
+        population: moderate
+        notes: "Implementations in OpenSSL, liboqs and firmware-signing toolchains"
+      mitigations_controls:
+        population: moderate
+        notes: "Fault detection on signing; parameter choice between small and fast variants"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 205; signatures range from about 7.9 kB to about 49.9 kB depending on parameter set"
+      research:
+        population: moderate
+        notes: "Smaller parameter sets for limited signature counts, faster verification, tighter proofs"
+
+  - name: "FN-DSA (FALCON)"
+    nature: construction
+    confidence: high
+    one_line: "The compact lattice signature derived from Falcon: hash-and-sign over NTRU lattices with fast-Fourier Gaussian sampling, giving small signatures but delicate implementation."
+    applies_when:
+      - "The Falcon or FN-DSA design, parameters and the progress of its standardization"
+      - "Implementation issues specific to Falcon: floating-point arithmetic and Gaussian sampling"
+      - "Security analysis and attacks specific to Falcon"
+    does_not_apply_when:
+      - "The paper is about the Dilithium-derived standard (ML-DSA (FIPS 204))"
+      - "Falcon refers to something other than the signature scheme"
+    user_signals:
+      - "FN-DSA"
+      - "Falcon signature"
+      - "FIPS 206"
+      - "Falcon-512"
+      - "NTRU lattice signature"
+      - "hash-and-sign lattice"
+    adjacent_to:
+      similar:
+        - "ML-DSA (FIPS 204)"
+      related:
+        - "Lattice-based cryptography"
+        - "Improved lattice-based cryptography"
+        - "Post-quantum digital signatures"
+        - "Constant-time implementations"
+    disambiguation:
+      "ML-DSA (FIPS 204)": "FN-DSA for the hash-and-sign NTRU-lattice signature derived from Falcon, with its compact signatures and delicate sampling; ML-DSA for the Fiat-Shamir-with-aborts signature derived from Dilithium."
+    elements:
+      threat:
+        population: moderate
+        notes: "Lattice attacks on NTRU; side channels in floating-point Gaussian sampling"
+      event:
+        population: moderate
+        notes: "Selected in 2022; NIST submitted the draft of FIPS 206 for approval in August 2025 and the standard is still in development"
+      operational_artifacts:
+        population: moderate
+        notes: "Reference and constant-time implementations; deployments in some blockchain systems"
+      mitigations_controls:
+        population: moderate
+        notes: "Constant-time or integer-only samplers; restricting signing to controlled environments"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 206 is in development; IETF drafts for FN-DSA in certificates track it"
+      research:
+        population: heavy
+        notes: "Masking-friendly successors, floating-point-free signing, side-channel analysis"
+
+  - name: "Classic McEliece"
+    nature: construction
+    confidence: high
+    one_line: "The conservative code-based KEM built on binary Goppa codes: tiny ciphertexts and decades of cryptanalysis, at the cost of public keys from hundreds of kilobytes to over a megabyte."
+    applies_when:
+      - "The Classic McEliece submission, its parameter sets and security analysis"
+      - "Deployment studies dealing with its very large public keys"
+      - "Its standardization path outside the NIST selections"
+    does_not_apply_when:
+      - "The paper is about the quasi-cyclic KEM NIST selected (HQC)"
+      - "The paper treats code-based schemes as a family (Code-based cryptography)"
+    user_signals:
+      - "Classic McEliece"
+      - "McEliece KEM"
+      - "binary Goppa KEM"
+      - "mceliece348864"
+      - "megabyte public key"
+      - "Niederreiter KEM"
+    adjacent_to:
+      similar:
+        - "Code-based cryptography"
+        - "HQC"
+      related:
+        - "Error-correcting codes"
+        - "Key and signature sizes"
+        - "NIST PQC standardization process"
+    disambiguation:
+      "Code-based cryptography": "Classic McEliece for the specific binary-Goppa KEM, its very large keys and its standardization outside NIST; Code-based cryptography for the family of decoding-based schemes."
+      "HQC": "Classic McEliece for the Goppa-code KEM with very large public keys and the longest security track record; HQC for the quasi-cyclic KEM with moderate sizes that NIST chose as its ML-KEM backup."
+    elements:
+      threat:
+        population: light
+        notes: "Information-set decoding is the best known attack and has improved only modestly in decades"
+      event:
+        population: moderate
+        notes: "A fourth-round NIST candidate; NIST chose HQC instead in March 2025 while noting McEliece's ISO standardization"
+      operational_artifacts:
+        population: moderate
+        notes: "Reference code, liboqs, and use in some VPN and messaging products"
+      mitigations_controls:
+        population: moderate
+        notes: "Use for long-lived static keys where key size is tolerable"
+      regulatory_standards:
+        population: moderate
+        notes: "Not selected by NIST; pursued through ISO/IEC and recommended by some national agencies such as BSI"
+      research:
+        population: moderate
+        notes: "Key-size handling in protocols, faster key generation, side-channel protection of decoding"
+
+  - name: "HQC"
+    nature: construction
+    confidence: high
+    one_line: "Hamming Quasi-Cyclic, the code-based KEM NIST selected in 2025 as a backup to ML-KEM that relies on a different hardness assumption."
+    applies_when:
+      - "The HQC design, parameters, security proofs and the changes made for standardization"
+      - "Implementation and side-channel work specific to HQC"
+      - "Comparisons between HQC and the alternatives NIST considered, such as BIKE"
+    does_not_apply_when:
+      - "The paper is about the Goppa-code KEM (Classic McEliece)"
+      - "HQC stands for something other than Hamming Quasi-Cyclic"
+    user_signals:
+      - "HQC"
+      - "Hamming Quasi-Cyclic"
+      - "HQC-KEM"
+      - "FIPS 207"
+      - "backup KEM"
+      - "HQC vs BIKE"
+    adjacent_to:
+      similar:
+        - "Code-based cryptography"
+        - "Classic McEliece"
+      related:
+        - "ML-KEM (FIPS 203)"
+        - "Error-correcting codes"
+        - "NIST PQC standardization process"
+    disambiguation:
+      "Code-based cryptography": "HQC for the quasi-cyclic KEM that NIST selected in 2025 and work specific to it; Code-based cryptography for the family of decoding-based schemes as a whole."
+      "Classic McEliece": "HQC for the quasi-cyclic KEM with moderate sizes that NIST chose as its ML-KEM backup; Classic McEliece for the Goppa-code KEM with very large public keys and the longest security track record."
+    elements:
+      threat:
+        population: moderate
+        notes: "Decoding attacks on quasi-cyclic codes; timing side channels in decoding and sampling"
+      event:
+        population: heavy
+        notes: "Selected on 11 March 2025 (NIST IR 8545); a draft standard is expected to be followed by a final one around 2027"
+      operational_artifacts:
+        population: moderate
+        notes: "Reference and optimised implementations; liboqs integration"
+      mitigations_controls:
+        population: moderate
+        notes: "Constant-time decoding; a Fujisaki-Okamoto variant aligned with FIPS 203"
+      regulatory_standards:
+        population: moderate
+        notes: "To be standardized by NIST as HQC-KEM, with FIPS 207 the expected designation"
+      research:
+        population: moderate
+        notes: "Side-channel attacks and defences, faster arithmetic, binding properties"
+
+  - name: "NIST PQC standardization process"
+    nature: governance
+    confidence: high
+    one_line: "The multi-round public competition through which NIST selected and standardized post-quantum algorithms, including its criteria, status reports and follow-on calls."
+    applies_when:
+      - "Accounts and analyses of the process itself: rounds, criteria, selections and rationale"
+      - "NIST status reports and the additional digital-signature call"
+      - "Lessons learned and critiques of the standardization process"
+    does_not_apply_when:
+      - "The paper is about what regulators require organisations to do with the standards (Regulatory compliance and standards)"
+      - "The paper analyses one algorithm rather than the process"
+    user_signals:
+      - "NIST PQC competition"
+      - "NIST round 3"
+      - "fourth round"
+      - "additional signatures"
+      - "why did NIST choose Kyber"
+      - "NIST status report"
+    adjacent_to:
+      similar:
+        - "Regulatory compliance and standards"
+      related:
+        - "ML-KEM (FIPS 203)"
+        - "ML-DSA (FIPS 204)"
+        - "HQC"
+        - "Post-quantum digital signatures"
+        - "Multivariate cryptography"
+    disambiguation:
+      "Regulatory compliance and standards": "NIST PQC standardization process for how algorithms were evaluated and selected; Regulatory compliance and standards for what organisations are then required to deploy and by which dates."
+    elements:
+      threat:
+        population: light
+        notes: "The process exists because of the quantum threat; candidates broken mid-process showed its value"
+      event:
+        population: heavy
+        notes: "Call in 2016; first selections July 2022; FIPS 203, 204 and 205 in August 2024; HQC selected March 2025"
+      operational_artifacts:
+        population: moderate
+        notes: "Submission packages, the pqc-forum mailing list and conference proceedings"
+      mitigations_controls:
+        population: light
+        notes: "Open, multi-year public scrutiny as the assurance mechanism"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST IR 8413 (third round) and NIST IR 8545 (fourth round) document the decisions"
+      research:
+        population: moderate
+        notes: "Evaluation methodology, the additional-signatures candidates, post-mortems on broken schemes"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Cryptanalysis and Security Analysis
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Quantum cryptanalysis"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "Attacks that use a quantum computer against post-quantum candidates themselves: quantum speedups for sieving, decoding, algebraic and isogeny attacks."
+    applies_when:
+      - "Quantum versions of lattice sieving, information-set decoding or algebraic solving, and their concrete cost"
+      - "Quantum attacks on isogeny or other post-quantum assumptions"
+      - "Cost models for quantum attacks on post-quantum schemes, including memory and depth constraints"
+    does_not_apply_when:
+      - "The quantum attack targets RSA or ECC (Shor's algorithm and its impact on RSA and ECC)"
+      - "The attack uses only classical computation (Classical cryptanalysis)"
+    user_signals:
+      - "quantum attack on lattice schemes"
+      - "quantum sieving"
+      - "quantum information set decoding"
+      - "quantum speedup for cryptanalysis"
+      - "quantum attack on CSIDH"
+      - "quantum security of Kyber"
+    adjacent_to:
+      similar:
+        - "Quantum algorithms relevant to cryptography"
+        - "Classical cryptanalysis"
+      related:
+        - "Lattice reduction algorithms (LLL and BKZ)"
+        - "Quantum security levels and security estimations"
+        - "Isogeny-based cryptography"
+    disambiguation:
+      "Quantum algorithms relevant to cryptography": "Quantum cryptanalysis for costed quantum attacks on post-quantum schemes themselves; Quantum algorithms relevant to cryptography for the algorithmic toolbox and its classic targets."
+      "Classical cryptanalysis": "Quantum cryptanalysis for attacks on post-quantum schemes that need a quantum computer; Classical cryptanalysis for mathematical attacks on them that run on ordinary hardware."
+    elements:
+      threat:
+        population: moderate
+        notes: "Known quantum speedups against lattice and code problems are modest and are already priced into parameters"
+      event:
+        population: moderate
+        notes: "A 2024 preprint claiming a quantum algorithm for lattice problems was withdrawn after a flaw was found, a reminder of how closely the area is watched"
+      operational_artifacts:
+        population: light
+        notes: "Cost estimators that include quantum sieving exponents"
+      mitigations_controls:
+        population: moderate
+        notes: "Parameters chosen with quantum cost models; diversity of assumptions"
+      regulatory_standards:
+        population: moderate
+        notes: "NIST security categories express required resistance to quantum as well as classical attack"
+      research:
+        population: heavy
+        notes: "Quantum sieving with realistic memory models, quantum walks for decoding, dihedral hidden-subgroup attacks"
+
+  - name: "Classical cryptanalysis"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "Attacks on post-quantum schemes that need no quantum computer: algebraic, combinatorial and structural breaks, including the ones that eliminated candidates."
+    applies_when:
+      - "Key-recovery, forgery or distinguishing attacks on post-quantum schemes using classical computation"
+      - "Algebraic attacks on multivariate schemes, torsion-point attacks on isogenies, structural attacks on code-based schemes"
+      - "Post-mortems of broken candidates and what they imply for surviving ones"
+    does_not_apply_when:
+      - "The contribution is a lattice-reduction algorithm or its analysis (Lattice reduction algorithms (LLL and BKZ))"
+      - "The attack exploits physical leakage rather than mathematics (Side-channel attacks)"
+    user_signals:
+      - "attack on SIDH"
+      - "Rainbow broken"
+      - "key recovery attack"
+      - "MinRank attack"
+      - "cryptanalysis of NIST candidate"
+      - "broken post-quantum scheme"
+    adjacent_to:
+      similar:
+        - "Quantum cryptanalysis"
+        - "Lattice reduction algorithms (LLL and BKZ)"
+      related:
+        - "Multivariate cryptography"
+        - "Isogeny-based cryptography"
+        - "Code-based cryptography"
+        - "NIST PQC standardization process"
+    disambiguation:
+      "Quantum cryptanalysis": "Classical cryptanalysis for mathematical attacks on them that run on ordinary hardware; Quantum cryptanalysis for attacks on post-quantum schemes that need a quantum computer."
+      "Lattice reduction algorithms (LLL and BKZ)": "Classical cryptanalysis for algebraic, combinatorial and structural attacks across all families; Lattice reduction algorithms for LLL, BKZ, sieving and the attacks on lattice schemes built from them."
+    elements:
+      threat:
+        population: heavy
+        notes: "The realistic near-term risk: several candidates were broken on laptops, not quantum computers"
+      event:
+        population: heavy
+        notes: "2022 saw Rainbow broken in a weekend on a laptop and SIKE broken in about an hour"
+      operational_artifacts:
+        population: moderate
+        notes: "Published attack scripts, usually in SageMath or Magma"
+      mitigations_controls:
+        population: moderate
+        notes: "Prefer long-studied assumptions; hybrid deployment hedges against a classical break"
+      regulatory_standards:
+        population: moderate
+        notes: "Breaks directly shaped NIST's selections and its request for more signature diversity"
+      research:
+        population: heavy
+        notes: "Algebraic attack complexity, attacks on new signature candidates, hint-based attacks"
+
+  - name: "Lattice reduction algorithms (LLL and BKZ)"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "The algorithms that find short lattice vectors - LLL, BKZ, enumeration and sieving - and therefore determine how large lattice parameters must be."
+    applies_when:
+      - "Improvements to or analyses of LLL, BKZ, enumeration and sieving"
+      - "Primal, dual and hybrid attack strategies against LWE and NTRU built on reduction"
+      - "Records and experiments from lattice challenges"
+    does_not_apply_when:
+      - "The paper turns attack costs into security-level claims for schemes (Quantum security levels and security estimations)"
+      - "The attack on the scheme is not lattice reduction (Classical cryptanalysis)"
+    user_signals:
+      - "BKZ"
+      - "LLL"
+      - "lattice sieving"
+      - "lattice enumeration"
+      - "primal attack"
+      - "dual attack"
+      - "G6K"
+    adjacent_to:
+      similar:
+        - "Lattice theory and geometry of numbers"
+        - "Classical cryptanalysis"
+        - "Quantum security levels and security estimations"
+      related:
+        - "Lattice-based cryptography"
+        - "Quantum cryptanalysis"
+    disambiguation:
+      "Lattice theory and geometry of numbers": "Lattice reduction algorithms for the procedures that actually find short vectors and their running time; Lattice theory and geometry of numbers for structural and geometric results."
+      "Classical cryptanalysis": "Lattice reduction algorithms for LLL, BKZ, sieving and the attacks on lattice schemes built from them; Classical cryptanalysis for algebraic, combinatorial and structural attacks across all families."
+      "Quantum security levels and security estimations": "Lattice reduction algorithms for the attack algorithms and their analysis; Quantum security levels and security estimations for converting attack costs into bit-security claims and NIST categories."
+    elements:
+      threat:
+        population: heavy
+        notes: "The best known attacks on all standardized lattice schemes are reduction-based"
+      event:
+        population: moderate
+        notes: "LLL (1982), BKZ (1994), BKZ 2.0 (2011), the G6K sieving framework (2019); a 2022 dual-attack report triggered a long debate about its validity"
+      operational_artifacts:
+        population: heavy
+        notes: "fplll, G6K and GPU sieving code; the Darmstadt lattice challenges"
+      mitigations_controls:
+        population: moderate
+        notes: "Parameters set with margin over the best known reduction cost"
+      regulatory_standards:
+        population: moderate
+        notes: "Core-SVP style estimates underpin the parameter sets in FIPS 203 and FIPS 204"
+      research:
+        population: heavy
+        notes: "Sieving in practice, dual-attack heuristics, reduction for structured lattices"
+
+  - name: "Side-channel attacks"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "Recovering secrets from the physical behaviour of post-quantum implementations - power, electromagnetic emanation, timing, cache - and the masking and hiding countermeasures."
+    applies_when:
+      - "Side-channel attacks on implementations of post-quantum schemes across leakage types"
+      - "Masking, shuffling and other countermeasures for post-quantum implementations and their cost"
+      - "Leakage assessment methodology and surveys for post-quantum cryptography"
+    does_not_apply_when:
+      - "The work concentrates on timing or power measurement specifically (Timing and power analysis)"
+      - "The attacker actively induces errors (Fault injection attacks)"
+    user_signals:
+      - "side-channel attack on Kyber"
+      - "masking Dilithium"
+      - "electromagnetic analysis"
+      - "leakage"
+      - "protected implementation"
+      - "higher-order masking"
+    adjacent_to:
+      similar:
+        - "Timing and power analysis"
+        - "Fault injection attacks"
+      related:
+        - "Constant-time implementations"
+        - "IoT and embedded-device cryptography"
+        - "ML-KEM (FIPS 203)"
+        - "Hardware acceleration and FPGA implementations"
+    disambiguation:
+      "Timing and power analysis": "Side-channel attacks for leakage-based attacks and countermeasures across all channels; Timing and power analysis for work focused on those two channels and their measurement."
+      "Fault injection attacks": "Side-channel attacks when the attacker passively observes leakage from a device; Fault injection attacks when the attacker actively disturbs the computation and exploits faulty outputs."
+    elements:
+      threat:
+        population: heavy
+        notes: "Unprotected lattice implementations leak keys from few traces; decapsulation oracles amplify small leaks"
+      event:
+        population: moderate
+        notes: "Single-trace and chosen-ciphertext side-channel attacks on Kyber and Dilithium implementations were published repeatedly from 2019 onward"
+      operational_artifacts:
+        population: moderate
+        notes: "Masked implementations, leakage-evaluation platforms such as ChipWhisperer"
+      mitigations_controls:
+        population: heavy
+        notes: "Masking, shuffling, constant-time code and protected hardware; all carry real overhead"
+      regulatory_standards:
+        population: light
+        notes: "Evaluation follows general schemes such as FIPS 140-3 and Common Criteria rather than PQC-specific ones"
+      research:
+        population: heavy
+        notes: "Efficient high-order masking, masking-friendly scheme design, machine-learning-assisted attacks"
+
+  - name: "Timing and power analysis"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "The two most common leakage channels examined closely: secret-dependent execution time, and simple, differential or correlation power analysis of post-quantum code."
+    applies_when:
+      - "Timing attacks on post-quantum implementations, including remote and compiler-induced leaks"
+      - "Simple, differential, correlation and template power analysis of specific operations such as the NTT or sampling"
+      - "Measurement setups and trace-count results for these two channels"
+    does_not_apply_when:
+      - "The paper is about writing or verifying leak-free code rather than attacking (Constant-time implementations)"
+      - "The paper covers side channels broadly or countermeasures in general (Side-channel attacks)"
+    user_signals:
+      - "timing attack"
+      - "KyberSlash"
+      - "power analysis"
+      - "correlation power analysis"
+      - "simple power analysis"
+      - "secret-dependent timing"
+    adjacent_to:
+      similar:
+        - "Side-channel attacks"
+        - "Constant-time implementations"
+      related:
+        - "Fault injection attacks"
+        - "Number theory and modular arithmetic"
+    disambiguation:
+      "Side-channel attacks": "Timing and power analysis for work focused on those two channels and their measurement; Side-channel attacks for leakage-based attacks and countermeasures across all channels."
+      "Constant-time implementations": "Timing and power analysis for mounting and measuring the attacks; Constant-time implementations for writing and verifying code that has no secret-dependent timing to exploit."
+    elements:
+      threat:
+        population: heavy
+        notes: "Timing leaks can be exploited remotely; power analysis needs physical access but few traces"
+      event:
+        population: heavy
+        notes: "KyberSlash (2023) and Clangover (2024) exposed timing leaks in widely used Kyber code, the latter introduced by the compiler"
+      operational_artifacts:
+        population: moderate
+        notes: "Leak-detection tools (dudect, valgrind-based checks) and public trace sets"
+      mitigations_controls:
+        population: heavy
+        notes: "Constant-time coding, compiler-output inspection, masking against power analysis"
+      regulatory_standards:
+        population: light
+        notes: "ISO/IEC 17825 covers timing and power leakage testing generically"
+      research:
+        population: heavy
+        notes: "Compiler-induced leakage, attacks on the NTT and samplers, trace-efficient key recovery"
+
+  - name: "Fault injection attacks"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "Active physical attacks that corrupt a computation - by glitching, lasers or Rowhammer - so that faulty outputs of post-quantum schemes reveal the key."
+    applies_when:
+      - "Fault attacks on signing, decapsulation or key generation of post-quantum schemes"
+      - "Software-induced faults such as Rowhammer applied to post-quantum implementations"
+      - "Fault countermeasures and their evaluation"
+    does_not_apply_when:
+      - "The attacker only observes leakage and injects nothing (Side-channel attacks)"
+      - "Faults are studied for reliability rather than as attacks"
+    user_signals:
+      - "fault attack"
+      - "fault injection"
+      - "differential fault analysis"
+      - "Rowhammer"
+      - "glitching"
+      - "loop-abort fault"
+    adjacent_to:
+      similar:
+        - "Side-channel attacks"
+      related:
+        - "Timing and power analysis"
+        - "ML-DSA (FIPS 204)"
+        - "SLH-DSA (FIPS 205)"
+        - "IoT and embedded-device cryptography"
+    disambiguation:
+      "Side-channel attacks": "Fault injection attacks when the attacker actively disturbs the computation and exploits faulty outputs; Side-channel attacks when the attacker passively observes leakage from a device."
+    elements:
+      threat:
+        population: moderate
+        notes: "Deterministic signing is especially exposed; a single faulty signature can suffice"
+      event:
+        population: moderate
+        notes: "Differential fault attacks on deterministic Dilithium (2018) motivated hedged signing; Rowhammer key recovery was shown against several schemes"
+      operational_artifacts:
+        population: light
+        notes: "Fault-injection rigs and simulation frameworks"
+      mitigations_controls:
+        population: heavy
+        notes: "Hedged or randomised signing, verify-after-sign, redundancy and infective computation"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 204 makes hedged signing the default partly for this reason"
+      research:
+        population: heavy
+        notes: "Fault models for the NTT and samplers, combined fault and side-channel attacks"
+
+  - name: "Security proofs and reductions"
+    nature: cryptanalytic
+    confidence: high
+    one_line: "Proving that breaking a scheme implies solving its underlying hard problem, including the transforms and oracle models that post-quantum proofs depend on."
+    applies_when:
+      - "Proofs for the Fujisaki-Okamoto and Fiat-Shamir transforms, especially in the quantum random oracle model"
+      - "IND-CCA, EUF-CMA and stronger notions such as binding, proven for post-quantum schemes"
+      - "Tightness of reductions and its effect on parameter choice"
+    does_not_apply_when:
+      - "The result is about the hardness of the underlying problem itself (Computational complexity theory)"
+      - "The proof is machine-checked against real code (Formal verification of PQC implementations)"
+    user_signals:
+      - "Fujisaki-Okamoto transform"
+      - "QROM proof"
+      - "IND-CCA security"
+      - "tight reduction"
+      - "Fiat-Shamir with aborts proof"
+      - "provable security"
+    adjacent_to:
+      similar:
+        - "Computational complexity theory"
+        - "Formal verification of PQC implementations"
+      related:
+        - "Hash functions and algebraic structures"
+        - "Probability theory and statistics"
+        - "Key derivation and combination mechanisms"
+    disambiguation:
+      "Computational complexity theory": "Security proofs and reductions for showing that breaking a particular scheme or transform would solve one of them; Computational complexity theory for how hard the underlying problems are."
+      "Formal verification of PQC implementations": "Security proofs and reductions for pen-and-paper arguments about schemes and transforms; Formal verification of PQC implementations for machine-checked proofs about actual code and executable specifications."
+    elements:
+      threat:
+        population: moderate
+        notes: "Gaps and errors in proofs can hide real weaknesses; non-tight reductions leave parameters unjustified"
+      event:
+        population: moderate
+        notes: "Flaws in the original Fiat-Shamir-with-aborts proof were repaired in 2023; binding properties of KEMs became a design criterion"
+      operational_artifacts:
+        population: light
+        notes: "Proof assistants and frameworks such as EasyCrypt for checking arguments"
+      mitigations_controls:
+        population: moderate
+        notes: "Use transforms with QROM proofs; hash the public key and ciphertext into derived keys"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 203 adopts an implicit-rejection Fujisaki-Okamoto variant; NIST SP 800-227 discusses KEM security properties"
+      research:
+        population: heavy
+        notes: "Tighter QROM reductions, multi-user security, binding and misuse-resistance notions"
+
+  - name: "Quantum security levels and security estimations"
+    nature: cryptanalytic
+    confidence: medium
+    one_line: "Turning attack algorithms into numbers: NIST's five security categories, bit-security claims, and the cost models and estimators used to justify parameter sets."
+    applies_when:
+      - "Concrete security estimates for specific parameter sets against classical and quantum attacks"
+      - "Cost models (core-SVP, gate counts, memory costs) and disagreements about them"
+      - "Tools that automate estimation, and proposals for defining security levels"
+    does_not_apply_when:
+      - "The contribution is the attack algorithm rather than the estimate (Lattice reduction algorithms (LLL and BKZ))"
+      - "The paper assesses organisational exposure rather than cryptographic strength (Quantum risk assessment)"
+    user_signals:
+      - "NIST security level"
+      - "security category"
+      - "bit security"
+      - "core-SVP"
+      - "lattice estimator"
+      - "how secure is Kyber-512"
+    adjacent_to:
+      similar:
+        - "Lattice reduction algorithms (LLL and BKZ)"
+      related:
+        - "Quantum cryptanalysis"
+        - "Key and signature sizes"
+        - "Grover's algorithm and its impact on symmetric cryptography"
+        - "Quantum gates and quantum circuits"
+    disambiguation:
+      "Lattice reduction algorithms (LLL and BKZ)": "Quantum security levels and security estimations for converting attack costs into bit-security claims and NIST categories; Lattice reduction algorithms for the attack algorithms and their analysis."
+    elements:
+      threat:
+        population: moderate
+        notes: "Over-optimistic estimates would leave deployed parameters below their claimed level"
+      event:
+        population: moderate
+        notes: "A public dispute over whether Kyber-512 meets category 1 ran through 2023"
+      operational_artifacts:
+        population: moderate
+        notes: "The open-source lattice estimator and scheme-specific scripts"
+      mitigations_controls:
+        population: moderate
+        notes: "Choose category 3 or 5 parameter sets where margin matters; CNSA 2.0 requires category 5"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST's call defined categories 1 to 5 relative to AES key search and SHA collision search"
+      research:
+        population: heavy
+        notes: "Realistic memory and gate cost models, estimator accuracy, security-level definitions"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Cryptographic Protocols and Applications
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Post-quantum key exchange"
+    nature: protocol
+    confidence: high
+    one_line: "Establishing shared keys with quantum-resistant mechanisms: KEM-based key exchange and authenticated key exchange, independent of any one protocol."
+    applies_when:
+      - "Generic key-exchange and authenticated-key-exchange constructions from post-quantum KEMs"
+      - "Comparisons of KEMs for key establishment and the consequences of having no drop-in Diffie-Hellman replacement"
+      - "Early deployments and experiments with post-quantum key agreement"
+    does_not_apply_when:
+      - "The paper is about combining post-quantum and classical key exchange (Hybrid key exchange)"
+      - "The paper is about one protocol's handshake (TLS 1.3 and post-quantum TLS) or one algorithm (ML-KEM (FIPS 203))"
+    user_signals:
+      - "post-quantum key exchange"
+      - "KEM vs Diffie-Hellman"
+      - "post-quantum authenticated key exchange"
+      - "key encapsulation mechanism"
+      - "non-interactive key exchange"
+      - "PQ key agreement"
+    adjacent_to:
+      similar:
+        - "ML-KEM (FIPS 203)"
+        - "Hybrid key exchange"
+        - "TLS 1.3 and post-quantum TLS"
+      related:
+        - "Secure messaging"
+        - "VPN and IPsec"
+        - "Harvest-now-decrypt-later threats"
+    disambiguation:
+      "ML-KEM (FIPS 203)": "Post-quantum key exchange for building key establishment and authenticated key exchange from KEMs in general; ML-KEM for the algorithm itself, its specification and its security."
+      "Hybrid key exchange": "Post-quantum key exchange for key establishment from post-quantum KEMs alone; Hybrid key exchange when a classical exchange such as X25519 is combined with the post-quantum one."
+      "TLS 1.3 and post-quantum TLS": "Post-quantum key exchange for protocol-independent constructions and KEM comparisons; TLS 1.3 and post-quantum TLS for the TLS handshake specifically, its deployment and measurement."
+    elements:
+      threat:
+        population: heavy
+        notes: "Key exchange is the part of a protocol exposed to harvest-now-decrypt-later, so it is migrated first"
+      event:
+        population: moderate
+        notes: "NewHope trials in Chrome (2016) and the CECPQ experiments paved the way for today's default deployments"
+      operational_artifacts:
+        population: heavy
+        notes: "KEM APIs in all major libraries; protocol integrations via liboqs"
+      mitigations_controls:
+        population: heavy
+        notes: "Deploy a post-quantum KEM, usually in hybrid with X25519 or ECDH, as early as possible"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 203 and NIST SP 800-227; protocol RFCs such as RFC 10024 build on them"
+      research:
+        population: heavy
+        notes: "KEM-based AKE, post-quantum NIKE, deniability and anonymity properties"
+
+  - name: "Post-quantum digital signatures"
+    nature: protocol
+    confidence: high
+    one_line: "The landscape of quantum-resistant signatures across all families, compared by size, speed and assumptions, and how applications choose among them."
+    applies_when:
+      - "Cross-family surveys and comparisons of post-quantum signature schemes"
+      - "Candidates in NIST's additional-signatures process and other new designs considered together"
+      - "Selecting signature schemes for particular applications and constraints"
+    does_not_apply_when:
+      - "The paper is about a single standardized scheme (ML-DSA (FIPS 204), SLH-DSA (FIPS 205) or FN-DSA (FALCON))"
+      - "The paper is about pairing post-quantum with classical signatures (Hybrid signatures)"
+    user_signals:
+      - "post-quantum signatures"
+      - "which PQ signature should I use"
+      - "signature scheme comparison"
+      - "additional signature candidates"
+      - "MPC-in-the-head signature"
+      - "small post-quantum signature"
+    adjacent_to:
+      similar:
+        - "ML-DSA (FIPS 204)"
+        - "Hybrid signatures"
+      related:
+        - "SLH-DSA (FIPS 205)"
+        - "FN-DSA (FALCON)"
+        - "Multivariate cryptography"
+        - "Isogeny-based cryptography"
+        - "Key and signature sizes"
+        - "NIST PQC standardization process"
+    disambiguation:
+      "ML-DSA (FIPS 204)": "Post-quantum digital signatures for comparisons across families and for choosing among signature schemes; ML-DSA for work on that one standard."
+      "Hybrid signatures": "Post-quantum digital signatures for the landscape of quantum-resistant schemes by themselves; Hybrid signatures when a classical signature is paired with a post-quantum one."
+    elements:
+      threat:
+        population: moderate
+        notes: "Signature forgery needs a quantum computer at the time of attack, but long-lived roots and firmware keys make early migration necessary"
+      event:
+        population: moderate
+        notes: "NIST opened a call for additional signature schemes in 2022 to diversify beyond lattices"
+      operational_artifacts:
+        population: heavy
+        notes: "Implementations of standardized and candidate schemes in liboqs and PQClean"
+      mitigations_controls:
+        population: moderate
+        notes: "Match scheme to use: ML-DSA for general use, hash-based for firmware and roots"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 204 and FIPS 205 are final; FIPS 206 and the additional-signatures process are in progress"
+      research:
+        population: heavy
+        notes: "MPC-in-the-head and VOLE-in-the-head schemes, compact multivariate and isogeny signatures"
+
+  - name: "Public-key infrastructure (PKI)"
+    nature: protocol
+    confidence: high
+    one_line: "Moving certificates, certificate authorities and the trust chains built on them to quantum-resistant signatures and keys."
+    applies_when:
+      - "Post-quantum and hybrid X.509 certificates, chains, revocation and transparency"
+      - "Effects of large keys and signatures on certificate-based protocols, and redesigns such as Merkle Tree Certificates"
+      - "CA and trust-store migration planning"
+    does_not_apply_when:
+      - "The focus is operating keys and certificates inside one organisation (Key management and certificate lifecycle)"
+      - "The PKI work has no post-quantum element"
+    user_signals:
+      - "post-quantum certificates"
+      - "PQ X.509"
+      - "quantum-safe PKI"
+      - "composite certificates"
+      - "Merkle Tree Certificates"
+      - "post-quantum root CA"
+    adjacent_to:
+      similar:
+        - "Key management and certificate lifecycle"
+      related:
+        - "Hybrid signatures"
+        - "TLS 1.3 and post-quantum TLS"
+        - "ML-DSA (FIPS 204)"
+        - "Key and signature sizes"
+        - "Quantum-safe identity and authentication systems"
+    disambiguation:
+      "Key management and certificate lifecycle": "Public-key infrastructure for certificate formats, chains and trust architecture; Key management and certificate lifecycle for operating keys and certificates day to day in HSMs and management systems."
+    elements:
+      threat:
+        population: moderate
+        notes: "A quantum attacker could forge certificates; root keys live long enough that they must change well before that"
+      event:
+        population: moderate
+        notes: "RFC 9881 (ML-DSA) and RFC 9935 (ML-KEM) defined post-quantum algorithm identifiers for X.509"
+      operational_artifacts:
+        population: moderate
+        notes: "Test PKIs, interoperability repositories from IETF hackathons, CA software with PQC support"
+      mitigations_controls:
+        population: moderate
+        notes: "Composite or parallel hybrid chains during transition; shorter chains to limit size"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 9881, RFC 9935 and RFC 10073 (composite ML-DSA); further LAMPS documents in progress"
+      research:
+        population: heavy
+        notes: "Certificate-size reduction, Merkle Tree Certificates, KEM-based authentication"
+
+  - name: "TLS 1.3 and post-quantum TLS"
+    nature: protocol
+    confidence: high
+    one_line: "Bringing post-quantum key exchange and authentication into TLS 1.3: handshake design, deployment measurements and proposed alternatives such as KEMTLS."
+    applies_when:
+      - "Post-quantum or hybrid key exchange and authentication in the TLS handshake"
+      - "Measurements of deployment, performance and breakage of post-quantum TLS on the Internet"
+      - "Alternative handshake designs such as KEMTLS"
+    does_not_apply_when:
+      - "The paper studies hybrid key-exchange constructions independent of TLS (Hybrid key exchange)"
+      - "The TLS study has no post-quantum element"
+    user_signals:
+      - "post-quantum TLS"
+      - "X25519MLKEM768"
+      - "KEMTLS"
+      - "PQ handshake"
+      - "TLS 1.3 Kyber"
+      - "post-quantum HTTPS"
+    adjacent_to:
+      similar:
+        - "Post-quantum key exchange"
+      related:
+        - "Hybrid key exchange"
+        - "Public-key infrastructure (PKI)"
+        - "Latency and throughput benchmarks"
+        - "Classical-PQC interoperability"
+        - "VPN and IPsec"
+    disambiguation:
+      "Post-quantum key exchange": "TLS 1.3 and post-quantum TLS for the TLS handshake specifically, its deployment and measurement; Post-quantum key exchange for protocol-independent constructions and KEM comparisons."
+    elements:
+      threat:
+        population: heavy
+        notes: "TLS traffic is the main harvest-now-decrypt-later target; authentication is a later but larger migration"
+      event:
+        population: heavy
+        notes: "Browsers and CDNs enabled hybrid post-quantum key exchange by default from 2023-2024; RFC 10024 standardized the groups in 2026"
+      operational_artifacts:
+        population: heavy
+        notes: "Support in OpenSSL, BoringSSL, rustls and other stacks; public deployment dashboards"
+      mitigations_controls:
+        population: heavy
+        notes: "Enable hybrid groups now; plan separately for post-quantum certificates"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 10024 (X25519MLKEM768 and NIST-curve hybrids) and RFC 9954 (hybrid design for TLS 1.3)"
+      research:
+        population: heavy
+        notes: "Handshake size and latency, KEM-based authentication, middlebox ossification"
+
+  - name: "Secure messaging"
+    nature: protocol
+    confidence: high
+    one_line: "Quantum-resistant end-to-end encryption for messaging: post-quantum initial key agreement, ratcheting and group messaging."
+    applies_when:
+      - "Post-quantum upgrades of messaging protocols: PQXDH, PQ3, post-quantum ratchets"
+      - "Formal and computational analyses of those protocols"
+      - "Post-quantum group messaging, including work on Messaging Layer Security"
+    does_not_apply_when:
+      - "The messaging-security work has no post-quantum component"
+      - "The paper is about transport security between client and server (TLS 1.3 and post-quantum TLS)"
+    user_signals:
+      - "PQXDH"
+      - "post-quantum Signal"
+      - "iMessage PQ3"
+      - "post-quantum ratchet"
+      - "post-quantum MLS"
+      - "quantum-safe end-to-end encryption"
+    adjacent_to:
+      similar: []
+      related:
+        - "Post-quantum key exchange"
+        - "Harvest-now-decrypt-later threats"
+        - "Hybrid key exchange"
+        - "Formal verification of PQC implementations"
+    disambiguation: {}
+    elements:
+      threat:
+        population: heavy
+        notes: "Stored ciphertexts of private conversations are a prime harvest-now-decrypt-later target"
+      event:
+        population: heavy
+        notes: "Signal deployed PQXDH in 2023 and announced its post-quantum ratchet (SPQR) in October 2025; Apple deployed PQ3 in iMessage in 2024"
+      operational_artifacts:
+        population: moderate
+        notes: "Open protocol specifications and libraries such as libsignal"
+      mitigations_controls:
+        population: heavy
+        notes: "Hybrid initial key agreement plus ongoing post-quantum rekeying"
+      regulatory_standards:
+        population: moderate
+        notes: "RFC 9420 defines MLS; post-quantum ciphersuites for it are under development"
+      research:
+        population: heavy
+        notes: "Bandwidth-efficient post-quantum ratchets, deniability, formal analysis of deployed designs"
+
+  - name: "VPN and IPsec"
+    nature: protocol
+    confidence: high
+    one_line: "Quantum-resistant network tunnels: post-quantum and hybrid key exchange in IKEv2 and IPsec, WireGuard and other VPN protocols."
+    applies_when:
+      - "Post-quantum key exchange in IKEv2, including multiple key exchanges and pre-shared-key mixing"
+      - "Post-quantum designs for WireGuard and similar VPN protocols"
+      - "Performance and fragmentation issues of large key shares in tunnel setup"
+    does_not_apply_when:
+      - "The VPN or IPsec work has no post-quantum component"
+      - "The paper is about remote login or user authentication (SSH and secure authentication)"
+    user_signals:
+      - "post-quantum VPN"
+      - "post-quantum IPsec"
+      - "IKEv2 post-quantum"
+      - "post-quantum WireGuard"
+      - "quantum-safe tunnel"
+      - "Rosenpass"
+    adjacent_to:
+      similar:
+        - "SSH and secure authentication"
+      related:
+        - "Post-quantum key exchange"
+        - "Hybrid key exchange"
+        - "TLS 1.3 and post-quantum TLS"
+        - "Classic McEliece"
+    disambiguation:
+      "SSH and secure authentication": "VPN and IPsec for network tunnels and IKEv2 or WireGuard key exchange; SSH and secure authentication for remote login and user or device authentication protocols."
+    elements:
+      threat:
+        population: heavy
+        notes: "Site-to-site tunnels carry long-lived sensitive traffic that can be recorded today"
+      event:
+        population: moderate
+        notes: "RFC 8784 (2020) and RFC 9370 (2023) gave IKEv2 a post-quantum path; commercial VPNs began shipping post-quantum tunnels soon after"
+      operational_artifacts:
+        population: moderate
+        notes: "strongSwan and other IKE stacks with PQC; Rosenpass for WireGuard"
+      mitigations_controls:
+        population: heavy
+        notes: "Pre-shared-key mixing as a stopgap; hybrid key exchange as the durable fix"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 8784, RFC 9242 and RFC 9370 for IKEv2; ML-KEM for IKEv2 is specified in follow-on documents"
+      research:
+        population: moderate
+        notes: "Post-quantum WireGuard handshakes, fragmentation behaviour, formal analysis"
+
+  - name: "SSH and secure authentication"
+    nature: protocol
+    confidence: medium
+    one_line: "Post-quantum key exchange and authentication in SSH and in deployed login and authentication protocols such as FIDO2 and password-authenticated key exchange."
+    applies_when:
+      - "Post-quantum key exchange and host or user authentication in SSH"
+      - "Post-quantum versions of authentication protocols: FIDO2 and WebAuthn, PAKE, Kerberos-style systems"
+      - "Deployment experience with post-quantum authentication in existing protocols"
+    does_not_apply_when:
+      - "The paper designs new identity or credential systems (Quantum-safe identity and authentication systems)"
+      - "The paper is about network tunnels (VPN and IPsec)"
+    user_signals:
+      - "post-quantum SSH"
+      - "sntrup761"
+      - "mlkem768x25519"
+      - "post-quantum FIDO2"
+      - "post-quantum PAKE"
+      - "quantum-safe login"
+    adjacent_to:
+      similar:
+        - "VPN and IPsec"
+        - "Quantum-safe identity and authentication systems"
+      related:
+        - "Post-quantum key exchange"
+        - "Post-quantum digital signatures"
+        - "Hybrid key exchange"
+    disambiguation:
+      "VPN and IPsec": "SSH and secure authentication for remote login and user or device authentication protocols; VPN and IPsec for network tunnels and IKEv2 or WireGuard key exchange."
+      "Quantum-safe identity and authentication systems": "SSH and secure authentication for post-quantum upgrades to deployed login protocols; Quantum-safe identity and authentication systems for research on new credential and identity designs."
+    elements:
+      threat:
+        population: moderate
+        notes: "Recorded SSH sessions are exposed to later decryption; authentication keys are a future forgery target"
+      event:
+        population: heavy
+        notes: "OpenSSH made a hybrid Streamlined NTRU Prime key exchange the default in 2022 and moved to an ML-KEM hybrid default in 2025"
+      operational_artifacts:
+        population: heavy
+        notes: "OpenSSH, and experimental post-quantum FIDO2 security keys"
+      mitigations_controls:
+        population: heavy
+        notes: "Keep the hybrid key exchange defaults; plan post-quantum host and user keys"
+      regulatory_standards:
+        population: moderate
+        notes: "IETF documents specify the SSH hybrid key-exchange methods; FIDO and PAKE work is at an earlier stage"
+      research:
+        population: moderate
+        notes: "Post-quantum PAKE, KEM-based authentication, hybrid security-key signatures"
+
+  - name: "Blockchain and distributed ledger security"
+    nature: protocol
+    confidence: medium
+    one_line: "The quantum exposure of existing blockchains - elliptic-curve signatures, exposed public keys, proof-of-work - and plans to migrate them."
+    applies_when:
+      - "Analyses of quantum attacks on Bitcoin, Ethereum and other deployed ledgers"
+      - "Estimates of funds at risk and of the attack window for exposed public keys"
+      - "Migration proposals for existing chains, including governance and backward-compatibility questions"
+    does_not_apply_when:
+      - "The paper designs a new ledger or consensus protocol that is quantum-resistant from the start (Quantum-resistant blockchain protocols)"
+      - "The blockchain work has no quantum or post-quantum element"
+    user_signals:
+      - "quantum attack on Bitcoin"
+      - "is blockchain quantum safe"
+      - "ECDSA quantum vulnerability"
+      - "exposed public keys"
+      - "post-quantum migration for Ethereum"
+      - "quantum threat to cryptocurrency"
+    adjacent_to:
+      similar:
+        - "Quantum-resistant blockchain protocols"
+      related:
+        - "Shor's algorithm and its impact on RSA and ECC"
+        - "Post-quantum digital signatures"
+        - "Key and signature sizes"
+        - "Quantum risk assessment"
+    disambiguation:
+      "Quantum-resistant blockchain protocols": "Blockchain and distributed ledger security for the quantum exposure and migration of existing chains; Quantum-resistant blockchain protocols for new ledger designs that are post-quantum from the start."
+    elements:
+      threat:
+        population: heavy
+        notes: "Shor's algorithm forges elliptic-curve signatures; coins with revealed public keys are directly stealable"
+      event:
+        population: moderate
+        notes: "Proposals for quantum-resistant address types and migration paths have been debated in major chain communities since 2024"
+      operational_artifacts:
+        population: moderate
+        notes: "On-chain exposure analyses and prototype post-quantum transaction formats"
+      mitigations_controls:
+        population: moderate
+        notes: "Avoid address reuse; introduce post-quantum signature options and a migration deadline"
+      regulatory_standards:
+        population: light
+        notes: "Governed by chain-specific improvement proposals rather than formal standards"
+      research:
+        population: heavy
+        notes: "At-risk fund estimates, signature aggregation to offset size, migration game theory"
+
+  - name: "IoT and embedded-device cryptography"
+    nature: protocol
+    confidence: medium
+    one_line: "Making post-quantum cryptography work on microcontrollers, smart cards and other constrained devices, and in the protocols those devices speak."
+    applies_when:
+      - "Post-quantum schemes on constrained platforms: feasibility, protocol fit and energy cost"
+      - "Post-quantum secure boot, firmware update and device identity for embedded systems"
+      - "Constrained-network protocols such as DTLS, CoAP and LoRaWAN with post-quantum cryptography"
+    does_not_apply_when:
+      - "The paper is mainly about measuring RAM, stack or cycle requirements (Memory and computational requirements)"
+      - "The IoT security work has no post-quantum component"
+    user_signals:
+      - "post-quantum IoT"
+      - "PQC on microcontrollers"
+      - "Cortex-M4"
+      - "post-quantum smart card"
+      - "post-quantum secure boot"
+      - "constrained devices"
+    adjacent_to:
+      similar:
+        - "Memory and computational requirements"
+      related:
+        - "Software implementation of PQC algorithms"
+        - "Hardware acceleration and FPGA implementations"
+        - "Side-channel attacks"
+        - "Fault injection attacks"
+        - "Hash-based cryptography"
+    disambiguation:
+      "Memory and computational requirements": "IoT and embedded-device cryptography for deploying post-quantum schemes in constrained devices and their protocols; Memory and computational requirements for measuring and shrinking RAM, stack and cycle budgets on any platform."
+    elements:
+      threat:
+        population: moderate
+        notes: "Devices fielded for 10 to 20 years must outlive the quantum transition and are physically accessible to attackers"
+      event:
+        population: moderate
+        notes: "Stateful hash-based signatures were approved early for firmware signing; CNSA 2.0 put software and firmware signing first in its schedule"
+      operational_artifacts:
+        population: heavy
+        notes: "pqm4 and similar benchmarking frameworks; vendor secure-element support"
+      mitigations_controls:
+        population: moderate
+        notes: "Post-quantum firmware signing now; crypto-agile update mechanisms for the rest"
+      regulatory_standards:
+        population: moderate
+        notes: "NIST SP 800-208 for firmware signing; sector guidance for automotive and industrial devices is emerging"
+      research:
+        population: heavy
+        notes: "Low-memory implementations, protocol adaptations for small MTUs, protected embedded implementations"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Hybrid Cryptography
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Classical and post-quantum cryptographic combinations"
+    nature: protocol
+    confidence: high
+    one_line: "The general case for and against running a traditional and a post-quantum algorithm together so the result is secure if either one holds."
+    applies_when:
+      - "Rationale, terminology and taxonomy of post-quantum/traditional hybrid schemes"
+      - "Policy positions of agencies and standards bodies on hybrid versus pure post-quantum deployment"
+      - "Security goals for hybrids as a whole, across key establishment and signatures"
+    does_not_apply_when:
+      - "The paper is specifically about hybrid key establishment (Hybrid key exchange) or hybrid signing (Hybrid signatures)"
+      - "Hybrid means KEM-DEM public-key encryption or hybrid quantum-classical computing"
+    user_signals:
+      - "hybrid cryptography"
+      - "PQ/T hybrid"
+      - "hybrid vs pure post-quantum"
+      - "combine classical and post-quantum"
+      - "should we use hybrid"
+      - "dual algorithm"
+    adjacent_to:
+      similar:
+        - "Hybrid key exchange"
+        - "Hybrid signatures"
+      related:
+        - "Key derivation and combination mechanisms"
+        - "Migration from RSA and ECC"
+        - "Regulatory compliance and standards"
+    disambiguation:
+      "Hybrid key exchange": "Classical and post-quantum cryptographic combinations for the general rationale and policy of hybrids; Hybrid key exchange for hybrid key establishment constructions and their deployment."
+      "Hybrid signatures": "Classical and post-quantum cryptographic combinations for hybrids discussed in general; Hybrid signatures for composite and parallel signature constructions and their specific security properties."
+    elements:
+      threat:
+        population: moderate
+        notes: "Hybrids hedge two risks at once: a future quantum computer, and an unexpected break of a young post-quantum scheme"
+      event:
+        population: moderate
+        notes: "European agencies such as BSI and ANSSI recommended hybrids for the transition, while CNSA 2.0 does not require them"
+      operational_artifacts:
+        population: moderate
+        notes: "Hybrid modes in mainstream libraries and protocols"
+      mitigations_controls:
+        population: heavy
+        notes: "Hybridisation is itself the control; its cost is extra bytes, computation and complexity"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 9794 fixes hybrid terminology; ETSI TS 103 744 and NIST SP 800-56C address hybrid key establishment"
+      research:
+        population: moderate
+        notes: "Formal hybrid security notions, when to retire the classical component"
+
+  - name: "Hybrid key exchange"
+    nature: protocol
+    confidence: high
+    one_line: "Combining a classical key exchange such as X25519 with a post-quantum KEM so the session key survives the failure of either component."
+    applies_when:
+      - "Hybrid KEM and key-exchange constructions such as X25519 with ML-KEM, and X-Wing"
+      - "Security analysis of hybrid key establishment"
+      - "Deployment of hybrid groups across protocols"
+    does_not_apply_when:
+      - "The paper is about the combiner function in the abstract (Key derivation and combination mechanisms)"
+      - "The paper is about post-quantum key exchange without a classical component (Post-quantum key exchange)"
+    user_signals:
+      - "hybrid key exchange"
+      - "X25519MLKEM768"
+      - "X25519Kyber768"
+      - "hybrid KEM"
+      - "X-Wing"
+      - "ECDH plus ML-KEM"
+    adjacent_to:
+      similar:
+        - "Classical and post-quantum cryptographic combinations"
+        - "Post-quantum key exchange"
+        - "Key derivation and combination mechanisms"
+      related:
+        - "TLS 1.3 and post-quantum TLS"
+        - "ML-KEM (FIPS 203)"
+        - "VPN and IPsec"
+        - "SSH and secure authentication"
+    disambiguation:
+      "Classical and post-quantum cryptographic combinations": "Hybrid key exchange for hybrid key establishment constructions and their deployment; Classical and post-quantum cryptographic combinations for the general rationale and policy of hybrids."
+      "Post-quantum key exchange": "Hybrid key exchange when a classical exchange such as X25519 is combined with the post-quantum one; Post-quantum key exchange for key establishment from post-quantum KEMs alone."
+      "Key derivation and combination mechanisms": "Hybrid key exchange for concrete hybrid KEMs and their use in protocols; Key derivation and combination mechanisms for the combiner function itself and proofs about it."
+    elements:
+      threat:
+        population: heavy
+        notes: "Addresses harvest-now-decrypt-later while keeping classical security if the post-quantum KEM fails"
+      event:
+        population: heavy
+        notes: "X25519 with ML-KEM-768 became the de facto default on the web; RFC 10024 standardized it for TLS 1.3 in 2026"
+      operational_artifacts:
+        population: heavy
+        notes: "Hybrid groups in OpenSSL, BoringSSL, OpenSSH and others"
+      mitigations_controls:
+        population: heavy
+        notes: "Enable a standardized hybrid group; bind both shares and ciphertexts into the key derivation"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 10024 and RFC 9954 for TLS 1.3; RFC 9370 for IKEv2; ETSI TS 103 744"
+      research:
+        population: moderate
+        notes: "Binding properties of hybrid KEMs, generic versus tailored combiners"
+
+  - name: "Hybrid signatures"
+    nature: protocol
+    confidence: high
+    one_line: "Pairing a classical signature with a post-quantum one - as a composite, in parallel, or nested - so forgery requires breaking both."
+    applies_when:
+      - "Composite, concatenated and nested hybrid signature constructions"
+      - "Security properties specific to hybrid signatures, such as non-separability"
+      - "Hybrid certificates and their handling by relying parties"
+    does_not_apply_when:
+      - "The paper surveys post-quantum signatures without a classical component (Post-quantum digital signatures)"
+      - "The paper is about hybrid key establishment (Hybrid key exchange)"
+    user_signals:
+      - "hybrid signatures"
+      - "composite signatures"
+      - "composite ML-DSA"
+      - "dual signatures"
+      - "non-separability"
+      - "hybrid certificate"
+    adjacent_to:
+      similar:
+        - "Classical and post-quantum cryptographic combinations"
+        - "Post-quantum digital signatures"
+      related:
+        - "Public-key infrastructure (PKI)"
+        - "ML-DSA (FIPS 204)"
+        - "Downgrade attack prevention"
+    disambiguation:
+      "Classical and post-quantum cryptographic combinations": "Hybrid signatures for composite and parallel signature constructions and their specific security properties; Classical and post-quantum cryptographic combinations for hybrids discussed in general."
+      "Post-quantum digital signatures": "Hybrid signatures when a classical signature is paired with a post-quantum one; Post-quantum digital signatures for the landscape of quantum-resistant schemes by themselves."
+    elements:
+      threat:
+        population: moderate
+        notes: "Stripping one component to leave a weaker signature is the characteristic attack"
+      event:
+        population: moderate
+        notes: "Composite ML-DSA for X.509 was published as RFC 10073"
+      operational_artifacts:
+        population: moderate
+        notes: "Composite-signature support in CA software and test PKIs"
+      mitigations_controls:
+        population: moderate
+        notes: "Non-separable composite constructions; verification policy that requires all components"
+      regulatory_standards:
+        population: heavy
+        notes: "RFC 10073 (composite ML-DSA); ITU-T X.509 alternative-signature extensions for parallel hybrids"
+      research:
+        population: moderate
+        notes: "Separability notions, hybrid signature combiners, relying-party behaviour"
+
+  - name: "Classical-PQC interoperability"
+    nature: protocol
+    confidence: medium
+    one_line: "Keeping systems talking to each other while some speak post-quantum and some do not: negotiation, backward compatibility and deployment breakage."
+    applies_when:
+      - "Interoperability testing between implementations and across classical and post-quantum peers"
+      - "Breakage caused by larger messages: middlebox intolerance, fragmentation, protocol ossification"
+      - "Backward-compatibility strategies for mixed fleets during transition"
+    does_not_apply_when:
+      - "The paper is about attackers forcing a weaker algorithm (Downgrade attack prevention)"
+      - "The paper is about wiring PQC into a software library (Cryptographic library integration)"
+    user_signals:
+      - "interoperability"
+      - "backward compatibility"
+      - "legacy clients"
+      - "middlebox breaks ClientHello"
+      - "protocol ossification"
+      - "mixed classical and post-quantum fleet"
+    adjacent_to:
+      similar:
+        - "Downgrade attack prevention"
+      related:
+        - "Cryptographic library integration"
+        - "TLS 1.3 and post-quantum TLS"
+        - "Migration from RSA and ECC"
+        - "Cryptographic agility"
+    disambiguation:
+      "Downgrade attack prevention": "Classical-PQC interoperability when peers fail to connect or negotiate for benign reasons; Downgrade attack prevention when an active attacker forces the weaker algorithm."
+    elements:
+      threat:
+        population: light
+        notes: "Mainly an availability risk; fallbacks added for compatibility can open downgrade paths"
+      event:
+        population: moderate
+        notes: "The first browser rollouts of post-quantum key exchange exposed servers and middleboxes that mishandled large ClientHello messages"
+      operational_artifacts:
+        population: moderate
+        notes: "Interoperability test suites and public test endpoints"
+      mitigations_controls:
+        population: moderate
+        notes: "Staged rollouts with telemetry, standards-compliant negotiation, vendor fixes"
+      regulatory_standards:
+        population: moderate
+        notes: "IETF interoperability events and shared test vectors; ACVP for algorithm conformance"
+      research:
+        population: moderate
+        notes: "Internet-scale measurement of post-quantum readiness and breakage"
+
+  - name: "Key derivation and combination mechanisms"
+    nature: protocol
+    confidence: high
+    one_line: "The combiner at the heart of every hybrid: how two or more shared secrets are merged into one key without losing the security of either."
+    applies_when:
+      - "KEM combiners and their security proofs"
+      - "Key-derivation function choices for combining secrets, including dual-PRF arguments"
+      - "Which inputs - ciphertexts, public keys, labels - must be bound into the derived key"
+    does_not_apply_when:
+      - "The paper is about deploying a specific hybrid key exchange in a protocol (Hybrid key exchange)"
+      - "The paper is about key derivation with no hybrid or post-quantum aspect"
+    user_signals:
+      - "KEM combiner"
+      - "robust combiner"
+      - "dual-PRF"
+      - "concatenate shared secrets"
+      - "HKDF hybrid"
+      - "combine two shared secrets"
+    adjacent_to:
+      similar:
+        - "Hybrid key exchange"
+      related:
+        - "Security proofs and reductions"
+        - "Classical and post-quantum cryptographic combinations"
+        - "Hash functions and algebraic structures"
+    disambiguation:
+      "Hybrid key exchange": "Key derivation and combination mechanisms for the combiner function itself and proofs about it; Hybrid key exchange for concrete hybrid KEMs and their use in protocols."
+    elements:
+      threat:
+        population: moderate
+        notes: "A careless combiner can be weaker than its components, for example by failing to bind ciphertexts"
+      event:
+        population: moderate
+        notes: "KEM combiners were formalised in 2018; X-Wing (2024) showed a tailored combiner can be simpler than a generic one"
+      operational_artifacts:
+        population: moderate
+        notes: "Reference combiner implementations inside hybrid KEM code"
+      mitigations_controls:
+        population: heavy
+        notes: "Use an analysed combiner; hash in ciphertexts and public keys unless the KEM already binds them"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST SP 800-56C permits hybrid shared-secret concatenation; RFC 9954 and RFC 10024 specify the TLS combination"
+      research:
+        population: moderate
+        notes: "Combiner robustness under weak components, binding, standard-model combiners"
+
+  - name: "Downgrade attack prevention"
+    nature: protocol
+    confidence: medium
+    one_line: "Stopping an active attacker from steering two parties onto a quantum-vulnerable algorithm when both support a quantum-resistant one."
+    applies_when:
+      - "Downgrade resilience of algorithm negotiation during the post-quantum transition"
+      - "Attacks that strip the post-quantum component from a hybrid or force a classical fallback"
+      - "Protocol and policy mechanisms that make negotiation tamper-evident"
+    does_not_apply_when:
+      - "Peers fail to connect for non-adversarial reasons (Classical-PQC interoperability)"
+      - "The downgrade concerns protocol versions with no algorithm or post-quantum angle"
+    user_signals:
+      - "downgrade attack"
+      - "downgrade resilience"
+      - "forced fallback to classical"
+      - "strip the post-quantum component"
+      - "algorithm negotiation attack"
+      - "fallback to RSA"
+    adjacent_to:
+      similar:
+        - "Classical-PQC interoperability"
+      related:
+        - "Hybrid signatures"
+        - "Cryptographic agility"
+        - "TLS 1.3 and post-quantum TLS"
+        - "Migration from RSA and ECC"
+    disambiguation:
+      "Classical-PQC interoperability": "Downgrade attack prevention when an active attacker forces the weaker algorithm; Classical-PQC interoperability when peers fail to connect or negotiate for benign reasons."
+    elements:
+      threat:
+        population: moderate
+        notes: "As long as classical algorithms stay enabled, a quantum-capable attacker has reason to force their use"
+      event:
+        population: light
+        notes: "Downgrade resilience was formalised for key exchange in 2016; the long coexistence period of the PQC transition renews its relevance"
+      operational_artifacts:
+        population: light
+        notes: "Protocol analysers and test tools for negotiation behaviour"
+      mitigations_controls:
+        population: heavy
+        notes: "Authenticate the full negotiation transcript; disable classical-only options once peers are ready"
+      regulatory_standards:
+        population: moderate
+        notes: "TLS 1.3 authenticates its negotiation; NIST IR 8547 sets dates after which classical algorithms are disallowed"
+      research:
+        population: moderate
+        notes: "Downgrade analysis of hybrid and composite schemes, policy signalling mechanisms"
+
+  - name: "Migration from RSA and ECC"
+    nature: protocol
+    confidence: medium
+    one_line: "The technical work of replacing RSA, Diffie-Hellman and elliptic-curve algorithms with post-quantum ones inside protocols, formats and products."
+    applies_when:
+      - "Algorithm substitution in protocols and data formats, and the redesign it forces where there is no drop-in replacement"
+      - "Transition paths that use hybrids as a bridge away from RSA and ECC"
+      - "Case studies of replacing RSA or ECC in a concrete system"
+    does_not_apply_when:
+      - "The focus is organisational planning, sequencing and governance (Migration strategies for enterprise systems)"
+      - "The focus is the quantum attack on RSA and ECC rather than their replacement"
+    user_signals:
+      - "replace RSA"
+      - "replace ECDSA"
+      - "transition from ECC to post-quantum"
+      - "drop-in replacement"
+      - "PQC migration"
+      - "deprecate RSA"
+    adjacent_to:
+      similar:
+        - "Migration strategies for enterprise systems"
+      related:
+        - "Shor's algorithm and its impact on RSA and ECC"
+        - "Classical and post-quantum cryptographic combinations"
+        - "Cryptographic agility"
+        - "Classical-PQC interoperability"
+    disambiguation:
+      "Migration strategies for enterprise systems": "Migration from RSA and ECC for the technical replacement of algorithms inside protocols and products; Migration strategies for enterprise systems for organisational planning, sequencing and governance."
+    elements:
+      threat:
+        population: heavy
+        notes: "Every use of RSA, DH and ECC is a future break; key establishment is exposed already through recorded traffic"
+      event:
+        population: heavy
+        notes: "NIST IR 8547, finalised in October 2026, deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them after 2035"
+      operational_artifacts:
+        population: moderate
+        notes: "Migration guides, protocol profiles and reference integrations"
+      mitigations_controls:
+        population: heavy
+        notes: "Key establishment first, then signatures; hybrids where assurance in new schemes is still building"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST IR 8547 and CNSA 2.0 set the retirement schedule; protocol RFCs define the replacements"
+      research:
+        population: moderate
+        notes: "Protocol redesign for KEMs in place of Diffie-Hellman, migration case studies"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Implementation and Performance
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Software implementation of PQC algorithms"
+    nature: engineering
+    confidence: high
+    one_line: "Writing fast, correct post-quantum code for general-purpose processors: reference and optimised implementations using vector instructions and assembly."
+    applies_when:
+      - "Optimised software implementations for x86 (AVX2, AVX-512), Arm (NEON, Cortex-M) and RISC-V"
+      - "Implementation techniques: vectorised NTTs, batched hashing, lazy reduction, code generation"
+      - "Correctness and maintainability of implementations, including test vectors and conformance"
+    does_not_apply_when:
+      - "The implementation is a hardware design (Hardware acceleration and FPGA implementations)"
+      - "The paper is about plugging existing implementations into a library or product (Cryptographic library integration)"
+    user_signals:
+      - "optimized implementation"
+      - "AVX2 Kyber"
+      - "NEON"
+      - "Cortex-M4 implementation"
+      - "assembly NTT"
+      - "reference implementation"
+    adjacent_to:
+      similar:
+        - "Hardware acceleration and FPGA implementations"
+        - "Cryptographic library integration"
+        - "Constant-time implementations"
+      related:
+        - "Number theory and modular arithmetic"
+        - "Finite fields and polynomial rings"
+        - "Latency and throughput benchmarks"
+        - "IoT and embedded-device cryptography"
+    disambiguation:
+      "Hardware acceleration and FPGA implementations": "Software implementation of PQC algorithms for code running on general-purpose processors; Hardware acceleration and FPGA implementations for FPGA, ASIC and co-processor designs."
+      "Cryptographic library integration": "Software implementation of PQC algorithms for writing and optimising the algorithm code; Cryptographic library integration for exposing it through the libraries, providers and APIs that applications use."
+      "Constant-time implementations": "Software implementation of PQC algorithms for speed and correctness of the code in general; Constant-time implementations when the point is eliminating or verifying secret-dependent timing."
+    elements:
+      threat:
+        population: moderate
+        notes: "Implementation bugs and leaks, not mathematical breaks, are the most likely failure in the field"
+      event:
+        population: moderate
+        notes: "Implementation-level timing leaks (KyberSlash, Clangover) were found in widely copied reference code"
+      operational_artifacts:
+        population: heavy
+        notes: "PQClean, pqm4, mlkem-native, libcrux and the vendor-optimised code in TLS libraries"
+      mitigations_controls:
+        population: heavy
+        notes: "Known-answer tests, ACVP validation, constant-time checks, memory-safe languages or verified code"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 140-3 module validation and ACVP testing apply to implementations of FIPS 203, 204 and 205"
+      research:
+        population: heavy
+        notes: "Vectorisation for new instruction sets, hash acceleration, verified optimised code"
+
+  - name: "Hardware acceleration and FPGA implementations"
+    nature: engineering
+    confidence: high
+    one_line: "Post-quantum cryptography in hardware: FPGA and ASIC designs, instruction-set extensions and co-processors, and their area, speed and energy trade-offs."
+    applies_when:
+      - "FPGA and ASIC implementations of post-quantum schemes or their kernels such as the NTT and Keccak"
+      - "Hardware/software co-design and instruction-set extensions for post-quantum workloads"
+      - "Area, throughput, power and energy results for hardware designs"
+    does_not_apply_when:
+      - "The implementation runs purely in software (Software implementation of PQC algorithms)"
+      - "The hardware in question is a quantum computer"
+    user_signals:
+      - "FPGA implementation"
+      - "ASIC"
+      - "hardware accelerator"
+      - "NTT hardware"
+      - "RISC-V accelerator"
+      - "post-quantum coprocessor"
+    adjacent_to:
+      similar:
+        - "Software implementation of PQC algorithms"
+      related:
+        - "IoT and embedded-device cryptography"
+        - "Side-channel attacks"
+        - "Memory and computational requirements"
+        - "Latency and throughput benchmarks"
+    disambiguation:
+      "Software implementation of PQC algorithms": "Hardware acceleration and FPGA implementations for FPGA, ASIC and co-processor designs; Software implementation of PQC algorithms for code running on general-purpose processors."
+    elements:
+      threat:
+        population: moderate
+        notes: "Hardware is the usual target of power, electromagnetic and fault attacks, so protection is part of the design"
+      event:
+        population: light
+        notes: "Hardware roots of trust and secure elements began shipping ML-KEM and ML-DSA support after the 2024 standards"
+      operational_artifacts:
+        population: moderate
+        notes: "Open hardware cores and published designs; vendor IP blocks"
+      mitigations_controls:
+        population: moderate
+        notes: "Masked hardware designs, fault detection, configurable cores for agility"
+      regulatory_standards:
+        population: light
+        notes: "FIPS 140-3 and Common Criteria evaluation; no PQC-specific hardware standard"
+      research:
+        population: heavy
+        notes: "Unified accelerators for several schemes, low-area designs, masked hardware"
+
+  - name: "Memory and computational requirements"
+    nature: engineering
+    confidence: medium
+    one_line: "What post-quantum schemes demand of a platform - RAM, stack, code size and cycles - and techniques for fitting them into tight budgets."
+    applies_when:
+      - "Measurements and reductions of RAM, stack and flash footprint for post-quantum schemes"
+      - "Time-memory trade-offs such as streaming keys or signatures and on-the-fly matrix generation"
+      - "Feasibility assessments of schemes against a platform's resource limits"
+    does_not_apply_when:
+      - "The paper is about end-to-end speed in a protocol or network setting (Latency and throughput benchmarks)"
+      - "The paper is about the size of keys and signatures on the wire (Key and signature sizes)"
+    user_signals:
+      - "memory footprint"
+      - "stack usage"
+      - "RAM requirement"
+      - "low-memory Dilithium"
+      - "code size"
+      - "fits on a microcontroller"
+    adjacent_to:
+      similar:
+        - "IoT and embedded-device cryptography"
+        - "Latency and throughput benchmarks"
+      related:
+        - "Key and signature sizes"
+        - "Software implementation of PQC algorithms"
+        - "Hardware acceleration and FPGA implementations"
+    disambiguation:
+      "IoT and embedded-device cryptography": "Memory and computational requirements for measuring and shrinking RAM, stack and cycle budgets on any platform; IoT and embedded-device cryptography for deploying post-quantum schemes in constrained devices and their protocols."
+      "Latency and throughput benchmarks": "Memory and computational requirements for RAM, stack and code-size budgets; Latency and throughput benchmarks for measured speed of operations, handshakes and servers."
+    elements:
+      threat:
+        population: light
+        notes: "Resource pressure tempts implementers to drop countermeasures or pick weaker parameters"
+      event:
+        population: light
+        notes: "Streaming and low-stack implementations showed that even large-key schemes can run on small microcontrollers"
+      operational_artifacts:
+        population: heavy
+        notes: "pqm4 reports stack and code size alongside cycle counts"
+      mitigations_controls:
+        population: moderate
+        notes: "Memory-optimised variants, external or streamed key storage, parameter choice"
+      regulatory_standards:
+        population: light
+        notes: "Standards fix sizes that bound the minimum footprint but say nothing about working memory"
+      research:
+        population: moderate
+        notes: "Sub-kilobyte-stack implementations, time-memory trade-offs, energy measurements"
+
+  - name: "Key and signature sizes"
+    nature: engineering
+    confidence: high
+    one_line: "The larger public keys, ciphertexts and signatures of post-quantum schemes, and what those bytes do to certificates, handshakes and storage."
+    applies_when:
+      - "Comparisons of key, ciphertext and signature sizes across schemes and parameter sets"
+      - "Impact of larger objects on protocols: packet fragmentation, initial congestion windows, certificate chains"
+      - "Techniques for reducing or avoiding size overhead"
+    does_not_apply_when:
+      - "The paper measures time rather than bytes (Latency and throughput benchmarks)"
+      - "The paper is about working memory during computation (Memory and computational requirements)"
+    user_signals:
+      - "signature size"
+      - "public key size"
+      - "ciphertext size"
+      - "certificate chain too big"
+      - "how big are Kyber keys"
+      - "compact signatures"
+    adjacent_to:
+      similar:
+        - "Latency and throughput benchmarks"
+      related:
+        - "Memory and computational requirements"
+        - "Public-key infrastructure (PKI)"
+        - "SLH-DSA (FIPS 205)"
+        - "Classic McEliece"
+        - "Quantum security levels and security estimations"
+    disambiguation:
+      "Latency and throughput benchmarks": "Key and signature sizes for bytes on the wire and in storage and their protocol effects; Latency and throughput benchmarks for time measurements of operations and connections."
+    elements:
+      threat:
+        population: light
+        notes: "Size-driven workarounds such as dropping chain validation or caching aggressively can weaken security"
+      event:
+        population: moderate
+        notes: "Large post-quantum ClientHello messages broke some middleboxes during the first browser rollouts"
+      operational_artifacts:
+        population: moderate
+        notes: "Size tables in specifications and public comparison sites"
+      mitigations_controls:
+        population: moderate
+        notes: "Choose schemes by size profile; certificate compression, intermediate suppression, Merkle Tree Certificates"
+      regulatory_standards:
+        population: heavy
+        notes: "FIPS 203 to 205 fix sizes exactly, for example 1184-byte keys and 1088-byte ciphertexts for ML-KEM-768 and 3309-byte ML-DSA-65 signatures"
+      research:
+        population: heavy
+        notes: "Smaller signatures were the stated goal of NIST's additional-signatures call; protocol-level mitigations"
+
+  - name: "Latency and throughput benchmarks"
+    nature: engineering
+    confidence: medium
+    one_line: "Measured speed of post-quantum cryptography, from single operations to full handshakes and servers under load, and the methodology behind fair comparison."
+    applies_when:
+      - "Benchmarks of key generation, encapsulation, signing and verification across schemes and platforms"
+      - "End-to-end measurements: handshake latency, connection rates and tail latency with post-quantum algorithms"
+      - "Benchmarking methodology and reproducibility"
+    does_not_apply_when:
+      - "The paper is about bytes on the wire rather than time (Key and signature sizes)"
+      - "The paper is about RAM and footprint rather than speed (Memory and computational requirements)"
+    user_signals:
+      - "performance benchmark"
+      - "handshake latency"
+      - "throughput"
+      - "how fast is ML-KEM"
+      - "cycles per operation"
+      - "performance comparison"
+    adjacent_to:
+      similar:
+        - "Memory and computational requirements"
+        - "Key and signature sizes"
+      related:
+        - "TLS 1.3 and post-quantum TLS"
+        - "Software implementation of PQC algorithms"
+        - "Hardware acceleration and FPGA implementations"
+    disambiguation:
+      "Memory and computational requirements": "Latency and throughput benchmarks for measured speed of operations, handshakes and servers; Memory and computational requirements for RAM, stack and code-size budgets."
+      "Key and signature sizes": "Latency and throughput benchmarks for time measurements of operations and connections; Key and signature sizes for bytes on the wire and in storage and their protocol effects."
+    elements:
+      threat:
+        population: light
+        notes: "Performance fears delay adoption; denial-of-service cost asymmetries deserve measurement"
+      event:
+        population: moderate
+        notes: "Large-scale browser and CDN experiments from 2019 onward showed lattice KEMs add little handshake latency"
+      operational_artifacts:
+        population: heavy
+        notes: "SUPERCOP, pqm4, Open Quantum Safe profiling and published measurement datasets"
+      mitigations_controls:
+        population: light
+        notes: "Capacity planning and algorithm selection informed by representative benchmarks"
+      regulatory_standards:
+        population: light
+        notes: "No normative benchmarks; NIST's process weighed performance as a criterion"
+      research:
+        population: heavy
+        notes: "Realistic network conditions, signature-heavy handshakes, energy per operation"
+
+  - name: "Constant-time implementations"
+    nature: engineering
+    confidence: high
+    one_line: "Writing and verifying code whose timing and memory access pattern do not depend on secrets, for schemes full of sampling, rejection and decoding."
+    applies_when:
+      - "Constant-time techniques for sampling, comparison, decoding and arithmetic in post-quantum schemes"
+      - "Tools and methods that detect or prove the absence of secret-dependent timing"
+      - "Compiler and microarchitecture behaviour that undermines constant-time source code"
+    does_not_apply_when:
+      - "The paper mounts a timing attack rather than preventing one (Timing and power analysis)"
+      - "The paper is about general software optimisation (Software implementation of PQC algorithms)"
+    user_signals:
+      - "constant-time"
+      - "secret-dependent branch"
+      - "dudect"
+      - "ct-verif"
+      - "timing leak detection"
+      - "constant-time sampling"
+    adjacent_to:
+      similar:
+        - "Timing and power analysis"
+        - "Software implementation of PQC algorithms"
+      related:
+        - "Formal verification of PQC implementations"
+        - "Side-channel attacks"
+        - "FN-DSA (FALCON)"
+        - "Secure random number generation"
+    disambiguation:
+      "Timing and power analysis": "Constant-time implementations for writing and verifying code that has no secret-dependent timing to exploit; Timing and power analysis for mounting and measuring the attacks."
+      "Software implementation of PQC algorithms": "Constant-time implementations when the point is eliminating or verifying secret-dependent timing; Software implementation of PQC algorithms for speed and correctness of the code in general."
+    elements:
+      threat:
+        population: heavy
+        notes: "Timing leaks are remotely exploitable and have appeared repeatedly in post-quantum code"
+      event:
+        population: moderate
+        notes: "Clangover (2024) showed a compiler turning constant-time source into leaking machine code"
+      operational_artifacts:
+        population: moderate
+        notes: "dudect, valgrind-based taint checks, ct-verif, and constant-time CI in major projects"
+      mitigations_controls:
+        population: heavy
+        notes: "Branch-free coding idioms, binary-level verification, constant-time continuous integration"
+      regulatory_standards:
+        population: light
+        notes: "The FIPS specifications are written to allow constant-time implementation but do not mandate it"
+      research:
+        population: heavy
+        notes: "Compiler support for constant-time guarantees, verification at the binary level"
+
+  - name: "Secure random number generation"
+    nature: engineering
+    confidence: medium
+    one_line: "The randomness post-quantum schemes consume: seeds, hedged signing nonces and sampled noise, and the damage when that randomness is weak, reused or leaked."
+    applies_when:
+      - "Randomness requirements of post-quantum schemes and the consequences of bad or repeated randomness"
+      - "Implementation of seed expansion and noise samplers, including Gaussian samplers"
+      - "Deterministic, hedged and randomised signing compared from an implementation standpoint"
+    does_not_apply_when:
+      - "The paper analyses distributions mathematically rather than their generation (Probability theory and statistics)"
+      - "The paper is about quantum random number generator hardware with no link to post-quantum algorithms"
+    user_signals:
+      - "random number generation"
+      - "DRBG"
+      - "hedged signing"
+      - "Gaussian sampler implementation"
+      - "seed expansion"
+      - "bad randomness"
+    adjacent_to:
+      similar:
+        - "Probability theory and statistics"
+      related:
+        - "Constant-time implementations"
+        - "Fault injection attacks"
+        - "ML-DSA (FIPS 204)"
+        - "FN-DSA (FALCON)"
+    disambiguation:
+      "Probability theory and statistics": "Secure random number generation for how implementations produce, expand and protect random bits; Probability theory and statistics for the mathematics of distributions, divergences and failure probabilities."
+    elements:
+      threat:
+        population: moderate
+        notes: "Predictable or reused randomness exposes keys; samplers are side-channel targets"
+      event:
+        population: light
+        notes: "The move from deterministic to hedged signing in the final standards responded to fault and randomness-failure concerns"
+      operational_artifacts:
+        population: moderate
+        notes: "DRBG implementations and sampler code in every library"
+      mitigations_controls:
+        population: heavy
+        notes: "Approved DRBGs with good entropy sources, hedged signing, constant-time samplers"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST SP 800-90A, B and C for random bit generation; FIPS 203 and 204 specify how seeds are expanded"
+      research:
+        population: moderate
+        notes: "Sampler precision and leakage, randomness-misuse resistance"
+
+  - name: "Cryptographic library integration"
+    nature: engineering
+    confidence: medium
+    one_line: "Getting post-quantum algorithms into the libraries, providers and APIs that applications actually call, and keeping them maintainable there."
+    applies_when:
+      - "Integration of post-quantum algorithms into OpenSSL, BoringSSL, wolfSSL, Bouncy Castle and language ecosystems"
+      - "API and abstraction design for KEMs and new signature types"
+      - "The Open Quantum Safe project and similar integration efforts"
+    does_not_apply_when:
+      - "The paper is about implementing the algorithm itself (Software implementation of PQC algorithms)"
+      - "The paper is about peers failing to interoperate on the wire (Classical-PQC interoperability)"
+    user_signals:
+      - "liboqs"
+      - "Open Quantum Safe"
+      - "OpenSSL provider"
+      - "oqs-provider"
+      - "does OpenSSL support ML-KEM"
+      - "library support for PQC"
+    adjacent_to:
+      similar:
+        - "Software implementation of PQC algorithms"
+      related:
+        - "Classical-PQC interoperability"
+        - "Cryptographic agility"
+        - "TLS 1.3 and post-quantum TLS"
+        - "Cryptographic inventory and dependency mapping"
+    disambiguation:
+      "Software implementation of PQC algorithms": "Cryptographic library integration for exposing it through the libraries, providers and APIs that applications use; Software implementation of PQC algorithms for writing and optimising the algorithm code."
+    elements:
+      threat:
+        population: light
+        notes: "Integration errors such as wrong encodings, missing checks and unsafe defaults are a practical risk"
+      event:
+        population: heavy
+        notes: "OpenSSL 3.5 (2025) added native ML-KEM, ML-DSA and SLH-DSA; the Post-Quantum Cryptography Alliance formed in 2024 to steward open implementations"
+      operational_artifacts:
+        population: heavy
+        notes: "liboqs and oqs-provider, native support in OpenSSL, BoringSSL, AWS-LC, wolfSSL and Bouncy Castle"
+      mitigations_controls:
+        population: moderate
+        notes: "Prefer maintained, validated libraries over bespoke code; track upstream security fixes"
+      regulatory_standards:
+        population: moderate
+        notes: "FIPS 140-3 validation of modules that include the new algorithms; IETF encodings for keys and signatures"
+      research:
+        population: moderate
+        notes: "API design for KEMs, integration case studies, supply-chain assurance"
+
+  # ════════════════════════════════════════════════════════════════════
+  # PQC Migration and Crypto-Agility
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Cryptographic inventory and dependency mapping"
+    nature: governance
+    confidence: high
+    one_line: "Finding out where and how an organisation uses cryptography - in code, binaries, protocols, certificates and suppliers - as the first step of migration."
+    applies_when:
+      - "Methods and tools for discovering cryptographic assets and algorithms in use"
+      - "Cryptographic bills of materials and other formats for recording the inventory"
+      - "Mapping dependencies on vendors, libraries and protocols that constrain migration"
+    does_not_apply_when:
+      - "The paper scores or prioritises the risk once assets are known (Quantum risk assessment)"
+      - "The paper is about asset inventory with no cryptographic focus"
+    user_signals:
+      - "cryptographic inventory"
+      - "CBOM"
+      - "cryptographic bill of materials"
+      - "crypto discovery"
+      - "where do we use RSA"
+      - "cryptography dependency map"
+    adjacent_to:
+      similar:
+        - "Quantum risk assessment"
+      related:
+        - "Migration strategies for enterprise systems"
+        - "Cryptographic agility"
+        - "Cryptographic library integration"
+        - "Key management and certificate lifecycle"
+    disambiguation:
+      "Quantum risk assessment": "Cryptographic inventory and dependency mapping for discovering where cryptography is used; Quantum risk assessment for scoring and prioritising that exposure once it is known."
+    elements:
+      threat:
+        population: moderate
+        notes: "Unknown cryptography cannot be migrated; hard-coded and embedded uses are the usual blind spots"
+      event:
+        population: moderate
+        notes: "US federal agencies were directed to inventory quantum-vulnerable cryptography from 2022; CycloneDX added a cryptographic bill of materials in 2024"
+      operational_artifacts:
+        population: moderate
+        notes: "Scanners for source, binaries and network traffic; CBOM tooling"
+      mitigations_controls:
+        population: heavy
+        notes: "A maintained inventory is the precondition for every other migration control"
+      regulatory_standards:
+        population: moderate
+        notes: "OMB M-23-02 inventory requirements; NIST SP 1800-38 on discovery; the CycloneDX CBOM format"
+      research:
+        population: moderate
+        notes: "Automated detection of cryptography in binaries and at scale across code bases"
+
+  - name: "Quantum risk assessment"
+    nature: governance
+    confidence: medium
+    one_line: "Judging how exposed a particular organisation, system or dataset is to quantum attack, and which parts to fix first."
+    applies_when:
+      - "Frameworks and methodologies for assessing quantum risk to systems and data"
+      - "Prioritisation of assets by data lifetime, exposure and migration effort"
+      - "Sector-specific quantum risk analyses for finance, healthcare, government and infrastructure"
+    does_not_apply_when:
+      - "The paper forecasts when quantum computers arrive in general (Quantum computing threat models and timelines)"
+      - "The paper estimates the cryptographic strength of parameter sets (Quantum security levels and security estimations)"
+    user_signals:
+      - "quantum risk assessment"
+      - "quantum readiness"
+      - "how exposed are we"
+      - "Mosca inequality"
+      - "prioritise systems for migration"
+      - "quantum risk framework"
+    adjacent_to:
+      similar:
+        - "Quantum computing threat models and timelines"
+        - "Cryptographic inventory and dependency mapping"
+        - "Harvest-now-decrypt-later threats"
+      related:
+        - "Migration strategies for enterprise systems"
+        - "Long-term data confidentiality"
+        - "Regulatory compliance and standards"
+        - "Blockchain and distributed ledger security"
+    disambiguation:
+      "Quantum computing threat models and timelines": "Quantum risk assessment for judging one organisation's or system's own exposure and priorities; Quantum computing threat models and timelines for forecasts that apply to everyone."
+      "Cryptographic inventory and dependency mapping": "Quantum risk assessment for scoring and prioritising that exposure once it is known; Cryptographic inventory and dependency mapping for discovering where cryptography is used."
+      "Harvest-now-decrypt-later threats": "Quantum risk assessment for overall methodologies covering all quantum risks to an organisation; Harvest-now-decrypt-later threats for the specific threat of recorded traffic being decrypted in future."
+    elements:
+      threat:
+        population: heavy
+        notes: "Risk depends on how long data must stay secret and how long migration takes, not only on when the machine arrives"
+      event:
+        population: moderate
+        notes: "Financial-sector bodies and national cyber agencies issued quantum risk guidance from 2023 onward"
+      operational_artifacts:
+        population: light
+        notes: "Assessment templates, maturity models and readiness questionnaires"
+      mitigations_controls:
+        population: heavy
+        notes: "Risk-ranked migration backlog; early protection of long-lived confidential data"
+      regulatory_standards:
+        population: moderate
+        notes: "Guidance from NIST, CISA and NSA, ENISA, and sector regulators rather than a single standard"
+      research:
+        population: moderate
+        notes: "Quantitative risk models, economic analysis of migration timing"
+
+  - name: "Harvest-now-decrypt-later threats"
+    nature: governance
+    confidence: high
+    one_line: "Adversaries recording encrypted traffic today in order to decrypt it once a quantum computer exists, which makes the quantum threat to confidentiality a present one."
+    applies_when:
+      - "Analyses of the harvest-now-decrypt-later (store-now-decrypt-later) threat model and its plausibility"
+      - "Which data and protocols are exposed, and for how long"
+      - "Arguments about urgency and ordering of migration that follow from recorded traffic"
+    does_not_apply_when:
+      - "The paper is about protecting archives over decades by any means (Long-term data confidentiality)"
+      - "The paper is a general organisational risk methodology (Quantum risk assessment)"
+    user_signals:
+      - "harvest now decrypt later"
+      - "store now decrypt later"
+      - "HNDL"
+      - "SNDL"
+      - "record now decrypt later"
+      - "retrospective decryption"
+    adjacent_to:
+      similar:
+        - "Quantum risk assessment"
+        - "Long-term data confidentiality"
+      related:
+        - "Post-quantum key exchange"
+        - "Quantum computing threat models and timelines"
+        - "Secure messaging"
+        - "TLS 1.3 and post-quantum TLS"
+    disambiguation:
+      "Quantum risk assessment": "Harvest-now-decrypt-later threats for the specific threat of recorded traffic being decrypted in future; Quantum risk assessment for overall methodologies covering all quantum risks to an organisation."
+      "Long-term data confidentiality": "Harvest-now-decrypt-later threats for the attacker's record-and-wait strategy against communications; Long-term data confidentiality for the defender's problem of keeping stored data secret for decades."
+    elements:
+      threat:
+        population: heavy
+        notes: "Any key exchange recorded today falls retroactively; forward secrecy does not help against a quantum attacker"
+      event:
+        population: moderate
+        notes: "Cited as the reason for early post-quantum key exchange in TLS, Signal and iMessage"
+      operational_artifacts:
+        population: empty
+        notes: "A threat model rather than a tool"
+      mitigations_controls:
+        population: heavy
+        notes: "Deploy post-quantum or hybrid key establishment now, prioritising long-lived secrets"
+      regulatory_standards:
+        population: moderate
+        notes: "Named as a driver in NIST IR 8547 and in national migration guidance"
+      research:
+        population: moderate
+        notes: "Economic modelling of the threat, measurement of exposed traffic"
+
+  - name: "Cryptographic agility"
+    nature: governance
+    confidence: high
+    one_line: "Designing systems so cryptographic algorithms can be replaced quickly and safely, without rebuilding the system around them."
+    applies_when:
+      - "Definitions, frameworks and maturity models for cryptographic agility"
+      - "Architectural patterns: abstraction layers, algorithm identifiers, negotiation, configuration-driven cryptography"
+      - "Costs and risks of agility, including complexity and downgrade exposure"
+    does_not_apply_when:
+      - "The paper is a plan for one specific migration (Migration strategies for enterprise systems)"
+      - "The paper is about protocol-level negotiation attacks (Downgrade attack prevention)"
+    user_signals:
+      - "crypto-agility"
+      - "cryptographic agility"
+      - "algorithm agility"
+      - "swap algorithms without redesign"
+      - "agile cryptography"
+      - "crypto abstraction layer"
+    adjacent_to:
+      similar:
+        - "Migration strategies for enterprise systems"
+      related:
+        - "Downgrade attack prevention"
+        - "Cryptographic inventory and dependency mapping"
+        - "Cryptographic library integration"
+        - "Classical-PQC interoperability"
+        - "Migration from RSA and ECC"
+    disambiguation:
+      "Migration strategies for enterprise systems": "Cryptographic agility for the lasting ability to swap algorithms cheaply; Migration strategies for enterprise systems for planning and executing this particular transition to post-quantum algorithms."
+    elements:
+      threat:
+        population: moderate
+        notes: "Without agility, the next algorithm break means another decade-long migration"
+      event:
+        population: moderate
+        notes: "The breaks of SIKE and Rainbow during standardization showed that new algorithms may need replacing quickly"
+      operational_artifacts:
+        population: moderate
+        notes: "Agility frameworks, policy-driven crypto libraries and provider architectures"
+      mitigations_controls:
+        population: heavy
+        notes: "Agility is the control: centralised cryptographic policy and replaceable algorithm modules"
+      regulatory_standards:
+        population: moderate
+        notes: "RFC 7696 (BCP 201) on algorithm agility; NIST CSWP 39 on achieving crypto agility"
+      research:
+        population: moderate
+        notes: "Measuring agility, agility in constrained and long-lived systems"
+
+  - name: "Migration strategies for enterprise systems"
+    nature: governance
+    confidence: medium
+    one_line: "How an organisation plans and runs its transition to post-quantum cryptography: roadmaps, sequencing, governance, vendors and cost."
+    applies_when:
+      - "Enterprise and government migration roadmaps, phases and governance models"
+      - "Case studies and lessons from organisations that have begun migrating"
+      - "Cost, staffing and vendor-management aspects of the transition"
+    does_not_apply_when:
+      - "The paper is about swapping algorithms inside a protocol or product (Migration from RSA and ECC)"
+      - "The paper is about the general capability to change algorithms (Cryptographic agility)"
+    user_signals:
+      - "PQC migration roadmap"
+      - "migration strategy"
+      - "enterprise post-quantum transition"
+      - "where do we start with PQC"
+      - "migration plan"
+      - "post-quantum readiness programme"
+    adjacent_to:
+      similar:
+        - "Migration from RSA and ECC"
+        - "Cryptographic agility"
+      related:
+        - "Cryptographic inventory and dependency mapping"
+        - "Quantum risk assessment"
+        - "Regulatory compliance and standards"
+        - "Key management and certificate lifecycle"
+    disambiguation:
+      "Migration from RSA and ECC": "Migration strategies for enterprise systems for organisational planning, sequencing and governance; Migration from RSA and ECC for the technical replacement of algorithms inside protocols and products."
+      "Cryptographic agility": "Migration strategies for enterprise systems for planning and executing this particular transition to post-quantum algorithms; Cryptographic agility for the lasting ability to swap algorithms cheaply."
+    elements:
+      threat:
+        population: moderate
+        notes: "Past cryptographic transitions took 10 to 20 years, so late starters will miss the deadlines"
+      event:
+        population: heavy
+        notes: "National roadmaps set milestones around 2030 and 2035 in the US, EU and UK"
+      operational_artifacts:
+        population: moderate
+        notes: "Migration playbooks from NIST's NCCoE, national agencies and industry consortia"
+      mitigations_controls:
+        population: heavy
+        notes: "Inventory, prioritise, pilot, then roll out, with executive ownership and supplier commitments"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST IR 8547 and SP 1800-38; ETSI TR 103 619; EU and UK national transition roadmaps"
+      research:
+        population: moderate
+        notes: "Empirical studies of organisational readiness, migration cost models"
+
+  - name: "Key management and certificate lifecycle"
+    nature: governance
+    confidence: medium
+    one_line: "Operating keys and certificates through the transition: generation, storage in HSMs, rotation, state handling and retirement for post-quantum algorithms."
+    applies_when:
+      - "Key-management systems and HSM support for post-quantum keys"
+      - "Certificate issuance, renewal and revocation operations during migration"
+      - "State management for stateful hash-based signature keys"
+    does_not_apply_when:
+      - "The paper is about certificate formats and trust architecture (Public-key infrastructure (PKI))"
+      - "The key-management work has no post-quantum element"
+    user_signals:
+      - "post-quantum key management"
+      - "HSM support for ML-DSA"
+      - "certificate rotation"
+      - "certificate lifecycle"
+      - "stateful signature state management"
+      - "KMS post-quantum"
+    adjacent_to:
+      similar:
+        - "Public-key infrastructure (PKI)"
+      related:
+        - "Hash-based cryptography"
+        - "Cryptographic inventory and dependency mapping"
+        - "Migration strategies for enterprise systems"
+        - "Cryptographic agility"
+    disambiguation:
+      "Public-key infrastructure (PKI)": "Key management and certificate lifecycle for operating keys and certificates day to day in HSMs and management systems; Public-key infrastructure for certificate formats, chains and trust architecture."
+    elements:
+      threat:
+        population: moderate
+        notes: "Long-lived keys and reused one-time-signature state are the specific hazards"
+      event:
+        population: light
+        notes: "HSM vendors added the new FIPS algorithms after 2024; validation queues set the practical pace"
+      operational_artifacts:
+        population: moderate
+        notes: "HSM firmware, key-management services and certificate-automation tooling"
+      mitigations_controls:
+        population: heavy
+        notes: "Automated certificate management, hardware-enforced state for stateful schemes, shorter lifetimes"
+      regulatory_standards:
+        population: moderate
+        notes: "NIST SP 800-57 on key management and SP 800-208 on stateful signatures; FIPS 140-3 for modules"
+      research:
+        population: light
+        notes: "Operational studies are scarce; state-management and key-backup problems are the main threads"
+
+  - name: "Regulatory compliance and standards"
+    nature: governance
+    confidence: medium
+    one_line: "What governments, regulators and standards bodies require or recommend for the post-quantum transition, and by when."
+    applies_when:
+      - "Analyses of mandates and timelines such as NIST IR 8547 and CNSA 2.0"
+      - "Comparisons of national and regional positions on algorithms, hybrids and deadlines"
+      - "The work of standards bodies (IETF, ETSI, ISO/IEC) as it constrains what organisations must do"
+    does_not_apply_when:
+      - "The paper is about how NIST ran its algorithm competition (NIST PQC standardization process)"
+      - "The compliance topic has no quantum-safe cryptography element"
+    user_signals:
+      - "CNSA 2.0"
+      - "NIST IR 8547"
+      - "PQC compliance deadline"
+      - "post-quantum regulation"
+      - "ETSI quantum-safe"
+      - "2030 deprecation"
+    adjacent_to:
+      similar:
+        - "NIST PQC standardization process"
+      related:
+        - "Migration strategies for enterprise systems"
+        - "Quantum computing threat models and timelines"
+        - "Classical and post-quantum cryptographic combinations"
+        - "Quantum risk assessment"
+    disambiguation:
+      "NIST PQC standardization process": "Regulatory compliance and standards for what organisations are then required to deploy and by which dates; NIST PQC standardization process for how algorithms were evaluated and selected."
+    elements:
+      threat:
+        population: light
+        notes: "Regulation answers the threat; divergent national requirements create their own compliance risk"
+      event:
+        population: heavy
+        notes: "CNSA 2.0 (2022), FIPS 203 to 205 (2024) and the final NIST IR 8547 (October 2026) set the US schedule; the EU published a coordinated roadmap in 2025"
+      operational_artifacts:
+        population: light
+        notes: "Compliance checklists and mappings between frameworks"
+      mitigations_controls:
+        population: heavy
+        notes: "Align procurement and architecture with the applicable deadlines and approved algorithm lists"
+      regulatory_standards:
+        population: heavy
+        notes: "NIST IR 8547, CNSA 2.0, BSI TR-02102, ANSSI and NCSC guidance, ETSI quantum-safe specifications"
+      research:
+        population: moderate
+        notes: "Comparative policy analysis, the economics and enforceability of mandates"
+
+  - name: "Long-term data confidentiality"
+    nature: governance
+    confidence: medium
+    one_line: "Keeping information secret for decades - health, legal, state and archival data - across algorithm breaks and the arrival of quantum computers."
+    applies_when:
+      - "Protection of data whose confidentiality must outlast any one algorithm's expected lifetime"
+      - "Long-term secure storage and archiving designs, including re-encryption and secret sharing"
+      - "Requirements analysis by data lifetime"
+    does_not_apply_when:
+      - "The paper is about the interception-and-store attack on communications (Harvest-now-decrypt-later threats)"
+      - "The archiving work has no cryptographic or quantum-threat element"
+    user_signals:
+      - "long-term confidentiality"
+      - "data that must stay secret for decades"
+      - "long-term secure storage"
+      - "archive encryption quantum"
+      - "data shelf life"
+      - "everlasting security"
+    adjacent_to:
+      similar:
+        - "Harvest-now-decrypt-later threats"
+      related:
+        - "Quantum risk assessment"
+        - "Symmetric cryptography"
+        - "Key management and certificate lifecycle"
+        - "Post-quantum key exchange"
+    disambiguation:
+      "Harvest-now-decrypt-later threats": "Long-term data confidentiality for the defender's problem of keeping stored data secret for decades; Harvest-now-decrypt-later threats for the attacker's record-and-wait strategy against communications."
+    elements:
+      threat:
+        population: heavy
+        notes: "Data encrypted under quantum-vulnerable key exchange and already copied cannot be re-protected"
+      event:
+        population: light
+        notes: "Decades-long secrecy requirements for health and government records drive the earliest migration deadlines"
+      operational_artifacts:
+        population: light
+        notes: "Research prototypes of long-term archives using secret sharing and renewable protection"
+      mitigations_controls:
+        population: moderate
+        notes: "Post-quantum or hybrid key establishment, strong symmetric encryption at rest, periodic re-protection"
+      regulatory_standards:
+        population: light
+        notes: "Evidence-record standards such as RFC 4998 cover long-term integrity; confidentiality has no equivalent"
+      research:
+        population: moderate
+        notes: "Information-theoretic and proactive approaches, cost of periodic re-encryption"
+
+  # ════════════════════════════════════════════════════════════════════
+  # Research and Emerging Directions
+  # ════════════════════════════════════════════════════════════════════
+
+  - name: "Improved lattice-based cryptography"
+    nature: frontier
+    confidence: medium
+    one_line: "Research pushing lattice schemes past the current standards: new assumptions, smaller signatures, easier masking, and threshold-friendly designs."
+    applies_when:
+      - "New lattice constructions and assumptions such as the lattice isomorphism problem and module-NTRU"
+      - "Next-generation lattice signatures and KEMs aimed at smaller size or simpler protected implementation"
+      - "Improvements to the standardized lattice schemes that go beyond implementation tuning"
+    does_not_apply_when:
+      - "The paper presents the established lattice family or its standard assumptions (Lattice-based cryptography)"
+      - "The paper is an implementation optimisation of an existing scheme"
+    user_signals:
+      - "new lattice signature"
+      - "Hawk"
+      - "lattice isomorphism problem"
+      - "smaller than Dilithium"
+      - "masking-friendly lattice signature"
+      - "next-generation lattice scheme"
+    adjacent_to:
+      similar:
+        - "Lattice-based cryptography"
+      related:
+        - "FN-DSA (FALCON)"
+        - "Post-quantum digital signatures"
+        - "Post-quantum multiparty computation"
+        - "Lattice theory and geometry of numbers"
+    disambiguation:
+      "Lattice-based cryptography": "Improved lattice-based cryptography for new assumptions and next-generation designs beyond the current standards; Lattice-based cryptography for the established family and its standard assumptions."
+    elements:
+      threat:
+        population: moderate
+        notes: "Newer assumptions have had less cryptanalysis than Module-LWE and deserve more caution"
+      event:
+        population: moderate
+        notes: "Lattice candidates in NIST's additional-signatures process and masking-oriented designs followed the 2022 selections"
+      operational_artifacts:
+        population: light
+        notes: "Research prototypes and submission packages"
+      mitigations_controls:
+        population: light
+        notes: "Treat as experimental until analysis matures"
+      regulatory_standards:
+        population: light
+        notes: "None yet; some designs are candidates in ongoing standardization calls"
+      research:
+        population: heavy
+        notes: "Hash-and-sign without floating point, hint-based compression, new structured assumptions"
+
+  - name: "Quantum-resistant zero-knowledge proofs"
+    nature: frontier
+    confidence: medium
+    one_line: "Zero-knowledge and succinct proof systems that stay sound and private against quantum attackers, built from lattices, hashes or codes."
+    applies_when:
+      - "Lattice-based and hash-based zero-knowledge proofs and succinct arguments"
+      - "Post-quantum security analysis of existing proof systems, including proofs in the quantum random oracle model"
+      - "Efficiency improvements that bring post-quantum proof sizes and prover costs down"
+    does_not_apply_when:
+      - "The proof system relies on pairings or discrete logarithms and makes no post-quantum claim"
+      - "The paper uses in-the-head proof techniques only to build a signature scheme (Post-quantum digital signatures)"
+    user_signals:
+      - "post-quantum zero-knowledge"
+      - "lattice-based SNARK"
+      - "zk-STARK"
+      - "post-quantum SNARK"
+      - "hash-based proof system"
+      - "quantum-safe ZK"
+    adjacent_to:
+      similar:
+        - "Post-quantum multiparty computation"
+      related:
+        - "Quantum-resistant blockchain protocols"
+        - "Hash functions and algebraic structures"
+        - "Security proofs and reductions"
+        - "Quantum-safe identity and authentication systems"
+    disambiguation:
+      "Post-quantum multiparty computation": "Quantum-resistant zero-knowledge proofs for proving statements without revealing witnesses; Post-quantum multiparty computation for several parties jointly computing or signing, including threshold schemes."
+    elements:
+      threat:
+        population: moderate
+        notes: "Pairing-based SNARKs in production fall to Shor's algorithm; rewinding proofs need care against quantum provers"
+      event:
+        population: moderate
+        notes: "Hash-based STARK-style systems reached production in blockchains; compact lattice proof systems appeared from 2022 onward"
+      operational_artifacts:
+        population: moderate
+        notes: "Open-source provers for hash-based systems; research code for lattice-based ones"
+      mitigations_controls:
+        population: light
+        notes: "Prefer transparent hash-based systems where quantum resistance matters now"
+      regulatory_standards:
+        population: light
+        notes: "Community standardization efforts are early; no formal post-quantum ZK standard"
+      research:
+        population: heavy
+        notes: "Succinct lattice arguments, folding schemes from lattices, QROM soundness"
+
+  - name: "Post-quantum multiparty computation"
+    nature: frontier
+    confidence: medium
+    one_line: "Secure multiparty and threshold protocols with quantum-resistant building blocks, including distributed key generation and threshold signing for the new standards."
+    applies_when:
+      - "Threshold versions of post-quantum signatures and KEMs"
+      - "Multiparty computation whose components (oblivious transfer, commitments) are post-quantum"
+      - "Distributed key generation and custody for post-quantum keys"
+    does_not_apply_when:
+      - "The focus is computing on encrypted data with a single key holder (Post-quantum homomorphic encryption)"
+      - "The focus is proving statements in zero knowledge (Quantum-resistant zero-knowledge proofs)"
+    user_signals:
+      - "threshold ML-DSA"
+      - "threshold Dilithium"
+      - "post-quantum MPC"
+      - "post-quantum oblivious transfer"
+      - "distributed key generation lattice"
+      - "threshold post-quantum signature"
+    adjacent_to:
+      similar:
+        - "Quantum-resistant zero-knowledge proofs"
+        - "Post-quantum homomorphic encryption"
+      related:
+        - "Improved lattice-based cryptography"
+        - "ML-DSA (FIPS 204)"
+        - "Key management and certificate lifecycle"
+    disambiguation:
+      "Quantum-resistant zero-knowledge proofs": "Post-quantum multiparty computation for several parties jointly computing or signing, including threshold schemes; Quantum-resistant zero-knowledge proofs for proving statements without revealing witnesses."
+      "Post-quantum homomorphic encryption": "Post-quantum multiparty computation for interactive protocols among several parties; Post-quantum homomorphic encryption for one party computing on data encrypted under another's key."
+    elements:
+      threat:
+        population: moderate
+        notes: "Threshold custody widely used for elliptic-curve keys has no equally efficient post-quantum counterpart yet"
+      event:
+        population: moderate
+        notes: "NIST's threshold-cryptography call (NIST IR 8214C) invited post-quantum threshold schemes"
+      operational_artifacts:
+        population: light
+        notes: "Research prototypes of threshold lattice signatures"
+      mitigations_controls:
+        population: light
+        notes: "Interim use of secret-shared keys inside trusted hardware"
+      regulatory_standards:
+        population: light
+        notes: "NIST's threshold call is the main standardization venue"
+      research:
+        population: heavy
+        notes: "Efficient threshold ML-DSA, threshold-friendly signature designs, post-quantum OT extension"
+
+  - name: "Post-quantum homomorphic encryption"
+    nature: frontier
+    confidence: medium
+    one_line: "Computing on encrypted data with lattice-based homomorphic schemes, viewed through their quantum resistance and concrete security."
+    applies_when:
+      - "Fully and levelled homomorphic encryption schemes (BGV, BFV, CKKS, TFHE) and their security against quantum attackers"
+      - "Parameter selection and security estimation for homomorphic encryption"
+      - "Advances in bootstrapping and efficiency that bear on secure parameterisation"
+    does_not_apply_when:
+      - "The paper applies homomorphic encryption to a use case without discussing the scheme or its security"
+      - "The focus is interactive computation among several parties (Post-quantum multiparty computation)"
+    user_signals:
+      - "fully homomorphic encryption"
+      - "FHE"
+      - "CKKS"
+      - "TFHE"
+      - "is FHE quantum safe"
+      - "homomorphic encryption parameters"
+    adjacent_to:
+      similar:
+        - "Post-quantum multiparty computation"
+      related:
+        - "Lattice-based cryptography"
+        - "Quantum security levels and security estimations"
+        - "Lattice reduction algorithms (LLL and BKZ)"
+    disambiguation:
+      "Post-quantum multiparty computation": "Post-quantum homomorphic encryption for one party computing on data encrypted under another's key; Post-quantum multiparty computation for interactive protocols among several parties."
+    elements:
+      threat:
+        population: moderate
+        notes: "Large moduli weaken the underlying LWE instance; approximate schemes need care against key recovery from decryptions"
+      event:
+        population: moderate
+        notes: "A 2021 passive attack on CKKS showed approximate decryption results can leak the key if released unprotected"
+      operational_artifacts:
+        population: heavy
+        notes: "Mature open libraries such as OpenFHE, Microsoft SEAL, Lattigo and TFHE-rs"
+      mitigations_controls:
+        population: moderate
+        notes: "Follow community security tables; add noise flooding where decryptions are shared"
+      regulatory_standards:
+        population: moderate
+        notes: "The HomomorphicEncryption.org community standard; ISO/IEC work on fully homomorphic encryption"
+      research:
+        population: heavy
+        notes: "Faster bootstrapping, hardware acceleration, tighter security estimates"
+
+  - name: "Quantum-resistant blockchain protocols"
+    nature: frontier
+    confidence: medium
+    one_line: "New ledger, consensus and transaction designs that are quantum-resistant from the outset rather than retrofitted."
+    applies_when:
+      - "Blockchain and consensus protocols designed around post-quantum signatures or hash-based constructions"
+      - "Signature aggregation and compression techniques that make post-quantum transactions affordable"
+      - "Post-quantum smart-contract platforms, wallets and account-abstraction designs"
+    does_not_apply_when:
+      - "The paper analyses the quantum vulnerability or migration of an existing chain (Blockchain and distributed ledger security)"
+      - "The blockchain work has no post-quantum element"
+    user_signals:
+      - "quantum-resistant blockchain"
+      - "post-quantum consensus"
+      - "post-quantum signature aggregation"
+      - "hash-based blockchain signatures"
+      - "quantum-secure ledger"
+      - "post-quantum wallet"
+    adjacent_to:
+      similar:
+        - "Blockchain and distributed ledger security"
+      related:
+        - "Hash-based cryptography"
+        - "Quantum-resistant zero-knowledge proofs"
+        - "Post-quantum digital signatures"
+        - "Key and signature sizes"
+    disambiguation:
+      "Blockchain and distributed ledger security": "Quantum-resistant blockchain protocols for new ledger designs that are post-quantum from the start; Blockchain and distributed ledger security for the quantum exposure and migration of existing chains."
+    elements:
+      threat:
+        population: moderate
+        notes: "Signature size, not security, is the binding constraint: post-quantum signatures cost orders of magnitude more block space"
+      event:
+        population: moderate
+        notes: "Ledgers built on hash-based or lattice signatures launched from 2018 onward; major chains began research programmes on post-quantum signatures"
+      operational_artifacts:
+        population: moderate
+        notes: "Open-source quantum-resistant ledgers and prototype aggregation schemes"
+      mitigations_controls:
+        population: light
+        notes: "Design for signature agility so the scheme can be replaced by governance"
+      regulatory_standards:
+        population: empty
+        notes: "No formal standards"
+      research:
+        population: heavy
+        notes: "Aggregation via post-quantum proofs, stateless hash-based signing for validators"
+
+  - name: "Formal verification of PQC implementations"
+    nature: frontier
+    confidence: high
+    one_line: "Machine-checked proofs that post-quantum code is functionally correct, memory-safe and constant-time, and that it matches the specification it claims to implement."
+    applies_when:
+      - "Formally verified implementations of post-quantum schemes and the toolchains that produce them"
+      - "Machine-checked security proofs connected to executable specifications"
+      - "Verification of properties such as constant-time behaviour and absence of undefined behaviour"
+    does_not_apply_when:
+      - "The proof is a pen-and-paper security reduction (Security proofs and reductions)"
+      - "The paper tests for timing leaks without proving their absence (Constant-time implementations)"
+    user_signals:
+      - "formally verified Kyber"
+      - "verified ML-KEM"
+      - "EasyCrypt"
+      - "Jasmin"
+      - "machine-checked proof"
+      - "high-assurance cryptography"
+    adjacent_to:
+      similar:
+        - "Security proofs and reductions"
+      related:
+        - "Constant-time implementations"
+        - "Software implementation of PQC algorithms"
+        - "ML-KEM (FIPS 203)"
+        - "Secure messaging"
+    disambiguation:
+      "Security proofs and reductions": "Formal verification of PQC implementations for machine-checked proofs about actual code and executable specifications; Security proofs and reductions for pen-and-paper arguments about schemes and transforms."
+    elements:
+      threat:
+        population: moderate
+        notes: "Subtle bugs in complex new code - missed reductions, bounds errors, timing leaks - are what verification targets"
+      event:
+        population: moderate
+        notes: "Machine-checked correctness and security proofs for Kyber implementations appeared in 2023-2024, and verified ML-KEM code entered production libraries"
+      operational_artifacts:
+        population: moderate
+        notes: "libjade, libcrux and mlkem-native; toolchains including Jasmin, EasyCrypt, hax and CBMC"
+      mitigations_controls:
+        population: moderate
+        notes: "Adopt verified implementations where available"
+      regulatory_standards:
+        population: light
+        notes: "No requirement for formal verification in current validation schemes"
+      research:
+        population: heavy
+        notes: "Verified ML-DSA, verification of vectorised code, linking proofs from specification to binary"
+
+  - name: "Quantum-safe identity and authentication systems"
+    nature: frontier
+    confidence: low
+    one_line: "Research on identity systems that survive quantum attack: post-quantum credentials, identity-based schemes, electronic identity and privacy-preserving authentication."
+    applies_when:
+      - "Post-quantum anonymous credentials, group and ring signatures, and identity-based encryption"
+      - "Quantum-safe designs for national electronic identity, digital wallets and decentralised identity"
+      - "New authentication system architectures built on post-quantum primitives"
+    does_not_apply_when:
+      - "The paper upgrades an existing login or remote-access protocol (SSH and secure authentication)"
+      - "The paper is about certificate formats and CA operations (Public-key infrastructure (PKI))"
+    user_signals:
+      - "post-quantum anonymous credentials"
+      - "quantum-safe digital identity"
+      - "post-quantum identity-based encryption"
+      - "post-quantum eID"
+      - "quantum-safe wallet credentials"
+      - "post-quantum group signature"
+    adjacent_to:
+      similar:
+        - "SSH and secure authentication"
+      related:
+        - "Public-key infrastructure (PKI)"
+        - "Quantum-resistant zero-knowledge proofs"
+        - "Post-quantum digital signatures"
+    disambiguation:
+      "SSH and secure authentication": "Quantum-safe identity and authentication systems for research on new credential and identity designs; SSH and secure authentication for post-quantum upgrades to deployed login protocols."
+    elements:
+      threat:
+        population: moderate
+        notes: "Identity credentials are long-lived, and privacy features in today's systems lean on quantum-vulnerable pairings"
+      event:
+        population: light
+        notes: "Digital-identity wallet programmes created demand for post-quantum credentials with selective disclosure"
+      operational_artifacts:
+        population: light
+        notes: "Research prototypes"
+      mitigations_controls:
+        population: light
+        notes: "Hybrid issuance and crypto-agile credential formats in the interim"
+      regulatory_standards:
+        population: light
+        notes: "Standardization is at an early, exploratory stage"
+      research:
+        population: heavy
+        notes: "Efficient lattice-based anonymous credentials, post-quantum blind and group signatures"

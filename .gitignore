@@ -1,0 +1,24 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+*.zip
+.idea/
+*.egg-info/
+dist/
+*.egg-info/
+dist/
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+config/local.yaml
+.env
+*.tmp
+data/cache/
+# never commit credentials or key material
+disc_env
+.env.*
+*.pem
+id_ed25519*
+id_rsa*
