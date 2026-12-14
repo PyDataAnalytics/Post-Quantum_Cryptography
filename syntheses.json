@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "model": "llama3.2:3b",
   "self_hosted": true,
-  "generated_at": "2026-12-14T17:55:07.575934+00:00",
+  "generated_at": "2026-12-14T21:43:37.229856+00:00",
   "categories": [
     {
       "id": "quantum_fundamentals",
       "name": "Quantum Computing Fundamentals",
-      "nPapers": 22,
+      "nPapers": 23,
       "nFindings": 0,
       "overview": "",
       "points": [],
@@ -16,12 +16,12 @@
     {
       "id": "mathematical_foundations",
       "name": "Mathematical Foundations",
-      "nPapers": 3,
-      "nFindings": 13,
-      "overview": "This evidence digest covers research findings on mathematical foundations for post-quantum cryptography, specifically advancements in number theoretic transform accelerators, quantum worst-case to average-case reductions, and worst-case to average-case reductions for ideal and module lattices.",
+      "nPapers": 11,
+      "nFindings": 48,
+      "overview": "This body of work covers the mathematical foundations of post-quantum cryptography, focusing on lattice-based cryptography schemes and their applications.",
       "points": [
         {
-          "point": "Researchers developed a pipelined and conflict-free NTT core for CRYSTALS-Kyber on FPGA, achieving a 7.8% reduction in resources and a 49.6% improvement in Area-Time Product compared to state-of-the-art designs.",
+          "point": "Researchers have developed a pipelined and conflict-free NTT core for CRYSTALS-Kyber on FPGA, achieving a 7.8% reduction in resources and a 49.6% improvement in Area-Time Product compared to state-of-the-art designs.",
           "papers": [
             {
               "title": "Pipelined and conflict-free number theoretic transform accelerator for CRYSTALS-Kyber on FPGA",
@@ -32,7 +32,7 @@
           ]
         },
         {
-          "point": "A novel approach was used to adapt hardness self-amplification techniques to the quantum setting, improving upon previous approaches in simplicity and efficiency.",
+          "point": "A novel approach to adapt hardness self-amplification techniques to the quantum setting has been developed, providing a quantum worst-case to average-case reduction for the Matrix-Vector Multiplication problem.",
           "papers": [
             {
               "title": "Quantum Worst-Case to Average-Case Reduction for Matrix-Vector Multiplication",
@@ -43,7 +43,7 @@
           ]
         },
         {
-          "point": "A Gaussian perturbation of width 2^-6n was used to ensure statistical distance in worst-case to average-case reductions for ideal and module lattices.",
+          "point": "A worst-case to average-case reduction for ideal and module lattices without the extended Riemann hypothesis has been established, using a Gaussian perturbation of width 2^-6n to ensure statistical distance.",
           "papers": [
             {
               "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
@@ -54,35 +54,90 @@
           ]
         },
         {
-          "point": "The reduction is dimension-preserving, preserving the rank of the lattices.",
+          "point": "The worst-case hardness of several ideal lattice problems, including SVP and CVP, in the ℓ2 norm has been established, with a generic-to-ideal lattice reduction algorithm that can approximate a scaled, orthogonal transformation of an input lattice in deterministic polynomial time.",
           "papers": [
             {
-              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "title": "NP-hardness of ideal lattice problems",
               "year": 2026,
-              "url": "https://doi.org/10.5281/zenodo.24707496",
-              "key": "doi:10.5281/zenodo.24707496"
+              "url": "https://arxiv.org/abs/2609.15813",
+              "key": "doi:10.48550/arxiv.2609.15813"
             }
           ]
         },
         {
-          "point": "The reduction is applicable to module lattices of every rank and obtains a random self-reduction that uses neither ERH nor a factoring oracle.",
+          "point": "A quantum algorithm for Discrete Gaussian Sampling has been developed, providing a quadratic speed-up over the classical algorithm and the potential to be used in various quantum algorithms, including those solving the Short Integer Solution problem.",
           "papers": [
             {
-              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "title": "Quantum algorithm for Discrete Gaussian Sampling",
               "year": 2026,
-              "url": "https://doi.org/10.5281/zenodo.24707496",
-              "key": "doi:10.5281/zenodo.24707496"
+              "url": "https://arxiv.org/abs/2605.20133",
+              "key": "doi:10.48550/arxiv.2605.20133"
             }
           ]
         },
         {
-          "point": "The reduction is the first classical worst-case to average-case reduction for ideal lattices of power-of-two cyclotomic fields that needs neither ERH nor factoring.",
+          "point": "A one Discrete Gaussian Sample in $2^{n/2+o(n)}$ Time algorithm has been developed, producing a random vector with a distribution close to the discrete Gaussian distribution in expected 2n/2+o(n) time.",
           "papers": [
             {
-              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "title": "One Discrete Gaussian Sample in $2^{n/2+o(n)}$ Time",
               "year": 2026,
-              "url": "https://doi.org/10.5281/zenodo.24707496",
-              "key": "doi:10.5281/zenodo.24707496"
+              "url": "https://arxiv.org/abs/2608.03220",
+              "key": "doi:10.48550/arxiv.2608.03220"
+            }
+          ]
+        },
+        {
+          "point": "A post-quantum secure identity-based signature scheme with lattice assumption for Internet of Things Networks has been proposed, providing secure data sharing and user privacy while ensuring non-repudiation and non-transferability of information signatures.",
+          "papers": [
+            {
+              "title": "Post-Quantum Secure Identity-Based Signature Scheme with Lattice Assumption for Internet of Things Networks",
+              "year": 2024,
+              "url": "https://doi.org/10.3390/s24134188",
+              "key": "doi:10.3390/s24134188"
+            }
+          ]
+        },
+        {
+          "point": "A solution to the SIS problem in any norm via Gaussian sampling has been developed, providing a natural and simple solution to the problem.",
+          "papers": [
+            {
+              "title": "Solving SIS in any norm via Gaussian sampling",
+              "year": 2026,
+              "url": "https://hal.science/hal-05504851v1",
+              "key": "content_hash:af1992d719e7a0d9ba837a4e6474a7275caebdd66cee6b506edce4a5f8015d5d"
+            }
+          ]
+        },
+        {
+          "point": "The use of general composite cyclotomic indices in torus-based fully homomorphic encryption has been explored, providing greater flexibility in utilizing NTT-like algorithms and more robust and efficient implementations.",
+          "papers": [
+            {
+              "title": "Exploring General Cyclotomic Rings in Torus-Based Fully Homomorphic Encryption",
+              "year": 2026,
+              "url": "https://doi.org/10.62056/ab0ljb0kr",
+              "key": "doi:10.62056/ab0ljb0kr"
+            }
+          ]
+        },
+        {
+          "point": "Cryptosystems based on the difficulty of decoding random quasi-cyclic codes have been proposed, offering fast decryption algorithms and small key sizes.",
+          "papers": [
+            {
+              "title": "Efficient Encryption From Random Quasi-Cyclic Codes",
+              "year": 2018,
+              "url": "https://doi.org/10.1109/tit.2018.2804444",
+              "key": "doi:10.1109/tit.2018.2804444"
+            }
+          ]
+        },
+        {
+          "point": "A succinct argument for QMA in the quantum random oracle model has been constructed, leveraging unstructured hardness alone.",
+          "papers": [
+            {
+              "title": "Succinct Arguments for QMA in the Quantum Random Oracle Model",
+              "year": 2026,
+              "url": "https://arxiv.org/abs/2609.37429",
+              "key": "doi:10.48550/arxiv.2609.37429"
             }
           ]
         }
@@ -92,74 +147,715 @@
     {
       "id": "pqc_primitives",
       "name": "Post-Quantum Cryptographic Primitives",
-      "nPapers": 0,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "skipped_no_papers"
+      "nPapers": 6,
+      "nFindings": 28,
+      "overview": "This evidence digest covers post-quantum cryptographic primitives, including stealth address protocols, non-commutative ring learning with errors, post-quantum hash-based signature schemes, verified implementations of hash-based signatures, optimization of the extended rectangular MinRank attack, and quantum differential cryptanalysis.",
+      "points": [
+        {
+          "point": "Three new stealth address protocols, LWE SAP, Ring-LWE SAP, and Module-LWE SAP, have been developed to address the limitations of existing elliptic curve-based stealth address protocols, leveraging the LWE problem to ensure quantum-resistant privacy and security.",
+          "papers": [
+            {
+              "title": "Post-quantum stealth address protocols",
+              "year": 2026,
+              "url": "https://doi.org/10.1080/23742917.2025.2611820",
+              "key": "doi:10.1080/23742917.2025.2611820"
+            }
+          ]
+        },
+        {
+          "point": "A new variant, CLWE, combines the benefits of ring LWE and module LWE, allowing for non-commutative multiplication operations and a larger message space for error correction coding.",
+          "papers": [
+            {
+              "title": "Non-commutative Ring Learning with Errors from Cyclic Algebras",
+              "year": 2022,
+              "url": "https://doi.org/10.1007/s00145-022-09430-6",
+              "key": "doi:10.1007/s00145-022-09430-6"
+            }
+          ]
+        },
+        {
+          "point": "The proposed Syrga2 scheme offers a compromise between performance and signature size, making it suitable for various applications.",
+          "papers": [
+            {
+              "title": "Syrga2: Post-Quantum Hash-Based Signature Scheme",
+              "year": 2024,
+              "url": "https://doi.org/10.3390/computation12060125",
+              "key": "doi:10.3390/computation12060125"
+            }
+          ]
+        },
+        {
+          "point": "The implementation of XMSS is the first to be formally verified using EasyCrypt, providing a high level of assurance about its security properties.",
+          "papers": [
+            {
+              "title": "Completing the Chain: Verified Implementations of Hash-Based Signatures and Their Security",
+              "year": 2026,
+              "url": "https://doi.org/10.46586/tches.v2026.i3.958-981",
+              "key": "doi:10.46586/tches.v2026.i3.958-981"
+            }
+          ]
+        },
+        {
+          "point": "The rectangular MinRank attack can be optimized by varying the number of polynomials used in the MinRank condition, compromising the security of UOV and its variants.",
+          "papers": [
+            {
+              "title": "Optimization of the Extended Rectangular MinRank Attack against UOV and Its Variants",
+              "year": 2026,
+              "url": "https://doi.org/10.1587/transfun.2026cip0014",
+              "key": "doi:10.1587/transfun.2026cip0014"
+            }
+          ]
+        },
+        {
+          "point": "Various generic constructions of blockciphers are vulnerable to quantum attacks, including Simon-based attacks and the Bernstein-Vazirani algorithm.",
+          "papers": [
+            {
+              "title": "Quantum differential cryptanalysis based on Bernstein-Vazirani algorithm",
+              "year": 2024,
+              "url": "https://doi.org/10.1140/epjqt/s40507-024-00295-1",
+              "key": "doi:10.1140/epjqt/s40507-024-00295-1"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "standardized_algorithms",
       "name": "Standardized Post-Quantum Algorithms",
-      "nPapers": 0,
+      "nPapers": 12,
       "nFindings": 0,
       "overview": "",
       "points": [],
-      "status": "skipped_no_papers"
+      "status": "llm_failed"
     },
     {
       "id": "cryptanalysis",
       "name": "Cryptanalysis and Security Analysis",
-      "nPapers": 0,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "skipped_no_papers"
+      "nPapers": 16,
+      "nFindings": 78,
+      "overview": "This evidence digest covers key findings in the post-quantum cryptography topic area of cryptanalysis and security analysis, focusing on quantum cryptanalysis, side-channel attacks, and lattice-based cryptography schemes.",
+      "points": [
+        {
+          "point": "Quantum cryptanalysis on binary elliptic curves can reduce the number of qubits required for computing discrete logarithms to 7n+blog (n)c+9, where n is the number of elements in the field.",
+          "papers": [
+            {
+              "title": "Concrete quantum cryptanalysis of binary elliptic curves",
+              "year": 2020,
+              "url": "https://doi.org/10.46586/tches.v2021.i1.451-472",
+              "key": "doi:10.46586/tches.v2021.i1.451-472"
+            }
+          ]
+        },
+        {
+          "point": "Side-channel attacks on CRYSTALS-Dilithium can recover the private key in seconds or minutes with a 100% success rate, targeting the rejection sampling mechanism.",
+          "papers": [
+            {
+              "title": "Rejected Signatures’ Challenges Pose New Challenges: Key Recovery of CRYSTALS-Dilithium via Side-Channel Attacks",
+              "year": 2025,
+              "url": "https://doi.org/10.46586/tches.v2025.i4.817-847",
+              "key": "doi:10.46586/tches.v2025.i4.817-847"
+            }
+          ]
+        },
+        {
+          "point": "Dilithium's sensitivity analysis has been improved by classifying intermediate computations according to their physical security requirements, and new gadgets have been designed to enhance Dilithium's security against leakage attacks.",
+          "papers": [
+            {
+              "title": "Protecting Dilithium against Leakage: Revisited Sensitivity Analysis and Improved Implementations",
+              "year": 2023,
+              "url": "https://doi.org/10.46586/tches.v2023.i4.58-79",
+              "key": "doi:10.46586/tches.v2023.i4.58-79"
+            }
+          ]
+        },
+        {
+          "point": "A template-based approach can exploit intermediate value leakage in Dilithium, allowing attackers to predict the coefficients of the vector w and recover part of the secret key.",
+          "papers": [
+            {
+              "title": "Exploiting Intermediate Value Leakage in Dilithium: A Template-Based Approach",
+              "year": 2023,
+              "url": "https://doi.org/10.46586/tches.v2023.i4.188-210",
+              "key": "doi:10.46586/tches.v2023.i4.188-210"
+            }
+          ]
+        },
+        {
+          "point": "Low-cost countermeasures against side-channel attacks in Lattice-based Encryption can be broken with little overhead, while the Decapsulation Failure Check requires a more complex attack strategy.",
+          "papers": [
+            {
+              "title": "Defeating Low-Cost Countermeasures against Side-Channel Attacks in Lattice-based Encryption: A Case Study on Crystals-Kyber",
+              "year": 2024,
+              "url": "https://doi.org/10.46586/tches.v2024.i2.795-818",
+              "key": "doi:10.46586/tches.v2024.i2.795-818"
+            }
+          ]
+        },
+        {
+          "point": "Timing vulnerabilities in Kyber implementations can be exploited to recover secret keys within minutes or hours, highlighting the need for protection mechanisms.",
+          "papers": [
+            {
+              "title": "KyberSlash: Exploiting secret-dependent division timings in Kyber implementations",
+              "year": 2025,
+              "url": "https://doi.org/10.46586/tches.v2025.i2.209-234",
+              "key": "doi:10.46586/tches.v2025.i2.209-234"
+            }
+          ]
+        },
+        {
+          "point": "Fault attacks on Randomized CRYSTALS-Dilithium can recover the signing key with as few as 1024 faulty signatures, exploiting the possibility of correcting faulty signatures after signing.",
+          "papers": [
+            {
+              "title": "Correction Fault Attacks on Randomized CRYSTALS-Dilithium",
+              "year": 2024,
+              "url": "https://doi.org/10.46586/tches.v2024.i3.174-199",
+              "key": "doi:10.46586/tches.v2024.i3.174-199"
+            }
+          ]
+        },
+        {
+          "point": "A differential fault attack on Randomized & Deterministic Dilithium can be practically solved with lattice reduction techniques, requiring fewer fault injections in the deterministic case.",
+          "papers": [
+            {
+              "title": "From MLWE to RLWE: A Differential Fault Attack on Randomized & Deterministic Dilithium",
+              "year": 2023,
+              "url": "https://doi.org/10.46586/tches.v2023.i4.262-286",
+              "key": "doi:10.46586/tches.v2023.i4.262-286"
+            }
+          ]
+        },
+        {
+          "point": "A fault propagation attack on Side-Channel Protected LWE-based KEMs can extract sensitive information from masked implementations of LWE-based KEMs.",
+          "papers": [
+            {
+              "title": "Carry Your Fault: A Fault Propagation Attack on Side-Channel Protected LWE-based KEM",
+              "year": 2024,
+              "url": "https://doi.org/10.46586/tches.v2024.i2.844-869",
+              "key": "doi:10.46586/tches.v2024.i2.844-869"
+            }
+          ]
+        },
+        {
+          "point": "The ML-KEM standard has a non-tight security bound in the quantum random oracle model, which affects the composition of security bounds.",
+          "papers": [
+            {
+              "title": "The ML-KEM Gating Trichotomy: Three Independent Obstructions to Tight Fujisaki–Okamoto Proofs in the Quantum Random Oracle Model",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.25139187",
+              "key": "doi:10.5281/zenodo.25139187"
+            }
+          ]
+        },
+        {
+          "point": "CPA-secure KEMs are sufficient for constructing a secure TLS 1.3 handshake, even in the hybrid key exchange setting.",
+          "papers": [
+            {
+              "title": "On the Security and Efficiency of TLS 1.3 Handshake with Hybrid Key Exchange from CPA-Secure KEMs",
+              "year": 2025,
+              "url": "https://doi.org/10.3390/e27121242",
+              "key": "doi:10.3390/e27121242"
+            }
+          ]
+        },
+        {
+          "point": "Concrete attacks on the LWE problem can succeed for a smaller block size than expected, and the approximation factor may be significantly better than predicted by existing estimates.",
+          "papers": [
+            {
+              "title": "On the Concrete Security of LWE With Small Secret",
+              "year": 2024,
+              "url": "https://doi.org/10.1007/s44007-024-00111-3",
+              "key": "doi:10.1007/s44007-024-00111-3"
+            }
+          ]
+        },
+        {
+          "point": "A dimension-reducing transformation can be used to launch an attack on the GRLWE problem, which is a central object of study in post-quantum cryptography.",
+          "papers": [
+            {
+              "title": "On the Security of Group Ring Learning with Errors",
+              "year": 2025,
+              "url": "https://doi.org/10.62056/ahey76bm",
+              "key": "doi:10.62056/ahey76bm"
+            }
+          ]
+        },
+        {
+          "point": "KyFrog achieves a high security level by using a larger dimension and a small prime modulus, resulting in a large ciphertext size.",
+          "papers": [
+            {
+              "title": "KyFrog: A High-Security LWE-Based KEM Inspired by ML-KEM",
+              "year": 2025,
+              "url": "http://arxiv.org/abs/2512.06411",
+              "key": "doi:10.48550/arxiv.2512.06411"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "protocols_applications",
       "name": "Cryptographic Protocols and Applications",
-      "nPapers": 0,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "skipped_no_papers"
+      "nPapers": 26,
+      "nFindings": 128,
+      "overview": "This body of work covers the development and evaluation of post-quantum cryptography mechanisms for various applications, including secure communication, digital signatures, and blockchain frameworks.",
+      "points": [
+        {
+          "point": "Post-quantum cryptography is crucial to ensuring security in the face of emerging quantum computing threats, and the adoption of PQ key exchange mechanisms and digital signatures is essential.",
+          "papers": [
+            {
+              "title": "Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2611.27909v1",
+              "key": "arxiv_id:2611.27909"
+            },
+            {
+              "title": "Topo-Kyber: A Lightweight Post-Quantum Authenticated Key Exchange using Topological Data Analysis over Physical Channels",
+              "year": 2026,
+              "url": "https://doi.org/10.21203/rs.3.rs-9698022/v1",
+              "key": "doi:10.21203/rs.3.rs-9698022/v1"
+            },
+            {
+              "title": "Lightweight Hash-Based Post-Quantum Signature Scheme for Industrial Internet of Things",
+              "year": 2026,
+              "url": "https://doi.org/10.32604/cmc.2025.072887",
+              "key": "doi:10.32604/cmc.2025.072887"
+            }
+          ]
+        },
+        {
+          "point": "Hybrid post-quantum IKEv2 on embedded automotive platforms has been implemented and evaluated, demonstrating the feasibility of post-quantum cryptography on resource-constrained architectures.",
+          "papers": [
+            {
+              "title": "Post-Quantum PKI: A Survey of Applications and Benchmarking Practices",
+              "year": 2026,
+              "url": "https://doi.org/10.3390/cryptography10010011",
+              "key": "doi:10.3390/cryptography10010011"
+            },
+            {
+              "title": "Merkle Tree Certificate Post-Quantum PKI for Kubernetes and Cloud-Native 5G/B5G Core",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2604.04191",
+              "key": "doi:10.48550/arxiv.2604.04191"
+            },
+            {
+              "title": "Quantum Safe Public Key Infrastructure: Hybrid Classical PQC Certificate Chains and Migration Framework for Enterprise TLS",
+              "year": 2024,
+              "url": "https://doi.org/10.15662/ijeetr.2024.0604014",
+              "key": "doi:10.15662/ijeetr.2024.0604014"
+            }
+          ]
+        },
+        {
+          "point": "Post-quantum XML and SAML Single Sign-On protocols have been developed to protect sensitive personal data from quantum attackers, addressing the vulnerability of current XML signature and public key encryption standards.",
+          "papers": [
+            {
+              "title": "Network Impact of Post-Quantum Certificate Chain sizes on Time to First Byte in TLS Deployments",
+              "year": 2026,
+              "url": "https://arxiv.org/abs/2604.24869",
+              "key": "doi:10.48550/arxiv.2604.24869"
+            },
+            {
+              "title": "A Comprehensive Survey on Post-Quantum TLS",
+              "year": 2024,
+              "url": "https://doi.org/10.62056/ahee0iuc",
+              "key": "doi:10.62056/ahee0iuc"
+            },
+            {
+              "title": "Observability for Post-Quantum TLS Readiness: A Multi-Surface Evidence Framework",
+              "year": 2026,
+              "url": "https://arxiv.org/abs/2605.02978",
+              "key": "doi:10.48550/arxiv.2605.02978"
+            }
+          ]
+        },
+        {
+          "point": "PQ-MESH addresses the limitations of existing post-quantum key establishment protocols in mesh networks, but its design is constrained by the need to keep handshake messages within a single unfragmented packet.",
+          "papers": [
+            {
+              "title": "A Deniability Analysis of Signal’s Initial Handshake PQXDH",
+              "year": 2024,
+              "url": "https://doi.org/10.56553/popets-2024-0148",
+              "key": "doi:10.56553/popets-2024-0148"
+            },
+            {
+              "title": "A Post-Quantum End-to-End Secure Protocol for Instant Messaging Applications",
+              "year": 2026,
+              "url": "https://doi.org/10.3390/cryptography10030028",
+              "key": "doi:10.3390/cryptography10030028"
+            },
+            {
+              "title": "Harvest Now, Decrypt Later: A Time-Dependent Threat Model and Migration Framework for Post-Quantum Cryptography",
+              "year": 2026,
+              "url": "https://doi.org/10.13140/rg.2.2.21526.00325",
+              "key": "doi:10.13140/rg.2.2.21526.00325"
+            }
+          ]
+        },
+        {
+          "point": "Quantum-safe hybrid key exchanges with KEM-based authentication have been proposed, aiming to address the efficiency gap between post-quantum KEMs and digital signatures in large networks.",
+          "papers": [
+            {
+              "title": "Study of Post Quantum status of Widely Used Protocols",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2603.28728",
+              "key": "doi:10.48550/arxiv.2603.28728"
+            },
+            {
+              "title": "Hybrid Post-Quantum IKEv2 on Embedded Automotive Platforms: Design, Implementation, and Evaluation",
+              "year": 2026,
+              "url": "https://doi.org/10.3390/electronics15153340",
+              "key": "doi:10.3390/electronics15153340"
+            },
+            {
+              "title": "Post-quantum XML and SAML Single Sign-On",
+              "year": 2024,
+              "url": "http://dx.doi.org/10.56553/popets-2024-0128",
+              "key": "doi:10.56553/popets-2024-0128"
+            }
+          ]
+        },
+        {
+          "point": "PQ-Lattice: A Lattice-Based Post-Quantum Authentication Protocol for Decentralized IoT Systems has been developed, demonstrating scalability and real-world applicability in different IoT domains.",
+          "papers": [
+            {
+              "title": "Keys Too Large to Share: Post-Quantum Key Establishment Without a Coordination Server",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.21775667",
+              "key": "doi:10.5281/zenodo.21775667"
+            },
+            {
+              "title": "Quantum-safe hybrid key exchanges with KEM-based authentication",
+              "year": 2025,
+              "url": "https://doi.org/10.1140/epjqt/s40507-025-00425-3",
+              "key": "doi:10.1140/epjqt/s40507-025-00425-3"
+            },
+            {
+              "title": "PQ-Lattice: A Lattice-Based Post-Quantum Authentication Protocol for Decentralized IoT Systems",
+              "year": 2025,
+              "url": "https://doi.org/10.31449/inf.v49i35.12156",
+              "key": "doi:10.31449/inf.v49i35.12156"
+            }
+          ]
+        },
+        {
+          "point": "Designing Quantum-Resilient Blockchain Frameworks has proposed using post-Quantum Cryptography and Quantum Key Distribution to enhance blockchain security, balancing security with performance.",
+          "papers": [
+            {
+              "title": "Designing Quantum-Resilient Blockchain Frameworks: Enhancing Transactional Security with Quantum Algorithms in Decentralized Ledgers",
+              "year": 2025,
+              "url": "https://doi.org/10.14569/ijacsa.2025.0160462",
+              "key": "doi:10.14569/ijacsa.2025.0160462"
+            },
+            {
+              "title": "ZeroTrustEdu: A Lightweight Post-Quantum Cryptography Framework with Adaptive Trust Scoring for Secure Cloud-IoT E-Learning Platforms",
+              "year": 2026,
+              "url": "https://doi.org/10.3390/electronics15102132",
+              "key": "doi:10.3390/electronics15102132"
+            },
+            {
+              "title": "Securing the future internet of things with post‐quantum cryptography",
+              "year": 2021,
+              "url": "https://doi.org/10.1002/spy2.200",
+              "key": "doi:10.1002/spy2.200"
+            }
+          ]
+        },
+        {
+          "point": "ZeroTrustEdu: A Lightweight Post-Quantum Cryptography Framework with Adaptive Trust Scoring has been developed, achieving significant reductions in key encapsulation latency and energy consumption.",
+          "papers": [
+            {
+              "title": "Lightweight and Efficient Post Quantum Key Encapsulation Mechanism Based on Q-Problem",
+              "year": 2025,
+              "url": "https://doi.org/10.3390/electronics14040728",
+              "key": "doi:10.3390/electronics14040728"
+            },
+            {
+              "title": "On The Multi-target Security of Post-Quantum Key Encapsulation Mechanisms",
+              "year": 2026,
+              "url": "https://doi.org/10.62056/a63zl83y6",
+              "key": "doi:10.62056/a63zl83y6"
+            },
+            {
+              "title": "Spinel: A Post-Quantum Signature Scheme Based on $\\mathrm{SL}_n(\\mathbb{F}_p)$ Hashing",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2602.09882",
+              "key": "doi:10.48550/arxiv.2602.09882"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "hybrid_cryptography",
       "name": "Hybrid Cryptography",
-      "nPapers": 0,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "skipped_no_papers"
+      "nPapers": 10,
+      "nFindings": 49,
+      "overview": "This body of work covers hybrid cryptography, a post-quantum cryptography topic area that combines classical and post-quantum primitives to provide defense-in-depth against both known and unknown cryptanalytic advances.",
+      "points": [
+        {
+          "point": "A novel proof technique for a hybrid key exchange protocol has been proposed, demonstrating practicality of authentication within hybrid key exchange.",
+          "papers": [
+            {
+              "title": "Quantum-safe hybrid key exchanges with KEM-based authentication",
+              "year": 2025,
+              "url": "https://doi.org/10.1140/epjqt/s40507-025-00425-3",
+              "key": "doi:10.1140/epjqt/s40507-025-00425-3"
+            }
+          ]
+        },
+        {
+          "point": "A hybrid post-quantum cryptographic model for multi-file cloud storage has been proposed, combining classical and post-quantum primitives to provide defense-in-depth against both known and unknown cryptanalytic advances.",
+          "papers": [
+            {
+              "title": "A Commitment-Based Hybrid Post-Quantum Cryptographic Model for Multi-File Cloud Storage",
+              "year": 2026,
+              "url": "https://arxiv.org/abs/2608.13138",
+              "key": "doi:10.48550/arxiv.2608.13138"
+            }
+          ]
+        },
+        {
+          "point": "A hybrid framework for secure and scalable next-generation networks has been proposed, integrating post-quantum algorithms with classical primitives to provide a layered security architecture.",
+          "papers": [
+            {
+              "title": "HYBRID POST-QUANTUM CRYPTOGRAPHIC FRAMEWORK FOR SECURE AND SCALABLE NEXT-GENERATION NETWORKS",
+              "year": 2026,
+              "url": "https://doi.org/10.56726/irjmets100540",
+              "key": "doi:10.56726/irjmets100540"
+            }
+          ]
+        },
+        {
+          "point": "A hybrid KEM (Key Encapsulation Mechanism) that combines X25519 and ML-KEM-768 for improved efficiency and security has been proposed, achieving 128-bit security.",
+          "papers": [
+            {
+              "title": "X-Wing",
+              "year": 2024,
+              "url": "https://doi.org/10.62056/a3qj89n4e",
+              "key": "doi:10.62056/a3qj89n4e"
+            }
+          ]
+        },
+        {
+          "point": "A generic validation of the dual PRF assumption has been provided, demonstrating the achievability of security under standard assumptions.",
+          "papers": [
+            {
+              "title": "Symmetric and Dual PRFs from Standard Assumptions: A Generic Validation of a Prevailing Assumption",
+              "year": 2024,
+              "url": "http://dx.doi.org/10.1007/s00145-024-09513-6",
+              "key": "doi:10.1007/s00145-024-09513-6"
+            }
+          ]
+        },
+        {
+          "point": "A combiner for transcript-bound hybrid post-quantum key establishment protocols has been defined, providing a strong-link security bound for its security.",
+          "papers": [
+            {
+              "title": "Transcript-Bound Combiners for Downgrade-Resilient Hybrid Post-Quantum Key Establishment: Definition, Proof, and Embedded-Device Cost",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2609.21273v1",
+              "key": "arxiv_id:2609.21273"
+            }
+          ]
+        },
+        {
+          "point": "A risk-aware crypto-agility framework for post-quantum secure communication has been proposed, integrating six criteria to evaluate post-quantum migration readiness.",
+          "papers": [
+            {
+              "title": "RACAF-PQC: A Risk-Aware Crypto-Agility Framework for Post-Quantum Secure Communication with Experimental Validation of Security, Performance and Migration Decisions",
+              "year": 2025,
+              "url": "https://ijrt.org/j/article/view/1822",
+              "key": "content_hash:dad6d0edf7e490beb37f4812f90313e54f2b2089ed14998deeb93c618cb379c5"
+            }
+          ]
+        },
+        {
+          "point": "A suite of challenges for quantum cryptanalysis has been designed, providing a clear and measurable progression from 6 to 256 bits.",
+          "papers": [
+            {
+              "title": "Brace for impact: ECDLP challenges for quantum cryptanalysis",
+              "year": 2025,
+              "url": "https://arxiv.org/abs/2508.14011",
+              "key": "doi:10.48550/arxiv.2508.14011"
+            }
+          ]
+        },
+        {
+          "point": "A new security model for hybrid key exchange protocols has been introduced, capturing adversarial access to both the combined key and individual ingredient keys.",
+          "papers": [
+            {
+              "title": "Split-key PRFs and Extended Hybrid Security for KEM Combiners",
+              "year": 2026,
+              "url": "https://doi.org/10.62056/ah890lmol",
+              "key": "doi:10.62056/ah890lmol"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "implementation_performance",
       "name": "Implementation and Performance",
-      "nPapers": 0,
+      "nPapers": 16,
       "nFindings": 0,
       "overview": "",
       "points": [],
-      "status": "skipped_no_papers"
+      "status": "llm_failed"
     },
     {
       "id": "migration_agility",
       "name": "PQC Migration and Crypto-Agility",
-      "nPapers": 0,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "skipped_no_papers"
+      "nPapers": 11,
+      "nFindings": 51,
+      "overview": "This body of work covers post-quantum cryptography migration and crypto-agility, focusing on the challenges and opportunities of transitioning to quantum-resistant cryptography.",
+      "points": [
+        {
+          "point": "A lightweight post-quantum cryptography framework, ZeroTrustEdu, achieves significant reductions in key encapsulation latency, communication overheads, and energy consumption compared to traditional cryptographic primitives.",
+          "papers": [
+            {
+              "title": "ZeroTrustEdu: A Lightweight Post-Quantum Cryptography Framework with Adaptive Trust Scoring for Secure Cloud-IoT E-Learning Platforms",
+              "year": 2026,
+              "url": "https://doi.org/10.3390/electronics15102132",
+              "key": "doi:10.3390/electronics15102132"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "research_directions",
       "name": "Research and Emerging Directions",
-      "nPapers": 0,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "skipped_no_papers"
+      "nPapers": 11,
+      "nFindings": 52,
+      "overview": "This evidence digest covers research and emerging directions in post-quantum cryptography, focusing on vulnerabilities, quantum-resistant cryptography, and formal verification.",
+      "points": [
+        {
+          "point": "The HAWK signature scheme is vulnerable to power analysis attacks due to its discrete Gaussian sampler, allowing for linear information about the private key.",
+          "papers": [
+            {
+              "title": "A Not So Discrete Sampler: Power Analysis Attacks on HAWK signature scheme",
+              "year": 2024,
+              "url": "https://doi.org/10.46586/tches.v2024.i4.156-178",
+              "key": "doi:10.46586/tches.v2024.i4.156-178"
+            }
+          ]
+        },
+        {
+          "point": "The ZK-STARK algorithm provides secure data transmission without revealing content, enabling scalability, transparency, and resistance to quantum attacks.",
+          "papers": [
+            {
+              "title": "ZK-STARK: Mathematical Foundations and Applications in Blockchain Supply Chain Privacy",
+              "year": 2025,
+              "url": "https://doi.org/10.2478/cait-2025-0001",
+              "key": "doi:10.2478/cait-2025-0001"
+            }
+          ]
+        },
+        {
+          "point": "zk-SNARKs have gained interest for scaling blockchain throughput and providing secure transactions, with promising innovations like zk-STARKs and recursive SNARKs.",
+          "papers": [
+            {
+              "title": "A Review of zk-SNARKs",
+              "year": 2022,
+              "url": "http://arxiv.org/abs/2202.06877",
+              "key": "doi:10.48550/arxiv.2202.06877"
+            }
+          ]
+        },
+        {
+          "point": "A hybrid hash framework for post-quantum secure zero knowledge identification provides a practical solution for safeguarding authentication systems against quantum-capable adversaries.",
+          "papers": [
+            {
+              "title": "A hybrid hash framework for post quantum secure zero knowledge identification",
+              "year": 2025,
+              "url": "https://doi.org/10.1038/s41598-025-26117-7",
+              "key": "doi:10.1038/s41598-025-26117-7"
+            }
+          ]
+        },
+        {
+          "point": "The QMPC framework combines quantum-resistant cryptography with collaborative AI models to provide a secure solution for multiparty computation in AI.",
+          "papers": [
+            {
+              "title": "Quantum Secure Multiparty Computation for Privacy-Preserving AI",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.23976989",
+              "key": "doi:10.5281/zenodo.23976989"
+            }
+          ]
+        },
+        {
+          "point": "The QS-BFT framework combines QKD with a multilinear hash function family to introduce the MH-USS scheme, which is provably unforgeable and non-repudiable.",
+          "papers": [
+            {
+              "title": "QuantumShield: A Quantum-Secured Blockchain Consensus Framework (QS-BFT) for Next-Generation Consumer Applications",
+              "year": 2026,
+              "url": "https://doi.org/10.21203/rs.3.rs-9084418/v1",
+              "key": "doi:10.21203/rs.3.rs-9084418/v1"
+            }
+          ]
+        },
+        {
+          "point": "Formal verification tools have been improved to handle the scale and optimizations of post-quantum cryptography, demonstrating the feasibility of high-assurance post-quantum cryptography.",
+          "papers": [
+            {
+              "title": "Formally verifying Kyber: Episode IV: Implementation correctness",
+              "year": 2023,
+              "url": "https://doi.org/10.46586/tches.v2023.i3.164-193",
+              "key": "doi:10.46586/tches.v2023.i3.164-193"
+            }
+          ]
+        },
+        {
+          "point": "ShannonProver uses a two-phase approach to automate formal cryptographic proofs, reducing the time and effort required to develop and verify proofs.",
+          "papers": [
+            {
+              "title": "ShannonProver: Towards Automating Formal Cryptographic Proofs",
+              "year": 2026,
+              "url": "https://arxiv.org/abs/2607.02847",
+              "key": "doi:10.48550/arxiv.2607.02847"
+            }
+          ]
+        },
+        {
+          "point": "A formal verification of the correctness of ML-KEM-768 in a ROM/CBD abstraction has obtained a certified upper bound for the decryption failure probability.",
+          "papers": [
+            {
+              "title": "Dependency-Aware ROM/CBD Correctness Bounds for ML-KEM-768 at the Heuristic Failure Scale",
+              "year": 2026,
+              "url": "https://arxiv.org/abs/2609.09983",
+              "key": "doi:10.48550/arxiv.2609.09983"
+            }
+          ]
+        },
+        {
+          "point": "The proposed identity-based TLS protocol uses a threshold Private Key Generator to instantiate the identity-based PKI framework.",
+          "papers": [
+            {
+              "title": "Post-Quantum Identity-Based TLS for 5G Service-Based Architecture and Cloud-Native Infrastructure",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2602.04238",
+              "key": "doi:10.48550/arxiv.2602.04238"
+            }
+          ]
+        },
+        {
+          "point": "The modular reduction algorithm provides asymptotically faster homomorphic modular reduction compared to existing approaches.",
+          "papers": [
+            {
+              "title": "Modular Reduction in CKKS",
+              "year": 2025,
+              "url": "https://doi.org/10.62056/aevur-iuc",
+              "key": "doi:10.62056/aevur-iuc"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     }
   ]
 }

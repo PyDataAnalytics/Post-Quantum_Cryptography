@@ -46,7 +46,7 @@ def _parse_json(s):
 
 
 class OllamaClient:
-    def __init__(self, model, host, timeout=240):
+    def __init__(self, model, host, timeout=1800):
         self.model, self.host, self.timeout = model, host.rstrip("/"), timeout
 
     def complete(self, prompt):

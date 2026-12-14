@@ -57,7 +57,7 @@ class LLMClient:
     """One interface for the language model. Ollama implementation.
     To add an API backend later, implement a class with the same .complete(prompt)."""
 
-    def __init__(self, model, base_url="http://localhost:11434", timeout=240):
+    def __init__(self, model, base_url="http://localhost:11434", timeout=1800):
         self.model = model
         self.base_url = base_url.rstrip("/")
         self.timeout = timeout
