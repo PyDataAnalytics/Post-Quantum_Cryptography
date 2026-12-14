@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "model": "llama3.2:3b",
   "self_hosted": true,
-  "generated_at": "2026-12-14T22:26:11.069824+00:00",
+  "generated_at": "2026-12-14T23:40:04.243618+00:00",
   "categories": [
     {
       "id": "quantum_fundamentals",
       "name": "Quantum Computing Fundamentals",
       "nPapers": 23,
       "nFindings": 102,
-      "overview": "This evidence digest covers key findings in the post-quantum cryptography topic area \"Quantum Computing Fundamentals\", focusing on quantum computing fundamentals, quantum error correction, and quantum algorithms.",
+      "overview": "This evidence digest covers key findings in the post-quantum cryptography topic area \"Quantum Computing Fundamentals\", focusing on quantum computing fundamentals, fault-tolerant quantum computation, and quantum-resistant cryptography.",
       "points": [
         {
-          "point": "Researchers have successfully demonstrated the creation of the GKP state, a type of quantum error correction code, without any loss corrections, which is a significant achievement.",
+          "point": "Researchers have developed a GKP state, a type of quantum error correction code, to mitigate errors in quantum computing by adding redundancy to the system. This allows for large-scale quantum computing and interconnections.",
           "papers": [
             {
               "title": "Logical states for fault-tolerant quantum computation with propagating light",
@@ -23,169 +23,8 @@
           ]
         },
         {
-          "point": "Fault-tolerant quantum computation has been demonstrated on a neutral atom processor with 256 qubits, achieving better-than-physical error rates.",
-          "papers": [
-            {
-              "title": "Fault-tolerant quantum computation with a neutral atom processor",
-              "year": 2024,
-              "url": "http://arxiv.org/abs/2411.11822",
-              "key": "doi:10.48550/arxiv.2411.11822"
-            }
-          ]
-        },
-        {
-          "point": "New paradigms are needed to address the challenges of fault-tolerant quantum computation, including the need for more efficient error correction and the development of new fault-tolerant protocols.",
-          "papers": [
-            {
-              "title": "Opportunities and Challenges in Fault-Tolerant Quantum Computation",
-              "year": 2022,
-              "url": "http://arxiv.org/abs/2210.15844",
-              "key": "doi:10.48550/arxiv.2210.15844"
-            }
-          ]
-        },
-        {
-          "point": "The yoked surface codes require fewer physical qubits per logical qubit than standard surface codes, making them more suitable for large-scale quantum computers.",
-          "papers": [
-            {
-              "title": "Yoked surface codes",
-              "year": 2025,
-              "url": "https://doi.org/10.1038/s41467-025-59714-1",
-              "key": "doi:10.1038/s41467-025-59714-1"
-            }
-          ]
-        },
-        {
-          "point": "The GKP state has potential applications in quantum teleportation, which is a technology that enables the transfer of quantum information from one location to another.",
-          "papers": [
-            {
-              "title": "Logical states for fault-tolerant quantum computation with propagating light",
-              "year": 2024,
-              "url": "https://doi.org/10.1126/science.adk7560",
-              "key": "doi:10.1126/science.adk7560"
-            }
-          ]
-        },
-        {
-          "point": "The yoked surface codes have a high coding rate and low-density parity checks, which enable fast and reliable quantum computations.",
-          "papers": [
-            {
-              "title": "Yoked surface codes",
-              "year": 2025,
-              "url": "https://doi.org/10.1038/s41467-025-59714-1",
-              "key": "doi:10.1038/s41467-025-59714-1"
-            }
-          ]
-        },
-        {
-          "point": "Increasing the number of physical qubits can lead to improved performance in quantum computing applications, as long as the density of errors is sufficiently low.",
-          "papers": [
-            {
-              "title": "Suppressing quantum errors by scaling a surface code logical qubit",
-              "year": 2023,
-              "url": "https://doi.org/10.1038/s41586-022-05434-1",
-              "key": "doi:10.1038/s41586-022-05434-1"
-            }
-          ]
-        },
-        {
-          "point": "Arbitrary quantum state preparation can be achieved using a constant-depth circuit with 31 layers of intermediate measurements.",
-          "papers": [
-            {
-              "title": "Constant-Depth Quantum Circuits for Arbitrary Quantum State Preparation via Measurement and Feedback",
-              "year": 2025,
-              "url": "http://arxiv.org/abs/2503.16208",
-              "key": "doi:10.48550/arxiv.2503.16208"
-            }
-          ]
-        },
-        {
-          "point": "The T-count of a general Clifford+T circuit is at least NP-hard, which is a significant result in the field of quantum computing.",
-          "papers": [
-            {
-              "title": "Optimising quantum circuits is generally hard",
-              "year": 2023,
-              "url": "http://arxiv.org/abs/2310.05958",
-              "key": "doi:10.48550/arxiv.2310.05958"
-            }
-          ]
-        },
-        {
-          "point": "Deterministic algorithms for the hidden subgroup problem have been developed, achieving the same asymptotic worst-case query complexity as the optimal randomized algorithm.",
-          "papers": [
-            {
-              "title": "Deterministic algorithms for the hidden subgroup problem",
-              "year": 2022,
-              "url": "https://doi.org/10.26421/qic22.9-10-3",
-              "key": "doi:10.26421/qic22.9-10-3"
-            }
-          ]
-        },
-        {
-          "point": "Shor's algorithm can be disrupted by a small amount of noise, making it unreliable.",
-          "papers": [
-            {
-              "title": "Shor’s algorithm does not factor large integers in the presence of noise",
-              "year": 2024,
-              "url": "https://doi.org/10.1007/s11432-023-3961-3",
-              "key": "doi:10.1007/s11432-023-3961-3"
-            }
-          ]
-        },
-        {
-          "point": "Coherence is the quantum resource that determines the performance of Shor's algorithm.",
-          "papers": [
-            {
-              "title": "Coherence as a Resource for Shor’s Algorithm",
-              "year": 2022,
-              "url": "https://doi.org/10.1103/physrevlett.129.120501",
-              "key": "doi:10.1103/physrevlett.129.120501"
-            }
-          ]
-        },
-        {
-          "point": "The periodicity of the modular exponentiation can be predicted for certain bases, but not for others.",
-          "papers": [
-            {
-              "title": "Realization of a scalable Shor algorithm",
-              "year": 2016,
-              "url": "https://doi.org/10.1126/science.aad9480",
-              "key": "doi:10.1126/science.aad9480"
-            }
-          ]
-        },
-        {
-          "point": "The cost of Grover's algorithm on symmetric primitives can be reduced by employing logarithmic-depth quantum adders and pairing inverse PGTs with only additional T gates.",
-          "papers": [
-            {
-              "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
-              "year": 2026,
-              "url": "https://arxiv.org/abs/2611.41529",
-              "key": "doi:10.48550/arxiv.2611.41529"
-            }
-          ]
-        },
-        {
-          "point": "Post-quantum cryptography offers algorithmic solutions to mitigate the threat posed by quantum computers.",
-          "papers": [
-            {
-              "title": "Quantum-Resistant Cryptography",
-              "year": 2021,
-              "url": "http://arxiv.org/abs/2112.00399",
-              "key": "doi:10.48550/arxiv.2112.00399"
-            }
-          ]
-        },
-        {
-          "point": "Quantum-resistant architectures and post-quantum cryptographic techniques are essential to offset the threat posed by quantum computing and ensure the security of blockchain networks.",
-          "papers": [
-            {
-              "title": "A Comprehensive Review of Quantum-Resistant Architectures for Blockchain Security",
-              "year": 2026,
-              "url": "https://doi.org/10.3390/sci8020047",
-              "key": "doi:10.3390/sci8020047"
-            }
-          ]
+          "point": "{",
+          "papers": []
         }
       ],
       "status": "ok"
@@ -1021,44 +860,87 @@
       "name": "Implementation and Performance",
       "nPapers": 16,
       "nFindings": 75,
-      "overview": "This evidence digest covers key findings on post-quantum cryptography implementation and performance, including various cryptographic algorithms and their efficiency, security, and scalability.",
+      "overview": "This evidence digest covers key findings on the implementation and performance of post-quantum cryptography, including TLS, key encapsulation mechanisms, digital signatures, and side-channel secure implementations.",
       "points": [
         {
-          "point": "Several post-quantum cryptographic algorithms have been optimized for efficiency and security, including Kyber, Dilithium, and CRYSTALS-Kyber, which have achieved significant speedups and reductions in area-time product efficiencies.",
+          "point": "Several post-quantum TLS handshake proposals have been identified, with some proven insecure over time and others considered secure according to current research.",
+          "papers": [
+            {
+              "title": "A Comprehensive Survey on Post-Quantum TLS",
+              "year": 2024,
+              "url": "https://doi.org/10.62056/ahee0iuc",
+              "key": "doi:10.62056/ahee0iuc"
+            }
+          ]
+        },
+        {
+          "point": "A masked implementation of Kyber has been demonstrated, providing protection against side-channel attacks and achieving performance results comparable to unprotected implementations.",
+          "papers": [
+            {
+              "title": "Masking Kyber: First- and Higher-Order Implementations",
+              "year": 2021,
+              "url": "https://doi.org/10.46586/tches.v2021.i4.173-214",
+              "key": "doi:10.46586/tches.v2021.i4.173-214"
+            }
+          ]
+        },
+        {
+          "point": "A unified high-level architecture has been developed for Kyber and Dilithium, resulting in improved performance and reduced code size.",
           "papers": [
             {
               "title": "Optimized Hardware-Software Co-Design for Kyber and Dilithium on RISC-V SoC FPGA",
               "year": 2024,
               "url": "https://doi.org/10.46586/tches.v2024.i3.99-135",
               "key": "doi:10.46586/tches.v2024.i3.99-135"
-            },
+            }
+          ]
+        },
+        {
+          "point": "A post-quantum ML-KEM hardware accelerator has been designed, achieving the lowest normalized area-time product across all ML-KEM levels.",
+          "papers": [
+            {
+              "title": "KEM-22: An Efficient Post-Quantum ML-KEM Hardware Accelerator on 22-nm ASIC",
+              "year": 2025,
+              "url": "https://doi.org/10.1109/jiot.2025.3635477",
+              "key": "doi:10.1109/jiot.2025.3635477"
+            }
+          ]
+        },
+        {
+          "point": "A high-performance accelerator for Kyber has been proposed, achieving significant speedups and reductions in DSP.",
+          "papers": [
             {
               "title": "HPKA: A High-Performance CRYSTALS-Kyber Accelerator Exploring Efficient Pipelining",
               "year": 2023,
               "url": "https://doi.org/10.1109/tc.2023.3296899",
               "key": "doi:10.1109/tc.2023.3296899"
-            },
-            {
-              "title": "Evaluating Post-Quantum Cryptographic Algorithms on Resource-Constrained Devices",
-              "year": 2025,
-              "url": "http://arxiv.org/abs/2507.08312",
-              "key": "doi:10.48550/arxiv.2507.08312"
             }
           ]
         },
         {
-          "point": "A unified high-level architecture has been developed for Kyber and Dilithium, and dedicated modular multipliers have been designed to explore their distinctive features, resulting in improved performance and reduced code size.",
+          "point": "A secure and scalable CRYSTALS-Kyber cryptosystem has been developed, achieving a speedup of up to 6 times over state-of-the-art software implementations.",
           "papers": [
             {
-              "title": "Optimized Hardware-Software Co-Design for Kyber and Dilithium on RISC-V SoC FPGA",
-              "year": 2024,
-              "url": "https://doi.org/10.46586/tches.v2024.i3.99-135",
-              "key": "doi:10.46586/tches.v2024.i3.99-135"
+              "title": "Kyress: a secure, scalable, and resource-efficient CRYSTALS-Kyber cryptosystem for low-cost embedded devices",
+              "year": 2026,
+              "url": "https://doi.org/10.1007/s11227-025-08178-7",
+              "key": "doi:10.1007/s11227-025-08178-7"
             }
           ]
         },
         {
-          "point": "A compact post-quantum signature scheme called VERSO has been proposed, which achieves compact signatures with a size range of 344-884 bytes and uses verifier-managed state to eliminate the need for signer state.",
+          "point": "An isogeny-based digital signature scheme has been proposed, offering enhanced efficiency and security.",
+          "papers": [
+            {
+              "title": "A Novel Isogeny-Based Digital Signature Scheme with Enhanced Efficiency and Security",
+              "year": 2025,
+              "url": "https://doi.org/10.47839/ijc.24.3.4184",
+              "key": "doi:10.47839/ijc.24.3.4184"
+            }
+          ]
+        },
+        {
+          "point": "A compact post-quantum signature scheme has been developed, achieving compact signatures with a size range of 344-884 bytes.",
           "papers": [
             {
               "title": "VERSO: Compact Post-Quantum Signatures from Verifier-Managed State",
@@ -1069,7 +951,7 @@
           ]
         },
         {
-          "point": "The performance of post-quantum cryptographic algorithms has been evaluated on general-purpose CPUs, with lattice-based schemes exhibiting the lowest computational cost and code-based schemes incurring higher overhead.",
+          "point": "The performance of post-quantum signatures and key encapsulation mechanisms has been benchmarked on general-purpose CPUs, revealing variations in computational cost.",
           "papers": [
             {
               "title": "Benchmarking Post-Quantum Signatures and KEMs on General-Purpose CPUs Using a TCP Client–Server Testbed",
@@ -1080,7 +962,7 @@
           ]
         },
         {
-          "point": "A cross-layer approach has been proposed to optimize the sampling algorithm in HQC, which outperforms previous implementations and reduces latency by a factor of 24 compared to the original algorithm.",
+          "point": "A cross-layer approach has been proposed to optimize the sampling algorithm in HQC, reducing latency by a factor of 24.",
           "papers": [
             {
               "title": "Efficient Hardware Implementation of Constant Time Sampling for HQC",
@@ -1091,7 +973,7 @@
           ]
         },
         {
-          "point": "A symbolic binary analyzer tool called Binsec/Rel has been developed to identify incorrect uses of volatile data pointers for secret-erasure, highlighting the importance of reasoning at the binary level.",
+          "point": "A symbolic binary analyzer has been developed to identify incorrect uses of volatile data pointers for secret-erasure.",
           "papers": [
             {
               "title": "Binsec/Rel: Symbolic Binary Analyzer for Security with Applications to Constant-Time and Secret-Erasure",
@@ -1102,7 +984,7 @@
           ]
         },
         {
-          "point": "A triple-word arithmetic method has been proposed for the Falcon digital signature scheme, which maintains the security guarantees of Falcon while enabling deployment on devices with single-precision floating-point units.",
+          "point": "A triple-word arithmetic method has been proposed for Falcon, enabling deployment on devices with single-precision floating-point units.",
           "papers": [
             {
               "title": "TWFalcon: Triple-Word Arithmetic for Falcon",
@@ -1113,7 +995,7 @@
           ]
         },
         {
-          "point": "A high-order masking gadget has been designed to reduce the cost of the Gaussian sampler in FrodoKEM by at least 82% and the number of random generations by at least 69% compared to previous approaches.",
+          "point": "A high-order masking gadget has been designed for FrodoKEM's CDT-Based Gaussian Sampler, reducing the cost of the sampler by at least 82%.",
           "papers": [
             {
               "title": "Efficient High-Order Masking of FrodoKEM’s CDT-Based Gaussian Sampler",
@@ -1124,7 +1006,18 @@
           ]
         },
         {
-          "point": "The performance of post-quantum cryptographic algorithms has been evaluated on resource-constrained devices, with CRYSTALS-Kyber providing the best trade-off across performance metrics.",
+          "point": "The performance of post-quantum cryptography algorithms has been evaluated, highlighting the importance of selecting secure and efficient ciphers.",
+          "papers": [
+            {
+              "title": "Performance Analysis of Post-Quantum Cryptography Algorithms for Digital Signature",
+              "year": 2024,
+              "url": "https://doi.org/10.3390/app14124994",
+              "key": "doi:10.3390/app14124994"
+            }
+          ]
+        },
+        {
+          "point": "The implementation of post-quantum cryptographic algorithms on resource-constrained devices has been evaluated, revealing trade-offs between performance and security.",
           "papers": [
             {
               "title": "Evaluating Post-Quantum Cryptographic Algorithms on Resource-Constrained Devices",
@@ -1135,7 +1028,7 @@
           ]
         },
         {
-          "point": "A drop-in KEM replacement for client signatures in post-quantum SSH has been proposed, which is competitive with compact signature-based authentication under representative network settings.",
+          "point": "A drop-in KEM replacement for client signatures in post-quantum SSH has been proposed, reducing median handshake latency by up to 10%.",
           "papers": [
             {
               "title": "A Drop-in KEM Replacement for Client Signatures in Post-Quantum SSH",
@@ -1156,7 +1049,7 @@
       "overview": "This body of work covers post-quantum cryptography migration and crypto-agility, focusing on the challenges and opportunities of transitioning to quantum-resistant cryptography.",
       "points": [
         {
-          "point": "A post-quantum cryptography framework, ZeroTrustEdu, achieves significant reductions in key encapsulation latency, communication overheads, and energy consumption compared to traditional cryptographic primitives.",
+          "point": "A post-quantum cryptography framework called ZeroTrustEdu achieves significant reductions in key encapsulation latency, communication overheads, and energy consumption compared to traditional cryptographic primitives like RSA and ECC, and ensures post-quantum security guarantees through the use of NIST-standardized cryptographic protocols.",
           "papers": [
             {
               "title": "ZeroTrustEdu: A Lightweight Post-Quantum Cryptography Framework with Adaptive Trust Scoring for Secure Cloud-IoT E-Learning Platforms",
@@ -1165,10 +1058,6 @@
               "key": "doi:10.3390/electronics15102132"
             }
           ]
-        },
-        {
-          "point": "point",
-          "papers": []
         }
       ],
       "status": "ok"
