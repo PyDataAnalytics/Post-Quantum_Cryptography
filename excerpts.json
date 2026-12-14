@@ -1,6 +1,697 @@
 {
   "schema_version": "1.0",
-  "model": null,
-  "generated_at": null,
-  "excerpts": {}
+  "model": "llama3.2:3b",
+  "generated_at": "2026-12-14T17:09:10.301513+00:00",
+  "excerpts": {
+    "doi:10.1126/science.adk7560": {
+      "key": "doi:10.1126/science.adk7560",
+      "title": "Logical states for fault-tolerant quantum computation with propagating light",
+      "source_url": "https://arxiv.org/pdf/2309.02306",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:28:22.342244+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have successfully demonstrated the creation of a Gottesman-Kitaev-Preskill (GKP) state in an optical oscillator, which is a promising platform for large-scale quantum computing and fault-tolerant quantum processing. This achievement marks a significant step towards the development of a practical quantum computer.",
+        "key_findings": [
+          "The GKP state is a type of quantum error correction code that can mitigate errors in quantum computing by adding redundancy to the system.",
+          "The researchers used a propagating wave system to create the GKP state, which allows for large-scale quantum computing and interconnections.",
+          "The GKP state has a periodic grid structure in both quadratures, making it suitable for detections and corrections of small loss and displacement errors.",
+          "The researchers demonstrated the creation of the GKP state without any loss corrections, which is a significant achievement.",
+          "The GKP state has potential applications in quantum teleportation, which is a technology that enables the transfer of quantum information from one location to another."
+        ],
+        "methods": "The researchers used an optical system with near-ideal loss-free beam splitters and near-unit efficiency homodyne detectors to create the GKP state.",
+        "topic_relevance": "This research is highly relevant to the topic of post-quantum cryptography, as it explores the development of a practical quantum computer and fault-tolerant quantum processing, which are critical components of post-quantum cryptography.",
+        "limitations": "The researchers noted that the scalability of the GKP state is limited by the need for non-linear operations, which can be challenging to implement."
+      }
+    },
+    "doi:10.48550/arxiv.2411.11822": {
+      "key": "doi:10.48550/arxiv.2411.11822",
+      "title": "Fault-tolerant quantum computation with a neutral atom processor",
+      "source_url": "https://arxiv.org/pdf/2411.11822",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:30:18.972401+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have successfully demonstrated fault-tolerant quantum computation on a neutral atom processor with 256 qubits, achieving better-than-physical error rates. This breakthrough has significant implications for the development of reliable and efficient quantum processors.",
+        "key_findings": [
+          "The researchers successfully demonstrated fault-tolerant quantum computation on a neutral atom processor with 256 qubits, achieving better-than-physical error rates.",
+          "The processor was able to entangle 24 logical qubits encoded into 48 atoms, and implement the Bernstein-Vazirani algorithm with up to 28 logical qubits encoded into 112 atoms.",
+          "The results show that the neutral atom processor has promise as a reliable and fault-tolerant quantum processor, with the potential to achieve scientific quantum advantage.",
+          "The achievement is significant because it demonstrates the ability to control high-fidelity operations on large numbers of qubits, a crucial step towards achieving reliable quantum computation."
+        ],
+        "methods": "The researchers used a neutral atom quantum processor with 256 qubits to demonstrate fault-tolerant quantum computation.",
+        "topic_relevance": "This research is highly relevant to the topic of principles of quantum computing, as it demonstrates the potential for reliable and efficient quantum processors to achieve scientific quantum advantage.",
+        "limitations": "The limitations of this research are not explicitly stated, but it is likely that further work is needed to achieve even lower error rates and to scale up the number of qubits and logical qubits."
+      }
+    },
+    "doi:10.48550/arxiv.2210.15844": {
+      "key": "doi:10.48550/arxiv.2210.15844",
+      "title": "Opportunities and Challenges in Fault-Tolerant Quantum Computation",
+      "source_url": "https://arxiv.org/pdf/2210.15844",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:32:13.049640+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Fault-tolerant quantum computation is crucial for building large quantum computers, as quantum systems are prone to errors due to their small size and susceptibility to decoherence. Fault tolerance involves transforming quantum circuits into new circuits with extra qubits and gates that can withstand errors. The current state of the art in fault-tolerant quantum protocols relies on encoding qubits in quantum error-correcting codes (QECCs) and replacing circuit elements with fault-tolerant gadgets. However, this approach has limitations, and new paradigms are needed to address the challenges of fault-tolerant quantum computation.",
+        "key_findings": [
+          "Fault-tolerant quantum computation is essential for building large quantum computers due to the high error rates in quantum systems.",
+          "Fault-tolerant protocols involve transforming quantum circuits into new circuits with extra qubits and gates that can withstand errors.",
+          "The current state of the art in fault-tolerant quantum protocols relies on encoding qubits in quantum error-correcting codes (QECCs) and replacing circuit elements with fault-tolerant gadgets.",
+          "New paradigms are needed to address the challenges of fault-tolerant quantum computation, including the need for more efficient error correction and the development of new fault-tolerant protocols.",
+          "Fault-tolerant quantum computation has the potential to enable a wide range of applications beyond quantum computing, including quantum communication and quantum simulation."
+        ],
+        "methods": "The author discusses the current state of the art in fault-tolerant quantum protocols and proposes new directions for research.",
+        "topic_relevance": "This document is relevant to the topic of principles of quantum computing, specifically the principles of quantum computing that are relevant to post-quantum cryptography.",
+        "limitations": "The current state of the art in fault-tolerant quantum protocols has limitations, including the need for more efficient error correction and the development of new fault-tolerant protocols."
+      }
+    },
+    "doi:10.1038/s41467-023-42482-1": {
+      "key": "doi:10.1038/s41467-023-42482-1",
+      "title": "Parallel window decoding enables scalable fault tolerant quantum computation",
+      "source_url": "https://doi.org/10.1038/s41467-023-42482-1",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:33:54.064398+00:00",
+      "status": "extract_failed",
+      "excerpt": null,
+      "error": "extract: No /Root object! - Is this really a PDF?"
+    },
+    "doi:10.1103/physrevx.9.041053": {
+      "key": "doi:10.1103/physrevx.9.041053",
+      "title": "Repetition Cat Qubits for Fault-Tolerant Quantum Computation",
+      "source_url": "https://link.aps.org/pdf/10.1103/PhysRevX.9.041053",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:33:55.020006+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://link.aps.org/pdf/10.1103/PhysRevX.9.041053"
+    },
+    "doi:10.1038/s41586-025-09848-5": {
+      "key": "doi:10.1038/s41586-025-09848-5",
+      "title": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+      "source_url": "https://doi.org/10.1038/s41586-025-09848-5",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:33:55.301097+00:00",
+      "status": "extract_failed",
+      "excerpt": null,
+      "error": "extract: No /Root object! - Is this really a PDF?"
+    },
+    "doi:10.1038/s41567-025-03070-w": {
+      "key": "doi:10.1038/s41567-025-03070-w",
+      "title": "Demonstration of dynamic surface codes",
+      "source_url": "https://www.nature.com/articles/s41567-025-03070-w.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:33:56.223899+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed a new approach to quantum error correction using dynamic surface codes, which can correct errors more efficiently and with less hardware complexity than traditional methods. This approach enables the creation of fault-tolerant circuits with improved performance and flexibility. The study demonstrates the ability to switch between different circuit implementations, achieving state-of-the-art error suppression for various codes.",
+        "key_findings": [
+          "The researchers developed three time-dynamic implementations of the surface code, each addressing specific hardware design challenges. These implementations feature distinct solutions for error correction and hardware requirements.",
+          "The study demonstrates the ability to switch between different circuit implementations, achieving state-of-the-art error suppression for various codes.",
+          "The researchers used a time-dynamic circuit approach that enables the creation of fault-tolerant circuits with improved performance and flexibility.",
+          "The approach allows for the reuse of circuit layers and detecting regions, enabling alternative strategies for scalable hardware design."
+        ],
+        "methods": "The researchers used a time-dynamic circuit approach that involves applying measurements and gates in a specific sequence to create a dynamic detecting region tiling.",
+        "topic_relevance": "This study is relevant to the topic of post-quantum cryptography, as it explores new approaches to quantum error correction that can enable more efficient and scalable hardware designs.",
+        "limitations": "The study's findings are limited to the specific implementations and codes tested, and further research is needed to explore the broader applicability and limitations of this approach."
+      }
+    },
+    "doi:10.1088/1751-8121/add2e3": {
+      "key": "doi:10.1088/1751-8121/add2e3",
+      "title": "Robustness and measurement-induced percolation of the surface code",
+      "source_url": "https://doi.org/10.1088/1751-8121/add2e3",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:35:19.305758+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://iopscience.iop.org/article/10.1088/1751-8121/add2e3"
+    },
+    "doi:10.1038/s41467-025-59714-1": {
+      "key": "doi:10.1038/s41467-025-59714-1",
+      "title": "Yoked surface codes",
+      "source_url": "https://www.nature.com/articles/s41467-025-59714-1.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:35:19.887238+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have introduced a new quantum memory architecture called yoked surface codes, which aim to reduce the high qubit cost of protecting quantum information in large-scale quantum computers. These codes are formed from surface codes concatenated into high-density parity check codes, enabling moderate overhead fault-tolerant quantum memories in two dimensions.",
+        "key_findings": [
+          "The yoked surface codes require fewer physical qubits per logical qubit than standard surface codes, making them more suitable for large-scale quantum computers.",
+          "The codes use lattice surgery to perform operations between distant qubits, enabling efficient fault-tolerant quantum memories.",
+          "The yoked surface codes have a simpler layout than other parity check codes, making them easier to implement and measure.",
+          "The codes provide mechanisms for reducing correlated errors, which are a major challenge in large-scale quantum computing.",
+          "The yoked surface codes have a high coding rate and low-density parity checks, which enable fast and reliable quantum computations."
+        ],
+        "methods": "The researchers used lattice surgery to concatenate surface codes into high-density parity check codes, enabling the creation of yoked surface codes.",
+        "topic_relevance": "This work is relevant to the topic of post-quantum cryptography, as it explores new quantum memory architectures that can be used to build large-scale quantum computers.",
+        "limitations": "The researchers note that the yoked surface codes may not be suitable for all types of quantum computing applications, and further research is needed to fully explore their potential."
+      }
+    },
+    "doi:10.1038/s41586-022-05434-1": {
+      "key": "doi:10.1038/s41586-022-05434-1",
+      "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+      "source_url": "https://www.nature.com/articles/s41586-022-05434-1.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:36:54.950433+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have demonstrated a method to scale up the performance of quantum error correction by increasing the number of physical qubits, which can lead to improved performance in quantum computing applications. The study shows that a 72-qubit device supporting a 49-qubit distance-5 surface code can outperform its average subset of 17-qubit distance-3 surface codes. This finding marks a critical step towards scalable quantum error correction.",
+        "key_findings": [
+          "The researchers successfully demonstrated the performance of a 72-qubit device supporting a 49-qubit distance-5 surface code, which outperforms its average subset of 17-qubit distance-3 surface codes.",
+          "The study shows that increasing the number of physical qubits can lead to improved performance in quantum computing applications, as long as the density of errors is sufficiently low.",
+          "The researchers developed a method to detect errors in the quantum processor by periodically measuring the X and Z parities of adjacent data qubits.",
+          "The study highlights the importance of scaling up the error-correcting code size to reduce logical error rates in real devices.",
+          "The researchers demonstrated that their system of superconducting qubits has sufficient performance to overcome the additional errors from increasing qubit number."
+        ],
+        "methods": "The researchers used a 72-qubit device supporting a 49-qubit distance-5 surface code to demonstrate the performance of quantum error correction.",
+        "topic_relevance": "This study is relevant to the topic of post-quantum cryptography, as it demonstrates a method to scale up the performance of quantum error correction, which is a critical component of quantum computing applications.",
+        "limitations": "The study's comparison of the device inhomogeneity makes it difficult to directly compare the performance of the 72-qubit device to other devices."
+      }
+    },
+    "doi:10.48550/arxiv.2503.16208": {
+      "key": "doi:10.48550/arxiv.2503.16208",
+      "title": "Constant-Depth Quantum Circuits for Arbitrary Quantum State Preparation via Measurement and Feedback",
+      "source_url": "https://arxiv.org/pdf/2503.16208",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:38:28.771958+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed a framework for constant-depth quantum circuit implementations using measurement and feedback operations. This approach breaks the linear-depth lower bound required for these operations and enables general quantum circuit compression. The results show that various quantum tasks, including state preparation and controlled state preparation, can be solved using constant-depth circuits with optimized ancilla count and circuit size.",
+        "key_findings": [
+          "The researchers have demonstrated that arbitrary quantum state preparation can be achieved using a constant-depth circuit with 31 layers of intermediate measurements.",
+          "Controlled quantum state preparation can also be implemented using a constant-depth circuit with 50 layers of intermediate measurements.",
+          "Entangled unitary synthesis can be achieved using a constant-depth circuit with 50 layers of intermediate measurements.",
+          "The approach enables general quantum circuit compression and can solve various quantum tasks, including state preparation and controlled state preparation."
+        ],
+        "methods": "The researchers used a framework based on measurement and feedback operations to achieve constant-depth implementations of essential quantum tasks.",
+        "topic_relevance": "This work is relevant to the topic of quantum gates and quantum circuits, as it focuses on optimizing the depth of quantum circuits and enabling general quantum circuit compression.",
+        "limitations": "The limitations of this approach are not explicitly stated, but it is noted that the potential for addressing more general computation problems remains an open area of research."
+      }
+    },
+    "doi:10.48550/arxiv.2203.07739": {
+      "key": "doi:10.48550/arxiv.2203.07739",
+      "title": "T-count optimization of approximate quantum Fourier transform",
+      "source_url": "https://arxiv.org/pdf/2203.07739",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:39:56.320640+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed two new approximate quantum Fourier transform (AQFT) circuits that reduce the number of T gates and the depth of T gates, making it easier to implement large-scale quantum algorithms in fault-tolerant quantum computing. This is crucial for accelerating the realization of quantum algorithms in practical applications.",
+        "key_findings": [
+          "The first circuit, AQFT Circuit 1, reduces the T-count by constructing inverse phase gradient transformation (PGT) circuits without using additional non-Clifford gates.",
+          "The second circuit, AQFT Circuit 2, focuses on reducing the depth of T gates by employing logarithmic-depth quantum adders and pairing inverse PGTs with only additional T gates.",
+          "Both circuits achieve an approximation error of O(ε) and demonstrate potential for accelerating the realization of quantum algorithms in practical applications.",
+          "The reductions in T-count and T-depth facilitate the fault-tolerant implementation of the QFT, which is essential for the practical realization of large-scale quantum algorithms."
+        ],
+        "methods": "The researchers employed a novel approach by constructing inverse PGT circuits without using additional non-Clifford gates and employing logarithmic-depth quantum adders.",
+        "topic_relevance": "This research is relevant to the topic of quantum gates and quantum circuits, as it focuses on improving the efficiency of the quantum Fourier transform (QFT) implementation, which is a fundamental component in various quantum algorithms.",
+        "limitations": "The limitations of this research are not explicitly stated, but it is likely that further optimization and refinement are needed to achieve even lower T-count and T-depth values."
+      }
+    },
+    "eprint:2026/1411": {
+      "key": "eprint:2026/1411",
+      "title": "Improved Quantum Circuits for Information Set Decoding with Application to Code-Based Cryptography",
+      "source_url": "https://eprint.iacr.org/2026/1411.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:41:35.221804+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/1411.pdf"
+    },
+    "doi:10.48550/arxiv.2310.05958": {
+      "key": "doi:10.48550/arxiv.2310.05958",
+      "title": "Optimising quantum circuits is generally hard",
+      "source_url": "https://arxiv.org/pdf/2310.05958",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:41:35.491509+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Optimizing quantum circuits is crucial for efficient quantum computations. The authors investigate the hardness of optimizing various gate counts in Clifford+T circuits, which are essential for fault-tolerant quantum computations. They demonstrate that several gate optimization problems are NP-hard, including optimizing the T-count, Toffoli-count, and CNOT-count. This has significant implications for the design of fault-tolerant quantum circuits and the development of efficient quantum algorithms.",
+        "key_findings": [
+          "The authors show that optimizing the T-count, Toffoli-count, and CNOT-count in Clifford+T circuits is NP-hard, which has significant implications for the design of fault-tolerant quantum circuits.",
+          "The authors demonstrate that several gate optimization problems are NP-hard using a simple argument that can be easily adapted to prove the hardness of other types of gates.",
+          "The authors investigate the hardness of optimizing various gate counts in Clifford+T circuits, which are essential for fault-tolerant quantum computations.",
+          "The authors find that the problem of optimizing the T-count of a general Clifford+T circuit is at least NP-hard, which is a significant result in the field of quantum computing."
+        ],
+        "methods": "The authors use a simple argument to demonstrate the NP-hardness of several gate optimization problems.",
+        "topic_relevance": "This work is relevant to the topic of quantum gates and quantum circuits, as it investigates the hardness of optimizing various gate counts in Clifford+T circuits, which are essential for fault-tolerant quantum computations.",
+        "limitations": "The authors' work is limited to demonstrating the NP-hardness of specific gate optimization problems and does not provide a practical solution for optimizing these problems."
+      }
+    },
+    "eprint:2026/2191": {
+      "key": "eprint:2026/2191",
+      "title": "Building Quantum Circuits with Qarton",
+      "source_url": "https://eprint.iacr.org/2026/2191.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:43:10.057001+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/2191.pdf"
+    },
+    "doi:10.48550/arxiv.2608.05321": {
+      "key": "doi:10.48550/arxiv.2608.05321",
+      "title": "The Hidden Subgroup Problem in Semidirect Products and Quasi-Hamiltonian Groups",
+      "source_url": "https://arxiv.org/pdf/2608.05321",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:43:10.299181+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed polynomial-time quantum algorithms for solving the hidden subgroup problem (HSP) in specific groups, including semidirect product groups and quasi-Hamiltonian groups. These algorithms exploit the group's structure to efficiently find hidden subgroups, which is important for quantum computing and cryptography.",
+        "key_findings": [
+          "The algorithms are efficient when the group's Abelian part has bounded generator rank and a specific condition on the exponent of the Abelian part.",
+          "The quasi-Hamiltonian groups are finite nilpotent groups with modular subgroup lattice, and the algorithm exploits this structure to solve the HSP.",
+          "The algorithms are the first to use the modularity of the subgroup lattice to solve the HSP.",
+          "The quantum query complexity of the non-Abelian HSP is known to be polynomial.",
+          "The dihedral HSP has a quantum subexponential algorithm, but recovering the subgroup from measurement outcomes is not currently known."
+        ],
+        "methods": "The researchers used a combination of quantum algorithms and group theory to develop the efficient solutions.",
+        "topic_relevance": "This work is relevant to post-quantum cryptography topics, as it explores the hidden subgroup problem in groups that are relevant to lattice-based cryptography and graph isomorphism.",
+        "limitations": "The algorithms are limited to specific group structures and may not be applicable to all cases."
+      }
+    },
+    "doi:10.46586/tosc.v2022.i1.183-211": {
+      "key": "doi:10.46586/tosc.v2022.i1.183-211",
+      "title": "Quantum Period Finding is Compression Robust",
+      "source_url": "https://tosc.iacr.org/index.php/ToSC/article/download/9533/9070",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:44:41.701537+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed a method to reduce the number of qubits required for quantum period finding algorithms, such as Simon and Shor, by using a hashing technique. This approach allows for significant reductions in the number of qubits needed, while maintaining the correctness of the algorithms.",
+        "key_findings": [
+          "The hashing technique preserves the periodicity of the function being searched, but introduces undesirable collisions that do not affect the correctness of the algorithm. The approach can reduce the number of qubits required by a factor of 2 for Simon's algorithm and up to 4 for a variant of Shor's algorithm. The method also has the potential for real-world applications with limited qubits."
+        ],
+        "methods": "The researchers used a hashing technique to reduce the number of qubits required for quantum period finding algorithms, by accessing multiple embeddings of hashed versions of the function.",
+        "topic_relevance": "This research is relevant to the topic of quantum algorithms relevant to cryptography, as it explores ways to reduce the number of qubits required for quantum period finding algorithms, which can be used for cryptographic applications.",
+        "limitations": "The approach may suffer from increased circuit depth, depending on the implementation of the hashing technique."
+      }
+    },
+    "eprint:2026/2249": {
+      "key": "eprint:2026/2249",
+      "title": "Cyclotomic Cosets: Hidden Subgroup and Quantum Sieving Algorithm for Prime-Power Moduli",
+      "source_url": "https://eprint.iacr.org/2026/2249.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:46:09.184076+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/2249.pdf"
+    },
+    "doi:10.46586/tches.v2022.i1.1-27": {
+      "key": "doi:10.46586/tches.v2022.i1.1-27",
+      "title": "Quantum Period Finding against Symmetric Primitives in Practice",
+      "source_url": "https://tches.iacr.org/index.php/TCHES/article/download/9288/8854",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:46:09.436438+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed quantum circuits for attacking symmetric cryptography primitives, including block ciphers and hash functions. These attacks are faster than previous methods and require fewer qubits than breaking RSA-2048. The study highlights the need for caution when choosing symmetric constructions for long-term security.",
+        "key_findings": [
+          "The attacks are faster than previous methods and require fewer qubits than breaking RSA-2048.",
+          "PRINCE and Chaskey are especially vulnerable to these attacks, requiring only 265 qubit operations to recover the key.",
+          "Elephant suffers less from these attacks due to its larger state size and key size.",
+          "The study proposes optimized quantum circuits for boolean linear algebra and reversible implementations of PRINCE, Chaskey, spongent, and Keccak.",
+          "These attacks could be applied against today's communications, and the researchers recommend caution when choosing symmetric constructions for long-term security."
+        ],
+        "methods": "The researchers used a combination of theoretical analysis and practical implementation to design and optimize the quantum circuits.",
+        "topic_relevance": "This study is relevant to the topic of quantum algorithms relevant to cryptography, as it explores the potential threats to symmetric cryptography primitives in the post-quantum era.",
+        "limitations": "The study's focus on specific primitives and algorithms may limit its generalizability to other cryptographic systems."
+      }
+    },
+    "doi:10.26421/qic22.9-10-3": {
+      "key": "doi:10.26421/qic22.9-10-3",
+      "title": "Deterministic algorithms for the hidden subgroup problem",
+      "source_url": "https://arxiv.org/pdf/2104.14436",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:47:31.299549+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have developed deterministic algorithms for solving the Hidden Subgroup Problem, a fundamental problem in cryptography. These algorithms achieve the same asymptotic worst-case query complexity as the optimal randomized algorithm, but with deterministic methods. The algorithms are particularly effective for abelian groups, with a query complexity of O(√n), and some non-abelian groups, with a query complexity of O((n/m)log(n/m)).",
+        "key_findings": [
+          "Deterministic algorithms for the Hidden Subgroup Problem have been developed, achieving the same asymptotic worst-case query complexity as the optimal randomized algorithm.",
+          "The algorithms are particularly effective for abelian groups, with a query complexity of O(√n), and some non-abelian groups, with a query complexity of O((n/m)log(n/m)).",
+          "The algorithms rely on the construction of a generating pair of subsets for the group, with optimal or near-optimal size.",
+          "The optimal randomized algorithm for the Hidden Subgroup Problem has expected query complexity that is sensitive to the input, namely O(√n/m).",
+          "A deterministic algorithm for non-abelian groups comes within a multiplicative factor of O(logn) of the optimal randomized query complexity."
+        ],
+        "methods": "The algorithms are based on the construction of a generating pair of subsets for the group, with optimal or near-optimal size.",
+        "topic_relevance": "This research is relevant to the topic of post-quantum cryptography, as it addresses the Hidden Subgroup Problem, a fundamental problem in cryptography that is relevant to quantum algorithms.",
+        "limitations": "The deterministic algorithms may have a higher query complexity than the optimal randomized algorithm, and may not be suitable for all types of groups."
+      }
+    },
+    "arxiv_id:2610.37839": {
+      "key": "arxiv_id:2610.37839",
+      "title": "Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days",
+      "source_url": "https://eprint.iacr.org/2026/2665.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:49:18.559085+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/2665.pdf"
+    },
+    "doi:10.1007/s11432-023-3961-3": {
+      "key": "doi:10.1007/s11432-023-3961-3",
+      "title": "Shor’s algorithm does not factor large integers in the presence of noise",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s11432-023-3961-3.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:49:18.824601+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers investigated the impact of noise on Shor's quantum factoring algorithm, a method for factorizing large integers. They found that even a small amount of noise can prevent the algorithm from working, making it unreliable. This is significant because Shor's algorithm is considered one of the most powerful quantum algorithms, and its failure could have major implications for quantum computing.",
+        "key_findings": [
+          "The researchers showed that Shor's algorithm can be disrupted by a small amount of noise, making it unreliable.",
+          "The noise model used in the study is similar to one previously proposed, but the specific details of the noise distribution are not essential to the proof.",
+          "The study provides the first provable statement of the failure of Shor's algorithm under any error model.",
+          "The findings have implications for the development of quantum computing, as they suggest that even small amounts of noise can render a powerful quantum algorithm unusable."
+        ],
+        "methods": "The researchers used a generic model of random noise for controlled rotation gates to study the impact of noise on Shor's algorithm.",
+        "topic_relevance": "This study is relevant to the topic of post-quantum cryptography, as it highlights the potential risks of noise in quantum computing and the need for robust error correction mechanisms.",
+        "limitations": "The study assumes a specific noise model and does not consider all possible types of noise or error distributions."
+      }
+    },
+    "doi:10.1103/physrevlett.129.120501": {
+      "key": "doi:10.1103/physrevlett.129.120501",
+      "title": "Coherence as a Resource for Shor’s Algorithm",
+      "source_url": "https://arxiv.org/pdf/2203.10632",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:50:56.392256+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers investigated the role of coherence in Shor's algorithm, a quantum algorithm that provides a super-polynomial speed-up over classical factoring algorithms. They analyzed the algorithm in the framework of dynamical resource theories and found that coherence is the quantum resource that determines its performance.",
+        "key_findings": [
+          "The researchers identified coherence as the quantum resource that determines the performance of Shor's algorithm.",
+          "They developed a lower and upper bound on the success probability of the protocol, which depend on rigorously defined measures of coherence.",
+          "The study shows that coherence is a crucial resource for quantum computation, and its fundamental role is highlighted.",
+          "The researchers also found that the presence of unbounded entanglement is not necessary for exponential speed-ups in arbitrary protocols.",
+          "The study demonstrates that dynamical resource theories are applicable to problems of practical relevance."
+        ],
+        "methods": "The researchers used dynamical resource theories to analyze Shor's algorithm and compare its performance to an ideal classical algorithm.",
+        "topic_relevance": "This study is relevant to the topic of post-quantum cryptography, specifically Shor's algorithm and its impact on RSA and ECC.",
+        "limitations": "The study's findings are limited to the specific protocol and resources considered, and may not be generalizable to other quantum algorithms and scenarios."
+      }
+    },
+    "doi:10.1126/science.aad9480": {
+      "key": "doi:10.1126/science.aad9480",
+      "title": "Realization of a scalable Shor algorithm",
+      "source_url": "https://arxiv.org/pdf/1507.08852",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:52:24.977264+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers have successfully implemented a scalable Shor's algorithm for factoring large numbers using an ion-trap quantum computer. The algorithm outperforms classical methods in terms of efficiency and scalability. However, the implementation requires a large quantum register and high-fidelity control, making it challenging to achieve general scalability.",
+        "key_findings": [
+          "The researchers demonstrated the successful implementation of a scalable Shor's algorithm for factoring the number 15 using an ion-trap quantum computer.",
+          "The algorithm requires a large quantum register and high-fidelity control to achieve high success probabilities.",
+          "The implementation of Shor's algorithm is highly demanding due to the need for both a sufficiently large quantum register and high-fidelity control.",
+          "The researchers found that the periodicity of the modular exponentiation can be predicted for certain bases, but not for others.",
+          "The algorithm requires a minimum of n qubits in the computational register to store the results of the modular exponentiation."
+        ],
+        "methods": "The researchers used an ion-trap quantum computer to implement the scalable Shor's algorithm.",
+        "topic_relevance": "This research is relevant to the topic of post-quantum cryptography, as it demonstrates the feasibility of Shor's algorithm for factoring large numbers, which is a critical component of many cryptographic systems.",
+        "limitations": "The implementation of Shor's algorithm is limited by the need for a large quantum register and high-fidelity control, which can be challenging to achieve in practice."
+      }
+    },
+    "eprint:2026/106": {
+      "key": "eprint:2026/106",
+      "title": "New Quantum Circuits for ECDLP: Breaking Prime Elliptic Curve Cryptography",
+      "source_url": "https://eprint.iacr.org/2026/106.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:54:02.245318+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/106.pdf"
+    },
+    "eprint:2026/949": {
+      "key": "eprint:2026/949",
+      "title": "Quantum Circuit Realization and Grover Cryptanalysis of the Hybrid ARX-SPN Cipher GFSPX",
+      "source_url": "https://eprint.iacr.org/2026/949.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:54:02.487295+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/949.pdf"
+    },
+    "doi:10.48550/arxiv.2611.41529": {
+      "key": "doi:10.48550/arxiv.2611.41529",
+      "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
+      "source_url": "https://arxiv.org/pdf/2611.41529",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:54:02.760495+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "This paper provides a machine-checked analysis of the cost of Grover's algorithm on symmetric primitives like AES and SHA-2, under a depth cap. It proves that parallelism never reduces total work and that a depth cap forces a minimum number of instances. The analysis shows that any constant-factor reduction in iteration count is worth up to its square under a depth cap. The paper also verifies the Boyar-Peralta AES S-box and derives the S-box T-count for AES-128, -192, and -256.",
+        "key_findings": [
+          "The paper establishes a machine-checked accounting of the cost of Grover's algorithm on symmetric primitives, which shows that parallelism never reduces total work and that a depth cap forces a minimum number of instances.",
+          "The analysis reveals that any constant-factor reduction in iteration count is worth up to its square under a depth cap.",
+          "The paper verifies the Boyar-Peralta AES S-box and derives the S-box T-count for AES-128, -192, and -256.",
+          "The analysis shows that recent parallel-search protocols do not gain anything for single-target key search, but may reduce expected rounds by up to 1.22 times for find-any with m,k ≥ 2.",
+          "The paper provides a re-runnable, machine-checked version of the accounting, with every assumption named."
+        ],
+        "methods": "The paper uses a machine-checked approach in Lean 4 to analyze the cost of Grover's algorithm on symmetric primitives.",
+        "topic_relevance": "This paper is relevant to the topic of post-quantum cryptography, specifically the impact of Grover's algorithm on symmetric cryptography.",
+        "limitations": "The paper relies on Zalka's bound as the single cited hypothesis, and assumes per-iteration depths from the literature."
+      }
+    },
+    "arxiv_id:1910.01700": {
+      "key": "arxiv_id:1910.01700",
+      "title": "Implementing Grover oracles for quantum key search on AES and LowMC",
+      "source_url": "https://arxiv.org/pdf/1910.01700v1",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:55:46.461841+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "Researchers studied the cost of quantum key search attacks on block ciphers AES and LowMC, aiming to improve the security assessment of post-quantum cryptography. They designed quantum circuits for these ciphers, reducing the attack cost in both gate count and depth-times-width cost models. This work has immediate implications for the security of post-quantum cryptography standards.",
+        "key_findings": [
+          "The researchers developed new, lower cost estimates for each security category of post-quantum cryptography, which has significant implications for the security assessment of these standards.",
+          "Their work provides the first full implementations and automatic resource estimations for the Grover oracle on AES-128, -192, and -256, as well as LowMC instantiations.",
+          "The study focuses on reducing the oracle depth, even if it requires more qubits, and introduces techniques that achieve this goal.",
+          "The researchers' work improves upon previous studies on quantum circuits for AES, demonstrating significant reductions in the number of Toffoli gates and ancilla qubits required.",
+          "The study highlights the importance of precise resource estimates for the Grover oracle in defining security categories for post-quantum cryptography."
+        ],
+        "methods": "The researchers used a depth restriction to study the cost of quantum key search attacks on AES and LowMC, and designed quantum circuits that reduce the oracle depth while increasing the qubit count.",
+        "topic_relevance": "This work is highly relevant to the topic of post-quantum cryptography, specifically the security of block ciphers AES and LowMC, and the implications for the NIST post-quantum cryptography standardization process.",
+        "limitations": "The study's focus on reducing the oracle depth may not be directly applicable to all scenarios, and further research is needed to fully understand the implications of these findings on post-quantum cryptography standards."
+      }
+    },
+    "eprint:2026/1007": {
+      "key": "eprint:2026/1007",
+      "title": "Quantum Circuit Implementation and Grover’s Search on the Lightweight Block Cipher KLEIN Family",
+      "source_url": "https://eprint.iacr.org/2026/1007.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:57:24.688205+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/1007.pdf"
+    },
+    "doi:10.1109/tqe.2022.3233526": {
+      "key": "doi:10.1109/tqe.2022.3233526",
+      "title": "Applying Grover's Algorithm to Hash Functions: A Software Perspective",
+      "source_url": "https://ieeexplore.ieee.org/ielx7/8924785/8961200/10014648.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:57:24.958137+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "418 Client Error: Unknown Code for url: https://ieeexplore.ieee.org/ielx7/8924785/8961200/10014648.pdf"
+    },
+    "doi:10.48550/arxiv.2112.00399": {
+      "key": "doi:10.48550/arxiv.2112.00399",
+      "title": "Quantum-Resistant Cryptography",
+      "source_url": "https://arxiv.org/pdf/2112.00399",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:57:25.383867+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "This report provides an overview of quantum-resistant cryptography, its goals, and the current state of post-quantum cryptography standardization. It aims to inform security experts about the threat of large-scale fault-tolerant quantum computers and the need for secure cryptographic functions and protocols. The report discusses the computational model of quantum computers, quantum algorithms that affect cryptography, and the security of symmetric and public-key cryptography in the presence of quantum computers.",
+        "key_findings": [
+          "Quantum computers pose a significant threat to current cryptographic systems, and it's essential to develop quantum-resistant cryptography to ensure the security of data.",
+          "The NIST Post-Quantum Cryptography standardization is a crucial effort to develop secure cryptographic functions and protocols.",
+          "Quantum Key Distribution (QKD) is a potential quantum-resistant solution, but its security and practicality need to be further evaluated.",
+          "Quantum Random Number Generators (QRNGs) are a technology that could be used to generate secure random numbers, but their current state is not yet secure and quantum-resistant."
+        ],
+        "methods": "The report provides a high-level overview of the current state of quantum-resistant cryptography and the progress of the NIST Post-Quantum Cryptography standardization.",
+        "topic_relevance": "This report is highly relevant to the topic of quantum computing threat models and timelines, as it discusses the need for quantum-resistant cryptography to ensure the security of data in the face of potential quantum computer threats.",
+        "limitations": "The report does not provide an in-depth analysis of the implementation of quantum-resistant cryptography, but rather aims to provide an overview of the current state of the field."
+      }
+    },
+    "arxiv_id:2605.21349": {
+      "key": "arxiv_id:2605.21349",
+      "title": "Onion-Routed Multi-Circuit Key Establishment for Quantum-Resilient Sessions",
+      "source_url": "https://arxiv.org/pdf/2605.21349v1",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T16:58:40.331970+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "This document proposes a session-key establishment scheme that uses the Tor anonymity network to distribute a freshly generated key as multiple, independently encrypted fragments across separate, ephemeral Tor circuits. The scheme aims to provide quantum resistance while addressing the challenges of key establishment in the presence of quantum computers and the Tor network.",
+        "key_findings": [
+          "The proposed scheme uses the Tor network to distribute a key as multiple, independently encrypted fragments, which helps to mitigate the risk of key correlation and facilitates quantum-resistant key establishment.",
+          "The scheme completes key establishment in 13-20 seconds on average, with 88% of the time attributed to Tor-related delays.",
+          "The scheme provides a multi-circuit linkability bound, which ensures that an adversary cannot correlate the n ephemeral circuits with probability at most f^2n.",
+          "The scheme is designed to be resistant to quantum computers and can be used to provide confidentiality for data that must hold for years or decades."
+        ],
+        "methods": "The proposed scheme uses a combination of Tor onion services and a fresh circuit per fragment bundle to distribute the key.",
+        "topic_relevance": "This document is relevant to the topic of quantum computing threat models and timelines, as it addresses the challenges of key establishment in the presence of quantum computers and the Tor network.",
+        "limitations": "The document does not discuss the limitations of the scheme in terms of its scalability or performance in the presence of a large number of users."
+      }
+    },
+    "doi:10.20944/preprints202509.2584.v1": {
+      "key": "doi:10.20944/preprints202509.2584.v1",
+      "title": "Quantum Readiness in Cryptography: A Maturity-Based Framework for Post-Quantum Transition",
+      "source_url": "https://www.preprints.org/frontend/manuscript/d206f9eb2a807430ac409a12e566b22c/download_pub",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:00:05.508831+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "The document proposes a framework for post-quantum transition in cryptography, focusing on organizational readiness and maturity. It identifies the need for a more comprehensive approach to address the quantum threat, which extends beyond technical implementation to governance, interoperability, and adaptive capacity. The framework, called Quantum Readiness Maturity Model (QRMM), assesses an organization's preparedness across five dimensions and provides actionable pathways for practitioners.",
+        "key_findings": [
+          "Quantum computing poses an existential threat to public-key cryptography, with Shor's algorithm capable of breaking RSA and elliptic curve systems once cryptographically relevant quantum computers emerge.",
+          "Post-quantum cryptography offers algorithmic solutions, but real-world adoption faces substantial challenges, including performance overheads, integration with legacy infrastructure, and standardization fragmentation.",
+          "The proposed Quantum Readiness Maturity Model (QRMM) provides a systematic approach to assess organizational readiness, prioritize migration efforts, and measure progress.",
+          "The QRMM identifies critical research directions in hybrid deployment strategies, post-quantum PKI architectures, and algorithmic diversity.",
+          "Quantum readiness requires treating cryptographic transformation as a strategic enterprise capability rather than a purely technical upgrade."
+        ],
+        "methods": "The document proposes a novel framework, the Quantum Readiness Maturity Model (QRMM), to assess organizational readiness and provide actionable pathways for practitioners.",
+        "topic_relevance": "This document is relevant to the topic of quantum computing threat models and timelines, as it provides a framework for post-quantum transition and organizational readiness in cryptography.",
+        "limitations": "The document's limitations include the lack of a comprehensive evaluation of the QRMM's effectiveness in real-world scenarios and the need for further research on hybrid deployment strategies and post-quantum PKI architectures."
+      }
+    },
+    "doi:10.7753/ijcatr1312.1016": {
+      "key": "doi:10.7753/ijcatr1312.1016",
+      "title": "Quantum-Resilient Infrastructure: Migrating US Financial Payment System to Post-Quantum Cryptography (PQC) Standards to Prevent 'Harvest Now, Decrypt Later' Attacks",
+      "source_url": "https://doi.org/10.7753/ijcatr1312.1016",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:01:33.542150+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "The emergence of a powerful quantum computer poses a significant threat to the US financial infrastructure, which currently relies on vulnerable cryptographic primitives like RSA and ECC. This vulnerability could lead to catastrophic consequences, including the loss of trillions of dollars in GDP, if a quantum computer can break these systems. To mitigate this risk, researchers are exploring the use of post-quantum cryptography standards like ML-KEM and ML-DSA.",
+        "key_findings": [
+          "The current financial infrastructure is at risk due to the vulnerability of RSA and ECC to quantum algorithms, which could be exploited by a powerful quantum computer.",
+          "A successful breach of the centralized hubs, such as FedWire, could trigger a systemic liquidity crisis and result in significant economic damage.",
+          "The 'Harvest Now, Decrypt Later' strategy poses a significant threat to financial data integrity and corporate privacy, and could have catastrophic consequences if a quantum computer can break current systems.",
+          "Post-quantum cryptography standards like ML-KEM and ML-DSA offer a potential solution to mitigate this risk and maintain regulatory compliance.",
+          "The transition to post-quantum cryptography requires careful consideration of trade-offs between increased packet size and sub-millisecond latency requirements."
+        ],
+        "methods": "The research employs a phased migration framework using Hybrid Cryptographic Wrappers to integrate post-quantum cryptography primitives into ISO 20022 formats.",
+        "topic_relevance": "This research is highly relevant to the topic of quantum computing threat models and timelines, as it explores the vulnerability of the US financial infrastructure to quantum algorithms and proposes a solution using post-quantum cryptography standards.",
+        "limitations": "The limitations of this research include the complexity of integrating post-quantum cryptography primitives into existing systems, which may require significant updates to infrastructure and protocols."
+      }
+    },
+    "doi:10.47974/jdmsc-2534": {
+      "key": "doi:10.47974/jdmsc-2534",
+      "title": "Addressing quantum threats to cryptographic security systems with advanced quantum-resistant algorithms",
+      "source_url": "https://tarupublications.com/journals/jdmsc/volume/29/issue/2-B/addressing-quantum-threats-to-cryptographic-security-systems-with-advanced-quantum-resistant-algorithms/pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:03:07.643370+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "HTTPSConnectionPool(host='tarupublications.com', port=443): Max retries exceeded with url: /journals/jdmsc/volume/29/issue/2-B/addressing-quantum-threats-to-cryptographic-security-systems-with-advance"
+    },
+    "eprint:2026/3020": {
+      "key": "eprint:2026/3020",
+      "title": "A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem",
+      "source_url": "https://eprint.iacr.org/2026/3020.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:04:08.003512+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/3020.pdf"
+    },
+    "doi:10.1371/journal.pone.0333301": {
+      "key": "doi:10.1371/journal.pone.0333301",
+      "title": "Pipelined and conflict-free number theoretic transform accelerator for CRYSTALS-Kyber on FPGA",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0333301&type=printable",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:04:08.287726+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "This research article focuses on accelerating the CRYSTALS-Kyber post-quantum cryptographic algorithm using a pipelined and conflict-free number theoretic transform accelerator on FPGA. The goal is to improve performance while reducing resources and energy consumption. The authors propose various optimizations, including pipelining, resource sharing, and algorithmic optimizations, to achieve this goal.",
+        "key_findings": [
+          "The authors implemented a pipelined and conflict-free NTT core for CRYSTALS-Kyber on FPGA, achieving a 7.8% reduction in resources and a 49.6% improvement in Area-Time Product compared to state-of-the-art designs.",
+          "The proposed architecture uses various optimizations, including transform accelerator, to accelerate polynomial multiplication, a computationally expensive operation in Lattice-based cryptography schemes.",
+          "The authors' design demonstrates good trade-off between security, performance, message sizes, and flexibility, making it suitable for post-quantum cryptographic applications.",
+          "The use of FPGA provides flexibility and reconfigurability, allowing for optimal trade-off between resource utilization, processing delay, and energy consumption."
+        ],
+        "methods": "The authors employed various architectural optimizations, including pipelining, resource sharing, and algorithmic optimizations, to design an FPGA-based NTT polynomial multiplier for CRYSTALS-Kyber.",
+        "topic_relevance": "This research is relevant to the topic of post-quantum cryptography, specifically Lattice-based cryptography schemes, and demonstrates the importance of optimizing number theoretic transform accelerators for efficient performance.",
+        "limitations": "The limitations of this research are not explicitly stated, but it is likely that further optimizations and refinements are needed to achieve even better performance and resource utilization."
+      }
+    },
+    "doi:10.1109/access.2020.3013250": {
+      "key": "doi:10.1109/access.2020.3013250",
+      "title": "A Comparison of Security and its Performance for Key Agreements in Post-Quantum Cryptography",
+      "source_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09153901.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:05:42.661201+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "418 Client Error: Unknown Code for url: https://ieeexplore.ieee.org/ielx7/6287639/8948470/09153901.pdf"
+    },
+    "doi:10.1109/tvlsi.2025.3649063": {
+      "key": "doi:10.1109/tvlsi.2025.3649063",
+      "title": "Fast Modular Reduction Algorithm and Reconfigurable Domain-Specific Architecture Design Based on Generalized Mersenne Primes",
+      "source_url": "",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:05:43.007409+00:00",
+      "status": "no_pdf",
+      "excerpt": null
+    },
+    "eprint:2026/3200": {
+      "key": "eprint:2026/3200",
+      "title": "Improved quantum algorithm for factoring integers with Jacobi symbol",
+      "source_url": "https://eprint.iacr.org/2026/3200.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:05:43.207501+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/3200.pdf"
+    },
+    "doi:10.48550/arxiv.2510.15721": {
+      "key": "doi:10.48550/arxiv.2510.15721",
+      "title": "Quantum Worst-Case to Average-Case Reduction for Matrix-Vector Multiplication",
+      "source_url": "https://arxiv.org/pdf/2510.15721",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:05:43.454439+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "This document presents a new quantum worst-case to average-case reduction for the Matrix-Vector Multiplication problem, improving upon previous approaches in both simplicity and efficiency. The reduction adapts hardness self-amplification techniques to the quantum setting, overcoming technical barriers that previously required intricate combinatorial arguments.",
+        "key_findings": [
+          "The reduction uses a novel approach to adapt hardness self-amplification techniques to the quantum setting, overcoming technical barriers that previously required intricate combinatorial arguments.",
+          "The reduction improves upon previous approaches in both simplicity and efficiency, providing a nearly quadratic overhead in the inverse success rate.",
+          "The reduction is applicable to a broad class of fine-grained problems, including matrix multiplication, online matrix-vector multiplication, and various data structure problems.",
+          "The reduction provides a quantum worst-case to average-case reduction for the Matrix-Vector Multiplication problem, laying the groundwork for broader applications in quantum fine-grained complexity."
+        ],
+        "methods": "The reduction uses a novel approach that adapts hardness self-amplification techniques to the quantum setting.",
+        "topic_relevance": "This document is relevant to the topic of Computational complexity theory, specifically in the context of post-quantum cryptography.",
+        "limitations": "The reduction's overhead in the inverse success rate is nearly quadratic, which may limit its practical applicability."
+      }
+    },
+    "doi:10.5281/zenodo.24707496": {
+      "key": "doi:10.5281/zenodo.24707496",
+      "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+      "source_url": "https://zenodo.org/records/24707497/files/pei-2026-erh-free-module-worst-to-average.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:07:17.673996+00:00",
+      "status": "ok",
+      "excerpt": {
+        "summary": "This document presents a worst-case to average-case reduction for ideal and module lattices without relying on the extended Riemann hypothesis. The reduction involves a classical classical reduction from worst-case SIVP to Hermite-SVP on an explicit distribution of submodules of O, with a statistical distance of 23-4n. This is the first classical worst-case to average-case reduction for ideal lattices of power-of-two cyclotomic fields that needs neither ERH nor factoring.",
+        "key_findings": [
+          "The reduction uses a Gaussian perturbation of width 2^-6n to ensure statistical distance.",
+          "The reduction is dimension-preserving, meaning it preserves the rank of the lattices.",
+          "The reduction is based on the unfolding identity over all sublattices, which computes the law of the query exactly.",
+          "The reduction is applicable to module lattices of every rank, and obtains a random self-reduction that uses neither ERH nor a factoring oracle.",
+          "The reduction is the first classical worst-case to average-case reduction for ideal lattices of power-of-two cyclotomic fields that needs neither ERH nor factoring."
+        ],
+        "methods": "The reduction uses a classical reduction approach, involving a Gaussian perturbation and an unfolding identity over all sublattices.",
+        "topic_relevance": "This document is relevant to the topic of computational complexity theory, specifically in the context of worst-case to average-case reductions for ideal and module lattices.",
+        "limitations": "The reduction relies on the Brun-Titchmarsh inequality and Stark's lemma on zeros of Dedekind zeta functions near s=1, which may limit its applicability to certain cases."
+      }
+    },
+    "eprint:2026/1364": {
+      "key": "eprint:2026/1364",
+      "title": "Time vs Success Probability Tradeoff for SVP and BDD with Implications to LWE and SIS",
+      "source_url": "https://eprint.iacr.org/2026/1364.pdf",
+      "model": "llama3.2:3b",
+      "generated_at": "2026-12-14T17:09:10.256518+00:00",
+      "status": "fetch_failed",
+      "excerpt": null,
+      "error": "403 Client Error: Forbidden for url: https://eprint.iacr.org/2026/1364.pdf"
+    }
+  }
 }

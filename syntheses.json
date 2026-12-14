@@ -1,7 +1,165 @@
 {
   "schema_version": "1.0",
-  "model": null,
+  "model": "llama3.2:3b",
   "self_hosted": true,
-  "generated_at": null,
-  "categories": []
+  "generated_at": "2026-12-14T17:55:07.575934+00:00",
+  "categories": [
+    {
+      "id": "quantum_fundamentals",
+      "name": "Quantum Computing Fundamentals",
+      "nPapers": 22,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "llm_failed"
+    },
+    {
+      "id": "mathematical_foundations",
+      "name": "Mathematical Foundations",
+      "nPapers": 3,
+      "nFindings": 13,
+      "overview": "This evidence digest covers research findings on mathematical foundations for post-quantum cryptography, specifically advancements in number theoretic transform accelerators, quantum worst-case to average-case reductions, and worst-case to average-case reductions for ideal and module lattices.",
+      "points": [
+        {
+          "point": "Researchers developed a pipelined and conflict-free NTT core for CRYSTALS-Kyber on FPGA, achieving a 7.8% reduction in resources and a 49.6% improvement in Area-Time Product compared to state-of-the-art designs.",
+          "papers": [
+            {
+              "title": "Pipelined and conflict-free number theoretic transform accelerator for CRYSTALS-Kyber on FPGA",
+              "year": 2025,
+              "url": "https://doi.org/10.1371/journal.pone.0333301",
+              "key": "doi:10.1371/journal.pone.0333301"
+            }
+          ]
+        },
+        {
+          "point": "A novel approach was used to adapt hardness self-amplification techniques to the quantum setting, improving upon previous approaches in simplicity and efficiency.",
+          "papers": [
+            {
+              "title": "Quantum Worst-Case to Average-Case Reduction for Matrix-Vector Multiplication",
+              "year": 2025,
+              "url": "http://arxiv.org/abs/2510.15721",
+              "key": "doi:10.48550/arxiv.2510.15721"
+            }
+          ]
+        },
+        {
+          "point": "A Gaussian perturbation of width 2^-6n was used to ensure statistical distance in worst-case to average-case reductions for ideal and module lattices.",
+          "papers": [
+            {
+              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.24707496",
+              "key": "doi:10.5281/zenodo.24707496"
+            }
+          ]
+        },
+        {
+          "point": "The reduction is dimension-preserving, preserving the rank of the lattices.",
+          "papers": [
+            {
+              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.24707496",
+              "key": "doi:10.5281/zenodo.24707496"
+            }
+          ]
+        },
+        {
+          "point": "The reduction is applicable to module lattices of every rank and obtains a random self-reduction that uses neither ERH nor a factoring oracle.",
+          "papers": [
+            {
+              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.24707496",
+              "key": "doi:10.5281/zenodo.24707496"
+            }
+          ]
+        },
+        {
+          "point": "The reduction is the first classical worst-case to average-case reduction for ideal lattices of power-of-two cyclotomic fields that needs neither ERH nor factoring.",
+          "papers": [
+            {
+              "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+              "year": 2026,
+              "url": "https://doi.org/10.5281/zenodo.24707496",
+              "key": "doi:10.5281/zenodo.24707496"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "pqc_primitives",
+      "name": "Post-Quantum Cryptographic Primitives",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "standardized_algorithms",
+      "name": "Standardized Post-Quantum Algorithms",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "cryptanalysis",
+      "name": "Cryptanalysis and Security Analysis",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "protocols_applications",
+      "name": "Cryptographic Protocols and Applications",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "hybrid_cryptography",
+      "name": "Hybrid Cryptography",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "implementation_performance",
+      "name": "Implementation and Performance",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "migration_agility",
+      "name": "PQC Migration and Crypto-Agility",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    },
+    {
+      "id": "research_directions",
+      "name": "Research and Emerging Directions",
+      "nPapers": 0,
+      "nFindings": 0,
+      "overview": "",
+      "points": [],
+      "status": "skipped_no_papers"
+    }
+  ]
 }
