@@ -137,8 +137,8 @@
     </section>
   </div>
 
-  <script src="pqc_data.js"></script>
-  <script src="syntheses.js"></script>
+  <script>document.write('<script src="pqc_data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
+  <script>document.write('<script src="syntheses.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
   <script>
     const S = window.SYNTHESES || {};
     const cats = (S.categories || []).filter(c => c.status === "ok" && c.points && c.points.length > 0);

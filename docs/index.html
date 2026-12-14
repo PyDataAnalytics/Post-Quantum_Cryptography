@@ -67,7 +67,7 @@
     <div class="foot" id="foot"></div>
   </main>
 
-  <script src="pqc_data.js"></script>
+  <script>document.write('<script src="pqc_data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
   <script>
     const R = window.PQC, cats = R.categories;
     const esc = s => (s==null?"":String(s)).replace(/[&<>"]/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));

@@ -165,7 +165,7 @@
     </section>
   </div>
 
-  <script src="pqc_data.js"></script>
+  <script>document.write('<script src="pqc_data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
   <script>
     const R = window.PQC;
     const cats = R.categories;

@@ -88,7 +88,7 @@
   </aside>
   <div class="hint">Drag to rotate · hover a cluster to label its subcategories</div>
 
-  <script src="pqc_data.js"></script>
+  <script>document.write('<script src="pqc_data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
   <script>
     window.addEventListener("error", e => { window.__err = e.message + " @line " + e.lineno; });
     const R = window.PQC; const cats = R.categories;

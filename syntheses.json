@@ -2,16 +2,28 @@
   "schema_version": "1.0",
   "model": "llama3.2:3b",
   "self_hosted": true,
-  "generated_at": "2026-12-14T21:43:37.229856+00:00",
+  "generated_at": "2026-12-14T22:05:49.886922+00:00",
   "categories": [
     {
       "id": "quantum_fundamentals",
       "name": "Quantum Computing Fundamentals",
       "nPapers": 23,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "llm_failed"
+      "nFindings": 102,
+      "overview": "This evidence digest covers key findings in the post-quantum cryptography topic area \"Quantum Computing Fundamentals\", focusing on quantum computing fundamentals, quantum error correction, and quantum algorithms.",
+      "points": [
+        {
+          "point": "Researchers have developed a GKP state, a type of quantum error correction code, which can mitigate errors in quantum computing by adding redundancy to the system. The GKP state has a periodic grid structure in both quadratures, making it suitable for detections and corrections of small loss and displacement errors.",
+          "papers": [
+            {
+              "title": "Logical states for fault-tolerant quantum computation with propagating light",
+              "year": 2024,
+              "url": "https://doi.org/10.1126/science.adk7560",
+              "key": "doi:10.1126/science.adk7560"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "mathematical_foundations",
@@ -224,10 +236,153 @@
       "id": "standardized_algorithms",
       "name": "Standardized Post-Quantum Algorithms",
       "nPapers": 12,
-      "nFindings": 0,
-      "overview": "",
-      "points": [],
-      "status": "llm_failed"
+      "nFindings": 60,
+      "overview": "This evidence digest covers key findings from 12 research papers on standardized post-quantum algorithms, including post-quantum key exchange, subscriber identity encryption, and threshold signatures.",
+      "points": [
+        {
+          "point": "Post-quantum ciphers like Kyber-512 are more secure against quantum-equipped adversaries but may require more computational resources.",
+          "papers": [
+            {
+              "title": "Post-Quantum Key Exchange and Subscriber Identity Encryption in 5G Using ML-KEM (Kyber)",
+              "year": 2025,
+              "url": "https://doi.org/10.3390/info16070617",
+              "key": "doi:10.3390/info16070617"
+            },
+            {
+              "title": "Performance and Storage Analysis of CRYSTALS Kyber as a Post Quantum Replacement for RSA and ECC",
+              "year": 2025,
+              "url": "https://arxiv.org/abs/2508.01694",
+              "key": "doi:10.48550/arxiv.2508.01694"
+            },
+            {
+              "title": "Sneaking up the ranks: Partial key exposure attacks on rank-based schemes",
+              "year": 2025,
+              "url": "https://doi.org/10.1007/s10623-025-01738-1",
+              "key": "doi:10.1007/s10623-025-01738-1"
+            }
+          ]
+        },
+        {
+          "point": "A framework for designing high-order side-channel protected hardware implementations of ML-KEM has been developed, achieving competitive performance while providing resistance against high-order side-channel attacks.",
+          "papers": [
+            {
+              "title": "A Framework for designing High-Order Side-Channel Protected Hardware Implementations of ML-KEM",
+              "year": 2026,
+              "url": "https://doi.org/10.46586/tches.v2026.i2.272-295",
+              "key": "doi:10.46586/tches.v2026.i2.272-295"
+            },
+            {
+              "title": "ML-KEM (CRYSTALS-Kyber) on FPGA Using the Residue Number System",
+              "year": 2026,
+              "url": "https://doi.org/10.3390/cryptography10040047",
+              "key": "doi:10.3390/cryptography10040047"
+            }
+          ]
+        },
+        {
+          "point": "ML-KEM (CRYSTALS-Kyber) has the lowest computational cost across all measured operations, with key generation requiring fewer cycles than RSA and ECC.",
+          "papers": [
+            {
+              "title": "Performance and Storage Analysis of CRYSTALS Kyber as a Post Quantum Replacement for RSA and ECC",
+              "year": 2025,
+              "url": "https://arxiv.org/abs/2508.01694",
+              "key": "doi:10.48550/arxiv.2508.01694"
+            },
+            {
+              "title": "FIPS 204-Compatible Threshold ML-DSA via Shamir Nonce DKG",
+              "year": 2026,
+              "url": "http://arxiv.org/abs/2601.20917",
+              "key": "doi:10.48550/arxiv.2601.20917"
+            }
+          ]
+        },
+        {
+          "point": "A rejection-aware cooperative Gaussian sampling framework for Falcon signature hardware has been proposed, reducing cycle time and latency.",
+          "papers": [
+            {
+              "title": "Bi-SamplerZ: A Rejection-Aware Cooperative Gaussian Sampling Framework for Falcon Signature Hardware",
+              "year": 2025,
+              "url": "https://arxiv.org/abs/2505.24509",
+              "key": "doi:10.48550/arxiv.2505.24509"
+            },
+            {
+              "title": "Sneaking up the ranks: Partial key exposure attacks on rank-based schemes",
+              "year": 2025,
+              "url": "https://doi.org/10.1007/s10623-025-01738-1",
+              "key": "doi:10.1007/s10623-025-01738-1"
+            }
+          ]
+        },
+        {
+          "point": "An efficient ASIC architecture for low latency classic McEliece decoding has been proposed, reducing latency by 47% compared to prior approaches.",
+          "papers": [
+            {
+              "title": "Efficient ASIC Architecture for Low Latency Classic McEliece Decoding",
+              "year": 2024,
+              "url": "https://doi.org/10.46586/tches.v2024.i2.403-425",
+              "key": "doi:10.46586/tches.v2024.i2.403-425"
+            },
+            {
+              "title": "Multi-Value Plaintext-Checking and Full-Decryption Oracle-Based Attacks on HQC from Offline Templates",
+              "year": 2025,
+              "url": "https://doi.org/10.46586/tches.v2025.i4.254-289",
+              "key": "doi:10.46586/tches.v2025.i4.254-289"
+            }
+          ]
+        },
+        {
+          "point": "Multi-value plaintext-checking and full-decryption oracle-based attacks on HQC from offline templates have been demonstrated, significantly reducing the required oracle queries.",
+          "papers": [
+            {
+              "title": "Multi-Value Plaintext-Checking and Full-Decryption Oracle-Based Attacks on HQC from Offline Templates",
+              "year": 2025,
+              "url": "https://doi.org/10.46586/tches.v2025.i4.254-289",
+              "key": "doi:10.46586/tches.v2025.i4.254-289"
+            },
+            {
+              "title": "Sneaking up the ranks: Partial key exposure attacks on rank-based schemes",
+              "year": 2025,
+              "url": "https://doi.org/10.1007/s10623-025-01738-1",
+              "key": "doi:10.1007/s10623-025-01738-1"
+            }
+          ]
+        },
+        {
+          "point": "NIST has selected seven algorithms for the next round of evaluation, including Crystals-Kyber and Crystals-Dilithium, for standardization.",
+          "papers": [
+            {
+              "title": "Status report on the third round of the NIST post-quantum cryptography standardization process",
+              "year": 2022,
+              "url": "https://doi.org/10.30837/rt.2022.3.210.05",
+              "key": "doi:10.30837/rt.2022.3.210.05"
+            },
+            {
+              "title": "Sneaking up the ranks: Partial key exposure attacks on rank-based schemes",
+              "year": 2025,
+              "url": "https://doi.org/10.1007/s10623-025-01738-1",
+              "key": "doi:10.1007/s10623-025-01738-1"
+            }
+          ]
+        },
+        {
+          "point": "A mathematical perspective on post-quantum cryptography has been discussed, highlighting the importance of understanding the mathematical concepts behind lattice-based KEMs and signatures schemes.",
+          "papers": [
+            {
+              "title": "A Mathematical Perspective on Post-Quantum Cryptography",
+              "year": 2022,
+              "url": "https://dx.doi.org/10.3390/math10152579",
+              "key": "doi:10.3390/math10152579"
+            },
+            {
+              "title": "Status report on the third round of the NIST post-quantum cryptography standardization process",
+              "year": 2022,
+              "url": "https://doi.org/10.30837/rt.2022.3.210.05",
+              "key": "doi:10.30837/rt.2022.3.210.05"
+            }
+          ]
+        }
+      ],
+      "status": "ok"
     },
     {
       "id": "cryptanalysis",

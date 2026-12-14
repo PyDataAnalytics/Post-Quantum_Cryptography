@@ -143,7 +143,7 @@
   <div class="hint" id="hint">Click a category to open it</div>
   <label class="toggle"><input type="checkbox" id="hideEmpty" checked /> Hide empty</label>
 
-  <script src="pqc_data.js"></script>
+  <script>document.write('<script src="pqc_data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
   <script>
     const R = window.PQC, cats = R.categories;
     const SVGNS = "http://www.w3.org/2000/svg";
