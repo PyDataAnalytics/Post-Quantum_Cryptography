@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "taxonomy_version": "1.0",
-  "corpus_updated_at": "2026-12-20T10:34:21.965543+00:00",
+  "corpus_updated_at": "2026-12-21T14:49:08.817464+00:00",
   "runs": [
     {
       "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
@@ -189,7 +189,7 @@
       "year": 2024,
       "publication_date": "2024-01-18",
       "venue": "Science",
-      "citation_count": 308,
+      "citation_count": 223,
       "doi": "10.1126/science.adk7560",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -209,7 +209,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:06.453930Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2411.11822",
@@ -299,7 +301,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2411.11822",
       "pdf_url": "https://arxiv.org/pdf/2411.11822",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2411.11822",
       "source": "openalex",
       "content_hash": "65be6bac43fee9b1b845bb5019632d1da36a84c02eb8936105bf5d45c7ff791f",
       "placements": [
@@ -313,7 +315,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:06.453930Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2210.15844",
@@ -332,7 +336,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2210.15844",
       "pdf_url": "https://arxiv.org/pdf/2210.15844",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2210.15844",
       "source": "openalex",
       "content_hash": "e5272ea69be3945973634992200134471ffcd54f6dbbe550d93cd97acf2e3199",
       "placements": [
@@ -346,7 +350,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:06.453930Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41467-023-42482-1",
@@ -363,7 +369,7 @@
       "year": 2023,
       "publication_date": "2023-11-03",
       "venue": "Nature Communications",
-      "citation_count": 254,
+      "citation_count": 214,
       "doi": "10.1038/s41467-023-42482-1",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -383,7 +389,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:06.453930Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1103/physrevx.9.041053",
@@ -397,7 +405,7 @@
       "year": 2019,
       "publication_date": "2019-12-12",
       "venue": "Physical Review X",
-      "citation_count": 348,
+      "citation_count": 260,
       "doi": "10.1103/physrevx.9.041053",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -417,7 +425,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:06.453930Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41586-025-09848-5",
@@ -452,7 +462,7 @@
       "year": 2025,
       "publication_date": "2025-11-10",
       "venue": "Nature",
-      "citation_count": 501,
+      "citation_count": 304,
       "doi": "10.1038/s41586-025-09848-5",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -472,7 +482,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:09.752852Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41567-025-03070-w",
@@ -584,7 +596,7 @@
       "year": 2025,
       "publication_date": "2025-10-17",
       "venue": "Nature Physics",
-      "citation_count": 113,
+      "citation_count": 54,
       "doi": "10.1038/s41567-025-03070-w",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -604,7 +616,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:09.752852Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1088/1751-8121/add2e3",
@@ -620,7 +634,7 @@
       "year": 2025,
       "publication_date": "2025-05-16",
       "venue": "Journal of Physics A Mathematical and Theoretical",
-      "citation_count": 17,
+      "citation_count": 13,
       "doi": "10.1088/1751-8121/add2e3",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -640,7 +654,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:09.752852Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41467-025-59714-1",
@@ -656,7 +672,7 @@
       "year": 2025,
       "publication_date": "2025-05-14",
       "venue": "Nature Communications",
-      "citation_count": 183,
+      "citation_count": 137,
       "doi": "10.1038/s41467-025-59714-1",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -676,7 +692,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:09.752852Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41586-022-05434-1",
@@ -788,7 +806,7 @@
       "year": 2023,
       "publication_date": "2023-02-22",
       "venue": "Nature",
-      "citation_count": 2081,
+      "citation_count": 1569,
       "doi": "10.1038/s41586-022-05434-1",
       "arxiv_id": "2207.06431v2",
       "semantic_scholar_id": null,
@@ -808,7 +826,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T09:59:09.752852Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2503.16208",
@@ -829,7 +849,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2503.16208",
       "pdf_url": "https://arxiv.org/pdf/2503.16208",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2503.16208",
       "source": "openalex",
       "content_hash": "39827d63c02039a0da4f43d40b2dde6a81fcb1359878fa4db94dc73109183559",
       "placements": [
@@ -843,7 +863,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:01.954977Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2203.07739",
@@ -863,7 +885,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2203.07739",
       "pdf_url": "https://arxiv.org/pdf/2203.07739",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2203.07739",
       "source": "openalex",
       "content_hash": "ab4896923ec8cc5213d5bdc75123fc79234e7b1c826b6c689876a20b6d03b520",
       "placements": [
@@ -877,7 +899,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:01.954977Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1411",
@@ -912,7 +936,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:12:27.868386Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2310.05958",
@@ -932,7 +957,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2310.05958",
       "pdf_url": "https://arxiv.org/pdf/2310.05958",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2310.05958",
       "source": "openalex",
       "content_hash": "163eb9198068f3969b8069234b4c95ad901cb244dbbaa96cbbf91f6f264f1c29",
       "placements": [
@@ -946,7 +971,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:01.954977Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2191",
@@ -979,7 +1006,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:12:27.868386Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2608.05321",
@@ -998,7 +1026,7 @@
       "semantic_scholar_id": null,
       "url": "https://arxiv.org/abs/2608.05321",
       "pdf_url": "https://arxiv.org/pdf/2608.05321",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2608.05321",
       "source": "openalex",
       "content_hash": "429e6ab0bd9c4b0e4210e3e848a748d1e0ee456847aa65a39c0ed4661e039cec",
       "placements": [
@@ -1012,7 +1040,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:05.839787Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tosc.v2022.i1.183-211",
@@ -1026,7 +1056,7 @@
       "year": 2022,
       "publication_date": "2022-03-11",
       "venue": "IACR Transactions on Symmetric Cryptology",
-      "citation_count": 23,
+      "citation_count": 16,
       "doi": "10.46586/tosc.v2022.i1.183-211",
       "arxiv_id": "1905.10074v4",
       "semantic_scholar_id": null,
@@ -1046,7 +1076,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:05.839787Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2249",
@@ -1081,7 +1113,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:05.839787Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2022.i1.1-27",
@@ -1115,7 +1148,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:05.839787Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.26421/qic22.9-10-3",
@@ -1128,7 +1163,7 @@
       "year": 2022,
       "publication_date": "2022-07-01",
       "venue": "Quantum Information and Computation",
-      "citation_count": 7,
+      "citation_count": 11,
       "doi": "10.26421/qic22.9-10-3",
       "arxiv_id": "2104.14436v3",
       "semantic_scholar_id": null,
@@ -1148,7 +1183,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:12:31.356226Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2610.37839",
@@ -1170,7 +1207,7 @@
       "year": 2026,
       "publication_date": "2026-10-28",
       "venue": "IACR Cryptology ePrint Archive",
-      "citation_count": 0,
+      "citation_count": 5,
       "doi": null,
       "arxiv_id": "2610.37839v2",
       "semantic_scholar_id": null,
@@ -1190,7 +1227,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.238220Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s11432-023-3961-3",
@@ -1203,7 +1242,7 @@
       "year": 2024,
       "publication_date": "2024-06-18",
       "venue": "Science China Information Sciences",
-      "citation_count": 34,
+      "citation_count": 22,
       "doi": "10.1007/s11432-023-3961-3",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1223,7 +1262,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.238220Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1103/physrevlett.129.120501",
@@ -1240,7 +1281,7 @@
       "year": 2022,
       "publication_date": "2022-09-13",
       "venue": "Physical Review Letters",
-      "citation_count": 97,
+      "citation_count": 61,
       "doi": "10.1103/physrevlett.129.120501",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1260,7 +1301,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.238220Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1126/science.aad9480",
@@ -1281,7 +1324,7 @@
       "year": 2016,
       "publication_date": "2016-03-03",
       "venue": "Science",
-      "citation_count": 657,
+      "citation_count": 495,
       "doi": "10.1126/science.aad9480",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1301,7 +1344,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.238220Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/106",
@@ -1341,7 +1386,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:13:29.864814Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/949",
@@ -1376,7 +1422,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.922099Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2611.41529",
@@ -1395,7 +1442,7 @@
       "semantic_scholar_id": null,
       "url": "https://arxiv.org/abs/2611.41529",
       "pdf_url": "https://arxiv.org/pdf/2611.41529",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2611.41529",
       "source": "openalex",
       "content_hash": "81ce4c340ccaaeaf9e1b5990c770f6cfe7b1907f7205042f2094867a32eafe5b",
       "placements": [
@@ -1409,7 +1456,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.922099Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:1910.01700",
@@ -1425,13 +1474,13 @@
       "year": 2019,
       "publication_date": "2019-10-03",
       "venue": "arXiv",
-      "citation_count": 0,
+      "citation_count": 259,
       "doi": null,
       "arxiv_id": "1910.01700v1",
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/1910.01700v1",
       "pdf_url": "https://arxiv.org/pdf/1910.01700v1",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/1910.01700",
       "source": "arxiv",
       "content_hash": "5054f95190d09b0eb7d2b53e1a1795c56877eab5a986150d8d6aa1a0f107f8cc",
       "placements": [
@@ -1445,7 +1494,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.922099Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1007",
@@ -1482,7 +1533,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.922099Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tqe.2022.3233526",
@@ -1495,7 +1547,7 @@
       "year": 2022,
       "publication_date": "2022-01-01",
       "venue": "IEEE Transactions on Quantum Engineering",
-      "citation_count": 64,
+      "citation_count": 43,
       "doi": "10.1109/tqe.2022.3233526",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1515,7 +1567,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.922099Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2112.00399",
@@ -1530,13 +1584,13 @@
       "year": 2021,
       "publication_date": "2021-12-01",
       "venue": "arXiv",
-      "citation_count": 48,
+      "citation_count": 0,
       "doi": "10.48550/arxiv.2112.00399",
       "arxiv_id": "2112.00399",
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2112.00399",
       "pdf_url": "https://arxiv.org/pdf/2112.00399",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2112.00399",
       "source": "openalex",
       "content_hash": "d44802ee8885176d7012ab220c1cbab518c1512bb250e6a3b7fa611bcd7ced0d",
       "placements": [
@@ -1550,7 +1604,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:54.421411Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2605.21349",
@@ -1585,7 +1641,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:54.421411Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.20944/preprints202509.2584.v1",
@@ -1618,7 +1676,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:54.421411Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.7753/ijcatr1312.1016",
@@ -1629,7 +1689,7 @@
       "year": 2026,
       "publication_date": "2026-01-02",
       "venue": "International Journal of Computer Applications Technology and Research",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.7753/ijcatr1312.1016",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1649,7 +1709,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:54.421411Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.47974/jdmsc-2534",
@@ -1667,7 +1729,7 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "venue": "Journal of Discrete Mathematical Sciences and Cryptography",
-      "citation_count": 2,
+      "citation_count": 0,
       "doi": "10.47974/jdmsc-2534",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1687,7 +1749,9 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T12:48:18.565988Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3020",
@@ -1722,7 +1786,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:50.551160Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1371/journal.pone.0333301",
@@ -1737,7 +1802,7 @@
       "year": 2025,
       "publication_date": "2025-11-11",
       "venue": "PLoS ONE",
-      "citation_count": 3,
+      "citation_count": 2,
       "doi": "10.1371/journal.pone.0333301",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1757,7 +1822,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:50.551160Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2020.3013250",
@@ -1772,7 +1839,7 @@
       "year": 2020,
       "publication_date": "2020-01-01",
       "venue": "IEEE Access",
-      "citation_count": 106,
+      "citation_count": 56,
       "doi": "10.1109/access.2020.3013250",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1792,7 +1859,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:50.551160Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tvlsi.2025.3649063",
@@ -1832,7 +1901,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:50.551160Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3200",
@@ -1868,7 +1939,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:14:33.375301Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2510.15721",
@@ -1882,7 +1954,7 @@
       "year": 2025,
       "publication_date": "2025-10-17",
       "venue": "arXiv",
-      "citation_count": 3,
+      "citation_count": 2,
       "doi": "10.48550/arxiv.2510.15721",
       "arxiv_id": "2510.15721",
       "semantic_scholar_id": null,
@@ -1902,7 +1974,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:02:56.949521Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.24707496",
@@ -1921,7 +1995,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.24707496",
       "pdf_url": "https://zenodo.org/records/24707497/files/pei-2026-erh-free-module-worst-to-average.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/24707497/files/pei-2026-erh-free-module-worst-to-average.pdf",
       "source": "openalex",
       "content_hash": "c3d37f5679f704d6e6f76f3ba3a9cc2b5fa30ea6e29ce00315d987efe35d343a",
       "placements": [
@@ -1935,7 +2009,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:02:56.949521Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1364",
@@ -1979,7 +2055,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:25.563264Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3308",
@@ -2012,7 +2089,8 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T12:49:21.871546Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2411",
@@ -2048,7 +2126,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:15:35.093086Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2609.15813",
@@ -2061,7 +2140,7 @@
       "year": 2026,
       "publication_date": "2026-09-14",
       "venue": "arXiv",
-      "citation_count": 2,
+      "citation_count": 3,
       "doi": "10.48550/arxiv.2609.15813",
       "arxiv_id": "2609.15813",
       "semantic_scholar_id": null,
@@ -2081,7 +2160,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:01.817310Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2042",
@@ -2115,7 +2196,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:01.817310Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1844",
@@ -2150,7 +2232,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:01.817310Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1755",
@@ -2195,7 +2278,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:02.632258Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1991",
@@ -2236,7 +2320,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:01.817310Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2605.20133",
@@ -2257,7 +2342,7 @@
       "semantic_scholar_id": null,
       "url": "https://arxiv.org/abs/2605.20133",
       "pdf_url": "https://arxiv.org/pdf/2605.20133",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2605.20133",
       "source": "openalex",
       "content_hash": "06267c8873d4107890df895494957524c8a580882434cf0229538d0dff42b1a0",
       "placements": [
@@ -2271,7 +2356,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:53.950846Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2608.03220",
@@ -2284,7 +2371,7 @@
       "year": 2026,
       "publication_date": "2026-08-04",
       "venue": "arXiv",
-      "citation_count": 5,
+      "citation_count": 4,
       "doi": "10.48550/arxiv.2608.03220",
       "arxiv_id": "2608.03220",
       "semantic_scholar_id": null,
@@ -2304,7 +2391,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:53.950846Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/s24134188",
@@ -2321,7 +2410,7 @@
       "year": 2024,
       "publication_date": "2024-06-27",
       "venue": "Sensors",
-      "citation_count": 53,
+      "citation_count": 38,
       "doi": "10.3390/s24134188",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2341,7 +2430,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:53.950846Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2261",
@@ -2376,7 +2467,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:53.950846Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "content_hash:af1992d719e7a0d9ba837a4e6474a7275caebdd66cee6b506edce4a5f8015d5d",
@@ -2410,7 +2502,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:03:53.950846Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3431725",
@@ -2425,7 +2518,7 @@
       "year": 2021,
       "publication_date": "2021-01-06",
       "venue": "Journal of the ACM",
-      "citation_count": 41,
+      "citation_count": 29,
       "doi": "10.1145/3431725",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2445,7 +2538,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:01.819424Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tetc.2022.3144101",
@@ -2463,7 +2558,7 @@
       "year": 2022,
       "publication_date": "2022-01-25",
       "venue": "IEEE Transactions on Emerging Topics in Computing",
-      "citation_count": 84,
+      "citation_count": 72,
       "doi": "10.1109/tetc.2022.3144101",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2483,7 +2578,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:01.819424Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/ab0ljb0kr",
@@ -2498,7 +2595,7 @@
       "year": 2026,
       "publication_date": "2026-05-04",
       "venue": "IACR Communications in Cryptology",
-      "citation_count": 4,
+      "citation_count": 1,
       "doi": "10.62056/ab0ljb0kr",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2518,7 +2615,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:01.819424Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3321",
@@ -2558,7 +2657,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:16:51.665060Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2078",
@@ -2600,7 +2700,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:16:51.665060Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2512",
@@ -2636,7 +2737,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:53.244590Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1630",
@@ -2672,7 +2774,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:53.244590Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tit.2018.2804444",
@@ -2709,7 +2812,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:53.244590Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/982",
@@ -2745,7 +2850,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:53.244590Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2025/2218",
@@ -2780,7 +2886,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:53.244590Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2609.37429",
@@ -2814,7 +2921,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:00.816245Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2139",
@@ -2847,7 +2956,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:00.816245Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2635",
@@ -2880,7 +2990,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:00.816245Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3041",
@@ -2915,7 +3026,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:00.816245Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3191",
@@ -2948,7 +3060,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:00.816245Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1080/23742917.2025.2611820",
@@ -2983,7 +3096,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:52.018378Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1618",
@@ -3025,7 +3140,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:52.018378Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1016/j.bcra.2026.100525",
@@ -3043,7 +3159,7 @@
       "year": 2026,
       "publication_date": "2026-07-01",
       "venue": "Blockchain Research and Applications",
-      "citation_count": 2,
+      "citation_count": 1,
       "doi": "10.1016/j.bcra.2026.100525",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3063,7 +3179,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:52.018378Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s00145-022-09430-6",
@@ -3079,7 +3197,7 @@
       "year": 2022,
       "publication_date": "2022-07-01",
       "venue": "Journal of Cryptology",
-      "citation_count": 22,
+      "citation_count": 23,
       "doi": "10.1007/s00145-022-09430-6",
       "arxiv_id": "2008.01834v1",
       "semantic_scholar_id": null,
@@ -3099,7 +3217,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:52.018378Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1642",
@@ -3134,7 +3254,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:05:52.018378Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tit.2024.3457150",
@@ -3149,7 +3270,7 @@
       "year": 2024,
       "publication_date": "2024-09-10",
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 17,
+      "citation_count": 20,
       "doi": "10.1109/tit.2024.3457150",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3169,7 +3290,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:00.010789Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1512",
@@ -3203,7 +3326,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:00.010789Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.47974/jdmsc-2856",
@@ -3219,7 +3343,7 @@
       "year": 2026,
       "publication_date": "2026-09-30",
       "venue": "Journal of Discrete Mathematical Sciences and Cryptography",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.47974/jdmsc-2856",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3239,7 +3363,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:00.010789Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3567426",
@@ -3254,7 +3380,7 @@
       "year": 2024,
       "publication_date": "2024-03-27",
       "venue": "ACM Transactions on Embedded Computing Systems",
-      "citation_count": 16,
+      "citation_count": 12,
       "doi": "10.1145/3567426",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3274,7 +3400,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:47.114344Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/computation12060125",
@@ -3290,7 +3418,7 @@
       "year": 2024,
       "publication_date": "2024-06-15",
       "venue": "Computation",
-      "citation_count": 16,
+      "citation_count": 8,
       "doi": "10.3390/computation12060125",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3310,7 +3438,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:47.114344Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2026.i3.958-981",
@@ -3328,7 +3458,7 @@
       "year": 2026,
       "publication_date": "2026-07-17",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 3,
+      "citation_count": 1,
       "doi": "10.46586/tches.v2026.i3.958-981",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3348,7 +3478,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:47.114344Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.11650/tjm/251110",
@@ -3364,7 +3496,7 @@
       "year": 2026,
       "publication_date": "2026-02-10",
       "venue": "Taiwanese Journal of Mathematics",
-      "citation_count": 2,
+      "citation_count": 18,
       "doi": "10.11650/tjm/251110",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3384,7 +3516,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:52.442990Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1587/transfun.2026cip0014",
@@ -3401,7 +3535,7 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "venue": "IEICE Transactions on Fundamentals of Electronics Communications and Computer Sciences",
-      "citation_count": 2,
+      "citation_count": 0,
       "doi": "10.1587/transfun.2026cip0014",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3421,7 +3555,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:52.442990Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/827",
@@ -3454,7 +3590,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:06:52.442990Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1031",
@@ -3501,7 +3638,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:22.665080Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1515/jmc-2022-0007",
@@ -3514,7 +3652,7 @@
       "year": 2022,
       "publication_date": "2022-01-01",
       "venue": "Journal of Mathematical Cryptology",
-      "citation_count": 13,
+      "citation_count": 7,
       "doi": "10.1515/jmc-2022-0007",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3534,7 +3672,9 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T12:54:19.188932Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1516",
@@ -3570,7 +3710,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:21:06.496740Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1140/epjqt/s40507-024-00295-1",
@@ -3587,7 +3728,7 @@
       "year": 2024,
       "publication_date": "2024-12-01",
       "venue": "EPJ Quantum Technology",
-      "citation_count": 10,
+      "citation_count": 9,
       "doi": "10.1140/epjqt/s40507-024-00295-1",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3607,7 +3748,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:07:47.381987Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1099",
@@ -3649,7 +3792,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:07:47.381987Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1049/2024/9991841",
@@ -3664,7 +3808,7 @@
       "year": 2024,
       "publication_date": "2024-01-01",
       "venue": "IET Information Security",
-      "citation_count": 5,
+      "citation_count": 0,
       "doi": "10.1049/2024/9991841",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3684,7 +3828,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:07:47.381987Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/info16070617",
@@ -3699,7 +3845,7 @@
       "year": 2025,
       "publication_date": "2025-07-19",
       "venue": "Information",
-      "citation_count": 21,
+      "citation_count": 15,
       "doi": "10.3390/info16070617",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3719,7 +3865,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:45.048442Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tcsii.2024.3442228",
@@ -3735,7 +3883,7 @@
       "year": 2024,
       "publication_date": "2024-08-12",
       "venue": "IEEE Transactions on Circuits & Systems II Express Briefs",
-      "citation_count": 40,
+      "citation_count": 29,
       "doi": "10.1109/tcsii.2024.3442228",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3755,7 +3903,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:45.048442Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2026.i2.272-295",
@@ -3770,7 +3920,7 @@
       "year": 2026,
       "publication_date": "2026-04-23",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 7,
+      "citation_count": 4,
       "doi": "10.46586/tches.v2026.i2.272-295",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3790,7 +3940,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:45.048442Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2508.01694",
@@ -3803,7 +3955,7 @@
       "year": 2025,
       "publication_date": "2025-08-03",
       "venue": "arXiv",
-      "citation_count": 10,
+      "citation_count": 7,
       "doi": "10.48550/arxiv.2508.01694",
       "arxiv_id": "2508.01694",
       "semantic_scholar_id": null,
@@ -3823,7 +3975,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:45.048442Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/cryptography10040047",
@@ -3837,7 +3991,7 @@
       "year": 2026,
       "publication_date": "2026-07-10",
       "venue": "Cryptography",
-      "citation_count": 2,
+      "citation_count": 1,
       "doi": "10.3390/cryptography10040047",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3857,7 +4011,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:22:17.882884Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2024.3370470",
@@ -3872,7 +4028,7 @@
       "year": 2024,
       "publication_date": "2024-01-01",
       "venue": "IEEE Access",
-      "citation_count": 28,
+      "citation_count": 29,
       "doi": "10.1109/access.2024.3370470",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3892,7 +4048,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:40.547404Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2601.20917",
@@ -3905,7 +4063,7 @@
       "year": 2026,
       "publication_date": "2026-01-28",
       "venue": "arXiv",
-      "citation_count": 4,
+      "citation_count": 0,
       "doi": "10.48550/arxiv.2601.20917",
       "arxiv_id": "2601.20917",
       "semantic_scholar_id": null,
@@ -3925,7 +4083,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:40.547404Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2567",
@@ -3958,7 +4118,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:40.547404Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tifs.2025.3643784",
@@ -3977,7 +4138,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Transactions on Information Forensics and Security",
-      "citation_count": 6,
+      "citation_count": 7,
       "doi": "10.1109/tifs.2025.3643784",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3997,7 +4158,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:40.547404Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tdsc.2024.3494835",
@@ -4013,7 +4176,7 @@
       "year": 2024,
       "publication_date": "2024-11-08",
       "venue": "IEEE Transactions on Dependable and Secure Computing",
-      "citation_count": 21,
+      "citation_count": 20,
       "doi": "10.1109/tdsc.2024.3494835",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4033,7 +4196,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:40.547404Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3728469",
@@ -4050,7 +4215,7 @@
       "year": 2025,
       "publication_date": "2025-09-12",
       "venue": "ACM Transactions on Embedded Computing Systems",
-      "citation_count": 33,
+      "citation_count": 22,
       "doi": "10.1145/3728469",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4070,7 +4235,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:40.813493Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62311/nesx/rp-f22026",
@@ -4083,7 +4250,7 @@
       "year": 2026,
       "publication_date": "2026-02-28",
       "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
-      "citation_count": 133,
+      "citation_count": 2,
       "doi": "10.62311/nesx/rp-f22026",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4113,7 +4280,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:55.826448Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2899",
@@ -4148,7 +4317,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:40.813493Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tvlsi.2025.3543352",
@@ -4165,7 +4335,7 @@
       "year": 2025,
       "publication_date": "2025-03-06",
       "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
-      "citation_count": 17,
+      "citation_count": 12,
       "doi": "10.1109/tvlsi.2025.3543352",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4185,7 +4355,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:40.813493Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.68281/jics.theitap.2026.1.4",
@@ -4200,7 +4372,7 @@
       "year": 2026,
       "publication_date": "2026-09-18",
       "venue": "Journal of Information and Cybersecurity",
-      "citation_count": 2,
+      "citation_count": 0,
       "doi": "10.68281/jics.theitap.2026.1.4",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4220,7 +4392,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:40.813493Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2025.i1.203-226",
@@ -4242,7 +4416,7 @@
       "year": 2024,
       "publication_date": "2024-12-09",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 43,
+      "citation_count": 38,
       "doi": "10.46586/tches.v2025.i1.203-226",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4262,7 +4436,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:53.128067Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2505.24509",
@@ -4298,7 +4474,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:53.128067Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1610",
@@ -4332,7 +4510,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:09:53.128067Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tifs.2025.3595678",
@@ -4351,7 +4530,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Transactions on Information Forensics and Security",
-      "citation_count": 7,
+      "citation_count": 5,
       "doi": "10.1109/tifs.2025.3595678",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4371,7 +4550,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:10:39.816749Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1747",
@@ -4404,7 +4585,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:10:39.816749Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2024.i2.403-425",
@@ -4420,7 +4602,7 @@
       "year": 2024,
       "publication_date": "2024-03-12",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 11,
+      "citation_count": 9,
       "doi": "10.46586/tches.v2024.i2.403-425",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4440,7 +4622,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:10:39.816749Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tc.2025.3558044",
@@ -4455,7 +4639,7 @@
       "year": 2025,
       "publication_date": "2025-04-04",
       "venue": "IEEE Transactions on Computers",
-      "citation_count": 19,
+      "citation_count": 17,
       "doi": "10.1109/tc.2025.3558044",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4475,7 +4659,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:10:57.625636Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2538",
@@ -4511,7 +4697,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:10:57.625636Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2025.i4.254-289",
@@ -4545,7 +4732,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:10:57.625636Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.30837/rt.2022.3.210.05",
@@ -4560,7 +4749,7 @@
       "year": 2022,
       "publication_date": "2022-09-28",
       "venue": "Radiotekhnika",
-      "citation_count": 784,
+      "citation_count": 785,
       "doi": "10.30837/rt.2022.3.210.05",
       "arxiv_id": null,
       "semantic_scholar_id": "5fdbbb3b96937cc0a5e10acf8714990098be70d4",
@@ -4580,7 +4769,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:11:41.855758Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s10623-025-01738-1",
@@ -4596,7 +4787,7 @@
       "year": 2025,
       "publication_date": "2025-12-24",
       "venue": "Designs Codes and Cryptography",
-      "citation_count": 9,
+      "citation_count": 11,
       "doi": "10.1007/s10623-025-01738-1",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4616,7 +4807,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:11:41.855758Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/math10152579",
@@ -4632,7 +4825,7 @@
       "year": 2022,
       "publication_date": "2022-07-25",
       "venue": "Mathematics",
-      "citation_count": 46,
+      "citation_count": 19,
       "doi": "10.3390/math10152579",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4652,7 +4845,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:11:41.855758Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2021.i1.451-472",
@@ -4668,7 +4863,7 @@
       "year": 2020,
       "publication_date": "2020-12-03",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 77,
+      "citation_count": 63,
       "doi": "10.46586/tches.v2021.i1.451-472",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4688,7 +4883,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:00.332095Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3665224",
@@ -4701,7 +4898,7 @@
       "year": 2024,
       "publication_date": "2024-06-06",
       "venue": "Communications of the ACM",
-      "citation_count": 21,
+      "citation_count": 3,
       "doi": "10.1145/3665224",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4721,7 +4918,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:00.332095Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1591",
@@ -4754,7 +4953,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:00.332095Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2610.27506",
@@ -4790,7 +4990,9 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T12:58:50.268312Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/298",
@@ -4824,7 +5026,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:27:07.562250Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41598-024-66841-0",
@@ -4838,7 +5041,7 @@
       "year": 2024,
       "publication_date": "2024-07-16",
       "venue": "Scientific Reports",
-      "citation_count": 3,
+      "citation_count": 4,
       "doi": "10.1038/s41598-024-66841-0",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4858,7 +5061,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:37.025229Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2733",
@@ -4895,7 +5100,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:37.025229Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1049/ise2.12092",
@@ -4910,7 +5116,7 @@
       "year": 2022,
       "publication_date": "2022-09-03",
       "venue": "IET Information Security",
-      "citation_count": 51,
+      "citation_count": 12,
       "doi": "10.1049/ise2.12092",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4930,7 +5136,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:37.025229Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1142/s1793042125500708",
@@ -4944,7 +5152,7 @@
       "year": 2025,
       "publication_date": "2025-05-03",
       "venue": "International Journal of Number Theory",
-      "citation_count": 2,
+      "citation_count": 0,
       "doi": "10.1142/s1793042125500708",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4964,7 +5172,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:02.632258Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2186",
@@ -4999,7 +5209,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:02.632258Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2736",
@@ -5037,7 +5248,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:02.632258Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2025.i4.817-847",
@@ -5073,7 +5285,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:37.024859Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2023.i4.58-79",
@@ -5095,7 +5309,7 @@
       "year": 2023,
       "publication_date": "2023-08-31",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 75,
+      "citation_count": 56,
       "doi": "10.46586/tches.v2023.i4.58-79",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5115,7 +5329,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:37.024859Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2023.i4.188-210",
@@ -5133,7 +5349,7 @@
       "year": 2023,
       "publication_date": "2023-08-31",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 50,
+      "citation_count": 44,
       "doi": "10.46586/tches.v2023.i4.188-210",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5153,7 +5369,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:37.024859Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2024.i2.795-818",
@@ -5170,7 +5388,7 @@
       "year": 2024,
       "publication_date": "2024-03-12",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 22,
+      "citation_count": 24,
       "doi": "10.46586/tches.v2024.i2.795-818",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5190,7 +5408,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:13:37.024859Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2025.i2.209-234",
@@ -5212,7 +5432,7 @@
       "year": 2025,
       "publication_date": "2025-03-04",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 60,
+      "citation_count": 49,
       "doi": "10.46586/tches.v2025.i2.209-234",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5242,7 +5462,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:08:45.048442Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1418",
@@ -5288,7 +5510,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:18.632196Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2933",
@@ -5322,7 +5545,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:14:09.214589Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/820",
@@ -5356,7 +5580,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:14:09.214589Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2024.i3.174-199",
@@ -5372,7 +5597,7 @@
       "year": 2024,
       "publication_date": "2024-07-18",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 32,
+      "citation_count": 36,
       "doi": "10.46586/tches.v2024.i3.174-199",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5392,7 +5617,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:14:28.932602Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3762186",
@@ -5408,7 +5635,7 @@
       "year": 2025,
       "publication_date": "2025-09-13",
       "venue": "ACM Transactions on Embedded Computing Systems",
-      "citation_count": 14,
+      "citation_count": 8,
       "doi": "10.1145/3762186",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5428,7 +5655,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:14:28.932602Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2023.i4.262-286",
@@ -5448,7 +5677,7 @@
       "year": 2023,
       "publication_date": "2023-08-31",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 22,
+      "citation_count": 19,
       "doi": "10.46586/tches.v2023.i4.262-286",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5468,7 +5697,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:14:28.932602Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2024.i2.844-869",
@@ -5506,7 +5737,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:14:28.932602Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.25139187",
@@ -5525,7 +5758,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.25139187",
       "pdf_url": "https://zenodo.org/records/25139188/files/c6-trichotomy.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/25139188/files/c6-trichotomy.pdf",
       "source": "openalex",
       "content_hash": "363739150e70af2b506f29cbf087134f26df63d3d6c7fa5ee6570c204c555349",
       "placements": [
@@ -5539,7 +5772,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:18.718111Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/e27121242",
@@ -5555,7 +5790,7 @@
       "year": 2025,
       "publication_date": "2025-12-08",
       "venue": "Entropy",
-      "citation_count": 11,
+      "citation_count": 7,
       "doi": "10.3390/e27121242",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5575,7 +5810,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:30:03.064299Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2370",
@@ -5610,7 +5847,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:18.718111Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2365",
@@ -5645,7 +5883,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:30:03.064299Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s44007-024-00111-3",
@@ -5661,7 +5900,7 @@
       "year": 2024,
       "publication_date": "2024-06-07",
       "venue": "La Matematica",
-      "citation_count": 4,
+      "citation_count": 15,
       "doi": "10.1007/s44007-024-00111-3",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5681,7 +5920,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:25.563264Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/ahey76bm",
@@ -5716,7 +5957,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:25.563264Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2512.06411",
@@ -5730,7 +5973,7 @@
       "year": 2025,
       "publication_date": "2025-12-06",
       "venue": "arXiv",
-      "citation_count": 2,
+      "citation_count": 1,
       "doi": "10.48550/arxiv.2512.06411",
       "arxiv_id": "2512.06411",
       "semantic_scholar_id": null,
@@ -5750,7 +5993,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:25.563264Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tifs.2025.3539943",
@@ -5764,7 +6009,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Transactions on Information Forensics and Security",
-      "citation_count": 11,
+      "citation_count": 8,
       "doi": "10.1109/tifs.2025.3539943",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5784,7 +6029,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:20.614807Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2268",
@@ -5818,7 +6065,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:20.614807Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2611.27909",
@@ -5852,7 +6100,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:20.614807Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.21203/rs.3.rs-9698022/v1",
@@ -5887,7 +6137,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:20.614807Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tpds.2024.3453289",
@@ -5905,7 +6157,7 @@
       "year": 2024,
       "publication_date": "2024-09-03",
       "venue": "IEEE Transactions on Parallel and Distributed Systems",
-      "citation_count": 48,
+      "citation_count": 40,
       "doi": "10.1109/tpds.2024.3453289",
       "arxiv_id": "2211.12265v2",
       "semantic_scholar_id": null,
@@ -5925,7 +6177,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:24.462048Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3056",
@@ -5959,7 +6213,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:24.462048Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3569456",
@@ -5978,7 +6233,7 @@
       "year": 2023,
       "publication_date": "2023-06-20",
       "venue": "ACM Transactions on Reconfigurable Technology and Systems",
-      "citation_count": 44,
+      "citation_count": 34,
       "doi": "10.1145/3569456",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5998,7 +6253,9 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T13:03:56.974214Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.32604/cmc.2025.072887",
@@ -6011,7 +6268,7 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
-      "citation_count": 10,
+      "citation_count": 9,
       "doi": "10.32604/cmc.2025.072887",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6031,7 +6288,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:24.462048Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/cryptography10010011",
@@ -6047,7 +6306,7 @@
       "year": 2026,
       "publication_date": "2026-02-12",
       "venue": "Cryptography",
-      "citation_count": 8,
+      "citation_count": 5,
       "doi": "10.3390/cryptography10010011",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6067,7 +6326,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:17:12.816936Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2604.04191",
@@ -6081,7 +6342,7 @@
       "year": 2026,
       "publication_date": "2026-04-05",
       "venue": "arXiv",
-      "citation_count": 2,
+      "citation_count": 0,
       "doi": "10.48550/arxiv.2604.04191",
       "arxiv_id": "2604.04191",
       "semantic_scholar_id": null,
@@ -6101,7 +6362,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:17:12.816936Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.15662/ijeetr.2024.0604014",
@@ -6114,7 +6377,7 @@
       "year": 2024,
       "publication_date": "2024-07-10",
       "venue": "International Journal of Engineering & Extended Technologies Research",
-      "citation_count": 6,
+      "citation_count": 1,
       "doi": "10.15662/ijeetr.2024.0604014",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6144,7 +6407,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:29:57.549186Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2604.24869",
@@ -6158,7 +6423,7 @@
       "year": 2026,
       "publication_date": "2026-04-27",
       "venue": "arXiv",
-      "citation_count": 6,
+      "citation_count": 3,
       "doi": "10.48550/arxiv.2604.24869",
       "arxiv_id": "2604.24869",
       "semantic_scholar_id": null,
@@ -6178,7 +6443,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:17:12.816936Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1016/j.future.2025.108062",
@@ -6193,7 +6460,7 @@
       "year": 2025,
       "publication_date": "2025-07-31",
       "venue": "Future Generation Computer Systems",
-      "citation_count": 77,
+      "citation_count": 58,
       "doi": "10.1016/j.future.2025.108062",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6213,7 +6480,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:17:24.331466Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/ahee0iuc",
@@ -6229,7 +6498,7 @@
       "year": 2024,
       "publication_date": "2024-07-08",
       "venue": "IACR Communications in Cryptology",
-      "citation_count": 64,
+      "citation_count": 47,
       "doi": "10.62056/ahee0iuc",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6259,7 +6528,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:41.521845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2605.02978",
@@ -6272,7 +6543,7 @@
       "year": 2026,
       "publication_date": "2026-05-04",
       "venue": "arXiv",
-      "citation_count": 6,
+      "citation_count": 4,
       "doi": "10.48550/arxiv.2605.02978",
       "arxiv_id": "2605.02978",
       "semantic_scholar_id": null,
@@ -6292,7 +6563,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:17:24.331466Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.54097/wyn6tw24",
@@ -6325,7 +6598,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:33:11.864534Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.56553/popets-2024-0148",
@@ -6339,7 +6614,7 @@
       "year": 2024,
       "publication_date": "2024-10-01",
       "venue": "Proceedings on Privacy Enhancing Technologies",
-      "citation_count": 18,
+      "citation_count": 12,
       "doi": "10.56553/popets-2024-0148",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6359,7 +6634,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:11.722227Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/cryptography10030028",
@@ -6376,7 +6653,7 @@
       "year": 2026,
       "publication_date": "2026-04-23",
       "venue": "Cryptography",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.3390/cryptography10030028",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6396,7 +6673,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:11.722227Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.13140/rg.2.2.21526.00325",
@@ -6415,7 +6694,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.13140/rg.2.2.21526.00325",
       "pdf_url": "https://zenodo.org/records/20261943/files/harvest-now-decrypt-later-pqc-threat-model.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/20261943/files/harvest-now-decrypt-later-pqc-threat-model.pdf",
       "source": "openalex",
       "content_hash": "51cf00b1e76a895a8f20c52e5f683d2d2b62143ee424264638c07329237b0124",
       "placements": [
@@ -6429,7 +6708,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:11.722227Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1638",
@@ -6464,7 +6745,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:33:57.585462Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2603.28728",
@@ -6479,7 +6761,7 @@
       "year": 2026,
       "publication_date": "2026-03-30",
       "venue": "arXiv",
-      "citation_count": 11,
+      "citation_count": 5,
       "doi": "10.48550/arxiv.2603.28728",
       "arxiv_id": "2603.28728",
       "semantic_scholar_id": null,
@@ -6499,7 +6781,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:16.030295Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/electronics15153340",
@@ -6514,7 +6798,7 @@
       "year": 2026,
       "publication_date": "2026-07-28",
       "venue": "Electronics",
-      "citation_count": 3,
+      "citation_count": 2,
       "doi": "10.3390/electronics15153340",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6534,7 +6818,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:16.030295Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.56553/popets-2024-0128",
@@ -6548,7 +6834,7 @@
       "year": 2024,
       "publication_date": "2024-10-01",
       "venue": "Proceedings on Privacy Enhancing Technologies",
-      "citation_count": 10,
+      "citation_count": 4,
       "doi": "10.56553/popets-2024-0128",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6568,7 +6854,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:16.030295Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.21775667",
@@ -6587,7 +6875,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.21775667",
       "pdf_url": "https://zenodo.org/records/21775775/files/Keys%20Too%20Large%20to%20Share.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/21775775/files/Keys%20Too%20Large%20to%20Share.pdf",
       "source": "openalex",
       "content_hash": "c5c067759f9a7b40b4e3629d4fdbb933a184de84d59392cc6ef7bc1e8cdc82d4",
       "placements": [
@@ -6601,7 +6889,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:34:15.567674Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1140/epjqt/s40507-025-00425-3",
@@ -6618,7 +6908,7 @@
       "year": 2025,
       "publication_date": "2025-11-10",
       "venue": "EPJ Quantum Technology",
-      "citation_count": 30,
+      "citation_count": 25,
       "doi": "10.1140/epjqt/s40507-025-00425-3",
       "arxiv_id": "2411.04030v2",
       "semantic_scholar_id": null,
@@ -6648,7 +6938,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:02.825280Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.31449/inf.v49i35.12156",
@@ -6667,7 +6959,7 @@
       "year": 2025,
       "publication_date": "2025-12-16",
       "venue": "Informatica",
-      "citation_count": 6,
+      "citation_count": 5,
       "doi": "10.31449/inf.v49i35.12156",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6687,7 +6979,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:07.950328Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/jiot.2026.3698543",
@@ -6721,7 +7015,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:07.950328Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2025/2107",
@@ -6755,7 +7051,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:07.950328Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.14569/ijacsa.2025.0160462",
@@ -6774,7 +7071,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "International Journal of Advanced Computer Science and Applications",
-      "citation_count": 23,
+      "citation_count": 12,
       "doi": "10.14569/ijacsa.2025.0160462",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6794,7 +7091,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:09.013382Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.9734/jerr/2025/v27i41466",
@@ -6807,7 +7106,7 @@
       "year": 2025,
       "publication_date": "2025-04-07",
       "venue": "Journal of Engineering Research and Reports",
-      "citation_count": 23,
+      "citation_count": 6,
       "doi": "10.9734/jerr/2025/v27i41466",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6827,7 +7126,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:09.013382Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/625",
@@ -6868,7 +7169,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:09.013382Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1161",
@@ -6925,7 +7227,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:33:50.418852Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48084/etasr.10141",
@@ -6939,7 +7242,7 @@
       "year": 2025,
       "publication_date": "2025-04-03",
       "venue": "Engineering Technology & Applied Science Research",
-      "citation_count": 77,
+      "citation_count": 53,
       "doi": "10.48084/etasr.10141",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6959,7 +7262,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:06.524561Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/235",
@@ -6996,7 +7301,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:06.524561Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/electronics15102132",
@@ -7039,7 +7345,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:06.925099Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1002/spy2.200",
@@ -7055,7 +7363,7 @@
       "year": 2021,
       "publication_date": "2021-12-09",
       "venue": "Security and Privacy",
-      "citation_count": 150,
+      "citation_count": 94,
       "doi": "10.1002/spy2.200",
       "arxiv_id": "2206.10473v1",
       "semantic_scholar_id": null,
@@ -7075,7 +7383,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:06.524561Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/comst.2025.3567439",
@@ -7090,7 +7400,7 @@
       "year": 2025,
       "publication_date": "2025-05-06",
       "venue": "IEEE Communications Surveys & Tutorials",
-      "citation_count": 71,
+      "citation_count": 34,
       "doi": "10.1109/comst.2025.3567439",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7110,7 +7420,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:36:37.269049Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2608.13138",
@@ -7147,7 +7459,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:09.738354Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/jsac.2025.3568011",
@@ -7165,7 +7479,7 @@
       "year": 2025,
       "publication_date": "2025-05-13",
       "venue": "IEEE Journal on Selected Areas in Communications",
-      "citation_count": 76,
+      "citation_count": 61,
       "doi": "10.1109/jsac.2025.3568011",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7185,7 +7499,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:09.738354Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.56726/irjmets100540",
@@ -7216,7 +7532,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:09.738354Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1832",
@@ -7252,7 +7570,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:02.825280Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2023.3347914",
@@ -7269,7 +7588,7 @@
       "year": 2023,
       "publication_date": "2023-12-28",
       "venue": "IEEE Access",
-      "citation_count": 18,
+      "citation_count": 13,
       "doi": "10.1109/access.2023.3347914",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7289,7 +7608,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:02.825280Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.22541/au.177490757.79743995/v1",
@@ -7322,7 +7643,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:02.825280Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2024.3374645",
@@ -7337,7 +7660,7 @@
       "year": 2024,
       "publication_date": "2024-01-01",
       "venue": "IEEE Access",
-      "citation_count": 36,
+      "citation_count": 27,
       "doi": "10.1109/access.2024.3374645",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7357,7 +7680,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:05.588032Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1086",
@@ -7390,7 +7715,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:05.588032Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/817",
@@ -7423,7 +7749,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:37:50.378361Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2025.3600068",
@@ -7439,7 +7766,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Access",
-      "citation_count": 22,
+      "citation_count": 13,
       "doi": "10.1109/access.2025.3600068",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7459,7 +7786,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:40.334971Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1703",
@@ -7512,7 +7841,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:33:11.864534Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.36227/techrxiv.176118722.22701360/v1",
@@ -7525,7 +7855,7 @@
       "year": 2025,
       "publication_date": "2025-10-23",
       "venue": "TechRxiv",
-      "citation_count": 4,
+      "citation_count": 1,
       "doi": "10.36227/techrxiv.176118722.22701360/v1",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7545,7 +7875,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:40.334971Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.51483/ijaiml.6.1s.2026.695-703",
@@ -7581,7 +7913,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:40.334971Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/a3qj89n4e",
@@ -7600,7 +7934,7 @@
       "year": 2024,
       "publication_date": "2024-04-09",
       "venue": "IACR Communications in Cryptology",
-      "citation_count": 53,
+      "citation_count": 30,
       "doi": "10.62056/a3qj89n4e",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7620,7 +7954,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:04.224287Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/781",
@@ -7654,7 +7990,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:04.224287Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s00145-024-09513-6",
@@ -7668,7 +8005,7 @@
       "year": 2024,
       "publication_date": "2024-08-19",
       "venue": "Journal of Cryptology",
-      "citation_count": 31,
+      "citation_count": 4,
       "doi": "10.1007/s00145-024-09513-6",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7688,7 +8025,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:04.224287Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2025/1844",
@@ -7721,7 +8060,8 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T13:11:19.669290Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2609.21273",
@@ -7755,7 +8095,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:32.936596Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.58414/scientifictemper.2026.17.01.01",
@@ -7769,7 +8111,7 @@
       "year": 2026,
       "publication_date": "2026-01-30",
       "venue": "THE SCIENTIFIC TEMPER",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.58414/scientifictemper.2026.17.01.01",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7789,7 +8131,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:32.936596Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2297",
@@ -7822,7 +8166,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:32.936596Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.24904229",
@@ -7841,7 +8186,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.24904229",
       "pdf_url": "https://zenodo.org/records/24904230/files/pqc-brief-before-hardware-freeze.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/24904230/files/pqc-brief-before-hardware-freeze.pdf",
       "source": "openalex",
       "content_hash": "1aa0c524999630d742f0a395572aabf74a907d4c59f082022e96241c473c6b40",
       "placements": [
@@ -7855,7 +8200,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:39:21.468026Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "content_hash:dad6d0edf7e490beb37f4812f90313e54f2b2089ed14998deeb93c618cb379c5",
@@ -7888,7 +8235,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:14.631734Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2508.14011",
@@ -7909,7 +8257,7 @@
       "semantic_scholar_id": null,
       "url": "https://arxiv.org/abs/2508.14011",
       "pdf_url": "https://arxiv.org/pdf/2508.14011",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2508.14011",
       "source": "openalex",
       "content_hash": "7a608816bdb224dbb7aff4f971352a343a30e10a8daded9138777396a403abfb",
       "placements": [
@@ -7923,7 +8271,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:14.631734Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2260",
@@ -7959,7 +8309,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:40:25.163547Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/256",
@@ -7996,7 +8347,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:40:25.163547Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2024.3435451",
@@ -8011,7 +8363,7 @@
       "year": 2024,
       "publication_date": "2024-01-01",
       "venue": "IEEE Access",
-      "citation_count": 19,
+      "citation_count": 15,
       "doi": "10.1109/access.2024.3435451",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8031,7 +8383,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:37.428256Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48084/etasr.17148",
@@ -8065,7 +8419,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:37.428256Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tvlsi.2022.3179459",
@@ -8081,7 +8437,7 @@
       "year": 2022,
       "publication_date": "2022-06-29",
       "venue": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
-      "citation_count": 67,
+      "citation_count": 55,
       "doi": "10.1109/tvlsi.2022.3179459",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8101,7 +8457,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:37.428256Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2021.i4.173-214",
@@ -8118,7 +8476,7 @@
       "year": 2021,
       "publication_date": "2021-08-11",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 169,
+      "citation_count": 144,
       "doi": "10.46586/tches.v2021.i4.173-214",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8138,7 +8496,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:37.428256Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2024.i3.99-135",
@@ -8155,7 +8515,7 @@
       "year": 2024,
       "publication_date": "2024-07-18",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 40,
+      "citation_count": 25,
       "doi": "10.46586/tches.v2024.i3.99-135",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8175,7 +8535,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:18.762845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/jiot.2025.3635477",
@@ -8191,7 +8553,7 @@
       "year": 2025,
       "publication_date": "2025-11-20",
       "venue": "IEEE Internet of Things Journal",
-      "citation_count": 8,
+      "citation_count": 5,
       "doi": "10.1109/jiot.2025.3635477",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8211,7 +8573,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:18.762845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tcsii.2024.3465273",
@@ -8225,7 +8589,7 @@
       "year": 2024,
       "publication_date": "2024-09-20",
       "venue": "IEEE Transactions on Circuits & Systems II Express Briefs",
-      "citation_count": 33,
+      "citation_count": 28,
       "doi": "10.1109/tcsii.2024.3465273",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8245,7 +8609,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:18.762845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tc.2023.3296899",
@@ -8262,7 +8628,7 @@
       "year": 2023,
       "publication_date": "2023-07-25",
       "venue": "IEEE Transactions on Computers",
-      "citation_count": 76,
+      "citation_count": 59,
       "doi": "10.1109/tc.2023.3296899",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8282,7 +8648,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:18.762845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s11227-025-08178-7",
@@ -8296,7 +8664,7 @@
       "year": 2026,
       "publication_date": "2026-01-27",
       "venue": "The Journal of Supercomputing",
-      "citation_count": 6,
+      "citation_count": 4,
       "doi": "10.1007/s11227-025-08178-7",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8316,7 +8684,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:37.818290Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1451",
@@ -8351,7 +8721,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:37.818290Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2066",
@@ -8386,7 +8757,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:37.818290Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/computers15050328",
@@ -8421,7 +8793,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:24:37.818290Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.47839/ijc.24.3.4184",
@@ -8455,7 +8829,9 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T13:14:28.263453Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.21129320",
@@ -8474,7 +8850,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.21129320",
       "pdf_url": "https://zenodo.org/records/22563455/files/verso.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/22563455/files/verso.pdf",
       "source": "openalex",
       "content_hash": "9e3d06d46a611a2765d47a943bcaa26b04dd9846d1d9a5d43e9ad6145d2237bb",
       "placements": [
@@ -8498,7 +8874,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:06.925099Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2201",
@@ -8535,7 +8913,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:22.665080Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/computers15020116",
@@ -8551,7 +8930,7 @@
       "year": 2026,
       "publication_date": "2026-02-09",
       "venue": "Computers",
-      "citation_count": 12,
+      "citation_count": 9,
       "doi": "10.3390/computers15020116",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8571,7 +8950,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:41.521845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2026.3682760",
@@ -8586,7 +8967,7 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "venue": "IEEE Access",
-      "citation_count": 5,
+      "citation_count": 3,
       "doi": "10.1109/access.2026.3682760",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8606,7 +8987,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:41.521845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2025.3554010",
@@ -8625,7 +9008,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Access",
-      "citation_count": 24,
+      "citation_count": 17,
       "doi": "10.1109/access.2025.3554010",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8645,7 +9028,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:41.521845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2309.16493",
@@ -8660,13 +9045,13 @@
       "year": 2023,
       "publication_date": "2023-09-28",
       "venue": "arXiv",
-      "citation_count": 7,
+      "citation_count": 3,
       "doi": "10.48550/arxiv.2309.16493",
       "arxiv_id": "2309.16493",
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2309.16493",
       "pdf_url": "https://arxiv.org/pdf/2309.16493",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2309.16493",
       "source": "openalex",
       "content_hash": "1ee8af2be084c1c64f6740228ec3197f3f32718dcbea10805a1e4d38fa748569",
       "placements": [
@@ -8680,7 +9065,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:18.632196Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3563037",
@@ -8695,7 +9082,7 @@
       "year": 2023,
       "publication_date": "2023-04-14",
       "venue": "ACM Transactions on Privacy and Security",
-      "citation_count": 34,
+      "citation_count": 30,
       "doi": "10.1145/3563037",
       "arxiv_id": "2209.01129v1",
       "semantic_scholar_id": null,
@@ -8715,7 +9102,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:18.632196Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2026.3674870",
@@ -8752,7 +9141,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:18.632196Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2026.i2.347-371",
@@ -8769,7 +9160,7 @@
       "year": 2026,
       "publication_date": "2026-04-23",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 4,
+      "citation_count": 2,
       "doi": "10.46586/tches.v2026.i2.347-371",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8789,7 +9180,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:53.135703Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2287",
@@ -8823,7 +9216,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:53.135703Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/728",
@@ -8861,7 +9255,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:53.135703Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2026.i2.868-892",
@@ -8877,7 +9272,7 @@
       "year": 2026,
       "publication_date": "2026-04-23",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 3,
+      "citation_count": 2,
       "doi": "10.46586/tches.v2026.i2.868-892",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8897,7 +9292,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:26:53.135703Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/app14124994",
@@ -8913,7 +9310,7 @@
       "year": 2024,
       "publication_date": "2024-06-07",
       "venue": "Applied Sciences",
-      "citation_count": 95,
+      "citation_count": 65,
       "doi": "10.3390/app14124994",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8933,7 +9330,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:25.521155Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1803",
@@ -8968,7 +9367,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:25.521155Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2507.08312",
@@ -8989,7 +9389,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2507.08312",
       "pdf_url": "https://arxiv.org/pdf/2507.08312",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2507.08312",
       "source": "openalex",
       "content_hash": "944a68c3dd7987de814c8b4ba4c2f43dbe14d860f855294cb790cfecb86d87b2",
       "placements": [
@@ -9003,7 +9403,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:25.521155Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2608.24447",
@@ -9030,7 +9432,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2608.24447v1",
       "pdf_url": "https://arxiv.org/pdf/2608.24447v1",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2608.24447",
       "source": "arxiv",
       "content_hash": "4262e332bcdd93de2653aa01977e9f5fd554f4f787659950c40e542e3fbed882",
       "placements": [
@@ -9044,7 +9446,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:25.521155Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.22086989",
@@ -9063,7 +9467,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.22086989",
       "pdf_url": "https://zenodo.org/records/22137472/files/Operational_Dependency_Paper_v1.1.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/22137472/files/Operational_Dependency_Paper_v1.1.pdf",
       "source": "openalex",
       "content_hash": "e329e894a9ca57a5c7bd04df5d0da964d34a97b8d9f6a289242d7746f932413c",
       "placements": [
@@ -9077,7 +9481,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:45:16.766516Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.23955930",
@@ -9096,7 +9502,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.23955930",
       "pdf_url": "https://zenodo.org/records/23955931/files/CryptoScan_Framework_Corrected_ORCID_2026.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/23955931/files/CryptoScan_Framework_Corrected_ORCID_2026.pdf",
       "source": "openalex",
       "content_hash": "b0c7008d4e3c62876a6ee4afcf5bbabea60a001f149cb0cc6a29a6861414ae78",
       "placements": [
@@ -9110,7 +9516,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:45:16.766516Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.22086669",
@@ -9129,7 +9537,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.22086669",
       "pdf_url": "https://zenodo.org/records/22137248/files/Step_Zero_Doctrine_Summary_v1.1.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/22137248/files/Step_Zero_Doctrine_Summary_v1.1.pdf",
       "source": "openalex",
       "content_hash": "aafc52726bca7f1a30bec77b8f9b8d7942c4aa03d6bda84b81d316cfd15d7c69",
       "placements": [
@@ -9143,7 +9551,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:58.416287Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/electronics14173338",
@@ -9157,7 +9567,7 @@
       "year": 2025,
       "publication_date": "2025-08-22",
       "venue": "Electronics",
-      "citation_count": 22,
+      "citation_count": 15,
       "doi": "10.3390/electronics14173338",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9177,7 +9587,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:28:12.626252Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1467",
@@ -9250,7 +9662,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:14:29.182443Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62311/nesx/rp-j22026",
@@ -9263,7 +9676,7 @@
       "year": 2026,
       "publication_date": "2026-01-09",
       "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
-      "citation_count": 139,
+      "citation_count": 1,
       "doi": "10.62311/nesx/rp-j22026",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9283,7 +9696,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:28:12.626252Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/telecom6040100",
@@ -9299,7 +9714,7 @@
       "year": 2025,
       "publication_date": "2025-12-18",
       "venue": "Telecom",
-      "citation_count": 53,
+      "citation_count": 24,
       "doi": "10.3390/telecom6040100",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9319,7 +9734,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:28:58.355132Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.17016/feds.2025.093",
@@ -9333,7 +9750,7 @@
       "year": 2025,
       "publication_date": "2025-09-01",
       "venue": "Finance and Economics Discussion Series",
-      "citation_count": 56,
+      "citation_count": 24,
       "doi": "10.17016/feds.2025.093",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9353,7 +9770,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:28:58.355132Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1186/s42400-026-00579-2",
@@ -9367,7 +9786,7 @@
       "year": 2026,
       "publication_date": "2026-04-03",
       "venue": "Cybersecurity",
-      "citation_count": 16,
+      "citation_count": 10,
       "doi": "10.1186/s42400-026-00579-2",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9387,7 +9806,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:28:58.355132Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62311/nesx/rpj6-30062026",
@@ -9400,7 +9821,7 @@
       "year": 2026,
       "publication_date": "2026-06-29",
       "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
-      "citation_count": 76,
+      "citation_count": 0,
       "doi": "10.62311/nesx/rpj6-30062026",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9420,7 +9841,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:29:07.219172Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2026.i3.1228-1255",
@@ -9439,7 +9862,7 @@
       "year": 2026,
       "publication_date": "2026-07-17",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 3,
+      "citation_count": 10,
       "doi": "10.46586/tches.v2026.i3.1228-1255",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9459,7 +9882,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:29:07.219172Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.63282/3050-9246.ijetcsit-v7i2p130",
@@ -9472,7 +9897,7 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "venue": "International Journal of Emerging Trends in Computer Science and Information Technology",
-      "citation_count": 4,
+      "citation_count": 1,
       "doi": "10.63282/3050-9246.ijetcsit-v7i2p130",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9492,7 +9917,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:47:45.667091Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2026.3689813",
@@ -9506,7 +9933,7 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "venue": "IEEE Access",
-      "citation_count": 4,
+      "citation_count": 3,
       "doi": "10.1109/access.2026.3689813",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9526,7 +9953,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:29:57.549186Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2608.26777",
@@ -9539,7 +9968,7 @@
       "year": 2026,
       "publication_date": "2026-08-06",
       "venue": "arXiv",
-      "citation_count": 2,
+      "citation_count": 1,
       "doi": "10.48550/arxiv.2608.26777",
       "arxiv_id": "2608.26777",
       "semantic_scholar_id": null,
@@ -9559,7 +9988,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:06.925099Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.31224/3471",
@@ -9572,7 +10003,7 @@
       "year": 2026,
       "publication_date": "2026-12-02",
       "venue": "Engineering Archive (engrXiv)",
-      "citation_count": 7,
+      "citation_count": 8,
       "doi": "10.31224/3471",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9592,7 +10023,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:49:10.899012Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2603.07646",
@@ -9607,7 +10040,7 @@
       "year": 2026,
       "publication_date": "2026-03-08",
       "venue": "arXiv",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.48550/arxiv.2603.07646",
       "arxiv_id": "2603.07646",
       "semantic_scholar_id": null,
@@ -9627,7 +10060,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:59.224845Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2025/220",
@@ -9666,7 +10101,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:59.224845Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1174",
@@ -9706,7 +10142,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:59.224845Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2024.i4.156-178",
@@ -9720,7 +10157,7 @@
       "year": 2024,
       "publication_date": "2024-09-05",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 19,
+      "citation_count": 20,
       "doi": "10.46586/tches.v2024.i4.156-178",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9740,7 +10177,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:31:53.318184Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/889",
@@ -9775,7 +10214,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:31:53.318184Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.24886379",
@@ -9794,7 +10234,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.24886379",
       "pdf_url": "https://zenodo.org/records/24886380/files/lip_half_exponent.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/24886380/files/lip_half_exponent.pdf",
       "source": "openalex",
       "content_hash": "b17c07f449a3c133a3e1f30bab16fcd7fd11fe8180a23d68a4b5a211f8d8db21",
       "placements": [
@@ -9808,7 +10248,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:50:23.769901Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.2478/cait-2025-0001",
@@ -9822,7 +10264,7 @@
       "year": 2025,
       "publication_date": "2025-03-01",
       "venue": "Cybernetics and Information Technologies",
-      "citation_count": 7,
+      "citation_count": 5,
       "doi": "10.2478/cait-2025-0001",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9842,7 +10284,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:31:54.425943Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/575",
@@ -9879,7 +10323,8 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T13:21:23.582053Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2202.06877",
@@ -9895,13 +10340,13 @@
       "year": 2022,
       "publication_date": "2022-02-14",
       "venue": "arXiv",
-      "citation_count": 119,
+      "citation_count": 71,
       "doi": "10.48550/arxiv.2202.06877",
       "arxiv_id": "2202.06877",
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2202.06877",
       "pdf_url": "https://arxiv.org/pdf/2202.06877",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "http://arxiv.org/pdf/2202.06877",
       "source": "openalex",
       "content_hash": "3293644a6187740e31ecf0ab01b1f3978b555fa33a02e28baa6a74118f1b66e0",
       "placements": [
@@ -9915,7 +10360,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:50:36.381036Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1145/3772274",
@@ -9929,7 +10376,7 @@
       "year": 2025,
       "publication_date": "2025-12-09",
       "venue": "ACM Computing Surveys",
-      "citation_count": 38,
+      "citation_count": 14,
       "doi": "10.1145/3772274",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9949,7 +10396,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:32:51.323408Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.23976989",
@@ -9968,7 +10417,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.23976989",
       "pdf_url": "https://zenodo.org/records/23976990/files/IJQCAI-V1I1P104.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/23976990/files/IJQCAI-V1I1P104.pdf",
       "source": "openalex",
       "content_hash": "017123b742221cc1f02d8d562ae2d7a2b3f9a3d68cb85b7119730241b00cfd50",
       "placements": [
@@ -9982,7 +10431,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:32:51.323408Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2118",
@@ -10017,7 +10468,8 @@
           "run_id": "da54b884-f130-45bc-9df9-1340e5419634",
           "generated_at": "2026-12-14T13:22:09.176469Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/tsg.2025.3565756",
@@ -10036,7 +10488,7 @@
       "year": 2025,
       "publication_date": "2025-04-30",
       "venue": "IEEE Transactions on Smart Grid",
-      "citation_count": 17,
+      "citation_count": 14,
       "doi": "10.1109/tsg.2025.3565756",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10056,7 +10508,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:32:54.915421Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1209",
@@ -10093,7 +10547,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:32:54.915421Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/aevur-iuc",
@@ -10107,7 +10562,7 @@
       "year": 2025,
       "publication_date": "2025-07-07",
       "venue": "IACR Communications in Cryptology",
-      "citation_count": 16,
+      "citation_count": 18,
       "doi": "10.62056/aevur-iuc",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10127,7 +10582,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:32:54.915421Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2025.3581955",
@@ -10141,7 +10598,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Access",
-      "citation_count": 14,
+      "citation_count": 11,
       "doi": "10.1109/access.2025.3581955",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10161,7 +10618,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:33:50.418852Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.21203/rs.3.rs-9084418/v1",
@@ -10210,7 +10669,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:19:09.013382Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2023.i3.164-193",
@@ -10234,7 +10695,7 @@
       "year": 2023,
       "publication_date": "2023-06-09",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 36,
+      "citation_count": 25,
       "doi": "10.46586/tches.v2023.i3.164-193",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10254,7 +10715,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:33:46.317108Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2607.02847",
@@ -10293,7 +10756,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:33:46.317108Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2609.09983",
@@ -10307,7 +10772,7 @@
       "year": 2026,
       "publication_date": "2026-09-09",
       "venue": "arXiv",
-      "citation_count": 3,
+      "citation_count": 2,
       "doi": "10.48550/arxiv.2609.09983",
       "arxiv_id": "2609.09983",
       "semantic_scholar_id": null,
@@ -10327,7 +10792,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:33:46.317108Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2472",
@@ -10363,7 +10830,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:34:14.449151Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1038/s41598-025-26117-7",
@@ -10379,7 +10847,7 @@
       "year": 2025,
       "publication_date": "2025-11-26",
       "venue": "Scientific Reports",
-      "citation_count": 7,
+      "citation_count": 4,
       "doi": "10.1038/s41598-025-26117-7",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10399,7 +10867,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:34:14.449151Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2602.04238",
@@ -10420,7 +10890,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2602.04238",
       "pdf_url": "https://arxiv.org/pdf/2602.04238",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2602.04238",
       "source": "openalex",
       "content_hash": "8d4700b0294a89748502628444f6de37d6d68c5304a1a16edf7c8dfd426f81f7",
       "placements": [
@@ -10434,7 +10904,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:34:14.449151Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1103/physrevx.12.021049",
@@ -10452,7 +10924,7 @@
       "year": 2022,
       "publication_date": "2022-06-01",
       "venue": "Physical Review X",
-      "citation_count": 222,
+      "citation_count": 176,
       "doi": "10.1103/physrevx.12.021049",
       "arxiv_id": "2105.13501v3",
       "semantic_scholar_id": null,
@@ -10472,7 +10944,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:11:26.090494Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/sci8020047",
@@ -10485,7 +10959,7 @@
       "year": 2026,
       "publication_date": "2026-02-19",
       "venue": "Sci",
-      "citation_count": 11,
+      "citation_count": 8,
       "doi": "10.3390/sci8020047",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10505,7 +10979,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:54.421411Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.20344496",
@@ -10524,7 +11000,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.20344496",
       "pdf_url": "https://doi.org/10.5281/zenodo.20344496",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://doi.org/10.5281/zenodo.20344496",
       "source": "openalex",
       "content_hash": "008d41f010a62123fa67ea641edcc37556f6aaca08e8f3f5ce11af66625e1f95",
       "placements": [
@@ -10538,7 +11014,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:14:29.182443Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/sci8090229",
@@ -10572,7 +11050,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:01:50.551160Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2113",
@@ -10607,7 +11087,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:02:56.949521Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2024/1692",
@@ -10643,7 +11124,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:15:39.286954Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/364",
@@ -10681,7 +11163,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:21:06.496740Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/3238",
@@ -10718,7 +11201,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:21:06.496740Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1103/physreva.105.042604",
@@ -10734,7 +11218,7 @@
       "year": 2022,
       "publication_date": "2022-04-11",
       "venue": "Physical Review A",
-      "citation_count": 25,
+      "citation_count": 6,
       "doi": "10.1103/physreva.105.042604",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10754,7 +11238,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:00.332095Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1048",
@@ -10788,7 +11274,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:30:37.367750Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2025.i2.647-680",
@@ -10805,7 +11292,7 @@
       "year": 2025,
       "publication_date": "2025-03-04",
       "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems",
-      "citation_count": 28,
+      "citation_count": 29,
       "doi": "10.46586/tches.v2025.i2.647-680",
       "arxiv_id": "2501.13799v1",
       "semantic_scholar_id": null,
@@ -10825,7 +11312,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:31:32.067891Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.3390/electronics14040728",
@@ -10843,7 +11332,7 @@
       "year": 2025,
       "publication_date": "2025-02-13",
       "venue": "Electronics",
-      "citation_count": 12,
+      "citation_count": 11,
       "doi": "10.3390/electronics14040728",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10863,7 +11352,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:31:32.067891Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/a63zl83y6",
@@ -10878,7 +11369,7 @@
       "year": 2026,
       "publication_date": "2026-05-04",
       "venue": "IACR Communications in Cryptology",
-      "citation_count": 3,
+      "citation_count": 2,
       "doi": "10.62056/a63zl83y6",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10898,7 +11389,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:31:32.067891Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.24143/2072-9502-2026-2-53-60",
@@ -10933,7 +11426,9 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:31:32.067891Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2602.09882",
@@ -10949,7 +11444,7 @@
       "year": 2026,
       "publication_date": "2026-02-10",
       "venue": "arXiv",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.48550/arxiv.2602.09882",
       "arxiv_id": "2602.09882",
       "semantic_scholar_id": null,
@@ -10969,7 +11464,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:16:24.462048Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.62056/ah890lmol",
@@ -10984,7 +11481,7 @@
       "year": 2026,
       "publication_date": "2026-01-08",
       "venue": "IACR Communications in Cryptology",
-      "citation_count": 5,
+      "citation_count": 1,
       "doi": "10.62056/ah890lmol",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11004,7 +11501,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:04.224287Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2054",
@@ -11041,7 +11540,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:25:22.665080Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2019/858",
@@ -11076,7 +11576,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:44:51.564357Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2318",
@@ -11109,7 +11610,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:28:12.626252Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1983",
@@ -11150,7 +11652,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:31:54.425943Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2288",
@@ -11189,7 +11692,8 @@
           "run_id": "25baf599-e338-414e-8c21-693e1170660c",
           "generated_at": "2026-12-14T15:51:32.466118Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2602.15285",
@@ -11204,7 +11708,7 @@
       "year": 2026,
       "publication_date": "2026-02-17",
       "venue": "arXiv",
-      "citation_count": 8,
+      "citation_count": 7,
       "doi": "10.48550/arxiv.2602.15285",
       "arxiv_id": "2602.15285",
       "semantic_scholar_id": null,
@@ -11224,7 +11728,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:01.954977Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1446",
@@ -11260,7 +11766,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:01.954977Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1001",
@@ -11297,7 +11804,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:05.839787Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "arxiv_id:2612.28634",
@@ -11334,7 +11842,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:00:55.238220Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1137/19m124705x",
@@ -11347,7 +11857,7 @@
       "year": 2023,
       "publication_date": "2023-12-15",
       "venue": "SIAM Journal on Computing",
-      "citation_count": 3,
+      "citation_count": 0,
       "doi": "10.1137/19m124705x",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11367,7 +11877,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:02:56.949521Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/156",
@@ -11402,7 +11914,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:01.819424Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.46586/tches.v2019.i3.180-201",
@@ -11436,7 +11949,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:04:01.819424Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1515/jmc-2019-0034",
@@ -11450,7 +11965,7 @@
       "year": 2020,
       "publication_date": "2020-01-01",
       "venue": "Journal of Mathematical Cryptology",
-      "citation_count": 93,
+      "citation_count": 80,
       "doi": "10.1515/jmc-2019-0034",
       "arxiv_id": "2012.10803v1",
       "semantic_scholar_id": null,
@@ -11470,7 +11985,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:07:44.522081Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1305",
@@ -11503,7 +12020,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:07:44.522081Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/706",
@@ -11540,7 +12058,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:12:37.025229Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2864",
@@ -11577,7 +12096,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:18.718111Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2140",
@@ -11611,7 +12131,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:15:18.718111Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2610.11107",
@@ -11628,7 +12149,7 @@
       "year": 2026,
       "publication_date": "2026-10-08",
       "venue": "arXiv",
-      "citation_count": 1,
+      "citation_count": 0,
       "doi": "10.48550/arxiv.2610.11107",
       "arxiv_id": "2610.11107",
       "semantic_scholar_id": null,
@@ -11648,7 +12169,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:17:24.331466Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2601.14926",
@@ -11663,7 +12186,7 @@
       "year": 2026,
       "publication_date": "2026-01-21",
       "venue": "arXiv",
-      "citation_count": 4,
+      "citation_count": 1,
       "doi": "10.48550/arxiv.2601.14926",
       "arxiv_id": "2601.14926",
       "semantic_scholar_id": null,
@@ -11683,7 +12206,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:11.722227Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2612.18453",
@@ -11702,7 +12227,7 @@
       "semantic_scholar_id": null,
       "url": "https://arxiv.org/abs/2612.18453",
       "pdf_url": "https://arxiv.org/pdf/2612.18453",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2612.18453",
       "source": "openalex",
       "content_hash": "0072a2ac1aabd84fc3b78babe5b2171b87523e360de6383a173b2828910cb09b",
       "placements": [
@@ -11716,7 +12241,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:18:16.030295Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48084/etasr.12471",
@@ -11730,7 +12257,7 @@
       "year": 2025,
       "publication_date": "2025-10-06",
       "venue": "Engineering Technology & Applied Science Research",
-      "citation_count": 12,
+      "citation_count": 7,
       "doi": "10.48084/etasr.12471",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11750,7 +12277,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:20:09.738354Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/1416",
@@ -11788,7 +12317,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:21:05.588032Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1109/access.2025.3602362",
@@ -11803,7 +12333,7 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "venue": "IEEE Access",
-      "citation_count": 7,
+      "citation_count": 3,
       "doi": "10.1109/access.2025.3602362",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11823,7 +12353,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:22:32.936596Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2511.00111",
@@ -11842,7 +12374,7 @@
       "semantic_scholar_id": null,
       "url": "http://arxiv.org/abs/2511.00111",
       "pdf_url": "https://arxiv.org/pdf/2511.00111",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2511.00111",
       "source": "openalex",
       "content_hash": "95a9cacf8cd41de9dcee76e73125080d0240c1cddaca062d8792b9b25e3c2f30",
       "placements": [
@@ -11856,7 +12388,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:14.631734Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "eprint:2026/2149",
@@ -11890,7 +12424,8 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:23:14.631734Z"
         }
-      ]
+      ],
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.19546529",
@@ -11909,7 +12444,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.19546529",
       "pdf_url": "https://zenodo.org/records/19546530/files/YIN_UCGF_UNIFIED_GOVERNANCE_ARXIV%202.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/19546530/files/YIN_UCGF_UNIFIED_GOVERNANCE_ARXIV%202.pdf",
       "source": "openalex",
       "content_hash": "554b3325322312c27c2bec15b9e641334bb78ea9ae8f994a7e7ecdc26ea5333f",
       "placements": [
@@ -11923,7 +12458,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:58.416287Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.23808517",
@@ -11942,7 +12479,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.23808517",
       "pdf_url": "https://zenodo.org/records/23808518/files/engineering-verification-pqc-20261030.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/23808518/files/engineering-verification-pqc-20261030.pdf",
       "source": "openalex",
       "content_hash": "373faef7a4ed0e7dddf3518558cc39ecf3207b73d52e0de7acd29e444f3321eb",
       "placements": [
@@ -11956,7 +12493,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:27:58.416287Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.5281/zenodo.22552874",
@@ -11975,7 +12514,7 @@
       "semantic_scholar_id": null,
       "url": "https://doi.org/10.5281/zenodo.22552874",
       "pdf_url": "https://zenodo.org/records/22552875/files/YIN_Quantum_Complete_Full%201.pdf",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://zenodo.org/records/22552875/files/YIN_Quantum_Complete_Full%201.pdf",
       "source": "openalex",
       "content_hash": "1bae58f5944babf7e85d3406f7348b79cfd33c0edbdd9df0b4508eb2cb5f1e36",
       "placements": [
@@ -11989,7 +12528,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:30:55.826448Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.1007/s10623-023-01320-7",
@@ -12002,7 +12543,7 @@
       "year": 2023,
       "publication_date": "2023-11-11",
       "venue": "Designs Codes and Cryptography",
-      "citation_count": 14,
+      "citation_count": 9,
       "doi": "10.1007/s10623-023-01320-7",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12022,7 +12563,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:31:53.318184Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2512.10020",
@@ -12037,7 +12580,7 @@
       "year": 2025,
       "publication_date": "2025-12-10",
       "venue": "arXiv",
-      "citation_count": 11,
+      "citation_count": 6,
       "doi": "10.48550/arxiv.2512.10020",
       "arxiv_id": "2512.10020",
       "semantic_scholar_id": null,
@@ -12057,7 +12600,9 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:31:54.425943Z"
         }
-      ]
+      ],
+      "citation_source": "semantic_scholar",
+      "last_refreshed": "2026-12-21"
     },
     {
       "key": "doi:10.48550/arxiv.2603.22109",
@@ -12077,7 +12622,7 @@
       "semantic_scholar_id": null,
       "url": "https://arxiv.org/abs/2603.22109",
       "pdf_url": "https://arxiv.org/pdf/2603.22109",
-      "oa_pdf_url": "",
+      "oa_pdf_url": "https://arxiv.org/pdf/2603.22109",
       "source": "openalex",
       "content_hash": "7a4e820c2a872ae072bbf04126fc5e70735e2516791e59c25d700dc600e19266",
       "placements": [
@@ -12091,7 +12636,24 @@
           "run_id": "d39489cc-1575-47a1-bca8-4cb1161fb8bc",
           "generated_at": "2026-12-20T10:32:51.323408Z"
         }
-      ]
+      ],
+      "citation_source": "openalex",
+      "last_refreshed": "2026-12-21"
     }
-  ]
+  ],
+  "refreshes": [
+    {
+      "refresh_id": "refresh-2026-12-21",
+      "refreshed_at": "2026-12-21T14:49:08.817464+00:00",
+      "papers_examined": 323,
+      "citations_updated": 161,
+      "total_citation_delta": -2436,
+      "oa_links_added": 34,
+      "by_source": {
+        "semantic_scholar": 186,
+        "openalex": 38
+      }
+    }
+  ],
+  "last_refreshed_at": "2026-12-21T14:49:08.817464+00:00"
 }
